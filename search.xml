@@ -1,0 +1,2866 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+    
+    <entry>
+      <title>AI Agent 怎麼做成可用產品？小豬養成實作流程</title>
+      <subtitle>從 AI Studio 原型到 Sheets 紀錄，逐步驗證再上線</subtitle>
+      <excerpt>Implementation Plan 存檔點是 Agy 工作流中防止 Session 中斷失憶的狀態機設計，涵蓋目標、現況、下一步、阻塞項與決策記錄五大欄位。本文從 Google AI Studio 沙盒驗證原型豬，到 Google Sheets 資料閉環與小豬健康紀錄 Web App 落地，帶你走完 Agy 端到端軟體工廠的完整產線，幫表姊夫做系統，先在 AI Studio 把豬養肥再說。</excerpt>
+      <keywords>Agy Implementation Plan 存檔點 | Google AI Studio 沙盒驗證 | AI Software Factory 軟體工廠 | Google Sheets Apps Script 資料閉環 | Agy 端到端落地實踐 | Session 中斷失憶防治 | 前端 Web App MVP 產線 | 智慧養豬場系統設計 | Agy 系列完結篇 | AI Agent 落地最佳實踐</keywords>
+      <date>10-28</date>
+      <url>/2026/10/28/antigravity/agy-implementation-pipeline/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Antigravity 指令怎麼下？7 個 Slash Commands 小豬指南</title>
+      <subtitle>用 /plan、/goal 與 /boost 減少重複提示，選對任務模式</subtitle>
+      <excerpt>Agy Slash Commands 是在終端機對話中即時切換代理人思考深度與行為模式的斜線指令系統。本文解析 7 大常用指令的使用時機與 Command Chaining 串聯技巧，並深入探討 /boost 三層深度推理架構與 /teamwork-preview 自主 Agent 團隊的實際效益，讓你分清楚哪些免費指令才是真正拉開差距的武器。</excerpt>
+      <keywords>Antigravity Slash Commands | Agy boost 深度推理階層 | teamwork-preview 自主協同 | Command Chaining 指令串聯 | /plan 與 /goal 有何差異？ | /boost 三層推理如何運作？ | Agy 互動模式切換 | AI Agent 推理階層升級 | Antigravity 7 大指令指南 | 小豬機器人自動調度</keywords>
+      <date>10-27</date>
+      <url>/2026/10/27/antigravity/agy-slash-commands-boost/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Antigravity Subagent 怎麼用？讓小豬分工跑任務</title>
+      <subtitle>背景委派調研與測試，主 Agent 不必守著等結果</subtitle>
+      <excerpt>Antigravity Subagent 非同步平行分工是指主 Agent 透過 Sidecar 邊車進行 24 小時背景監控，並將高耗時的調研、測試與資安掃描任務委派給具備獨立 Session 的子代理人執行的架構模式。本文解析 Context Isolation 上下文護城河的原理，並提供任務派發四問公式，讓你像豬場老闆一樣喝咖啡看摘要。</excerpt>
+      <keywords>Antigravity Subagent 非同步分工 | Sidecar 背景監控 24小時 | Context Isolation 上下文隔離 | AI 非同步平行處理架構 | Agy 多代理人協作 | 任務派發四問公式 | Context Rot 幻覺防治 | 什麼任務該分配給 Subagent？ | 如何透過 Context Isolation 防止 AI 遺忘？ | Subagent 豬場分工實踐</keywords>
+      <date>10-26</date>
+      <url>/2026/10/26/antigravity/agy-subagent-collaboration/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>MCP 是什麼？讓 Antigravity 小豬接上開發工具</title>
+      <subtitle>搭配 Hooks、Rules 與 Plugin，減少越權操作和漏跑檢查</subtitle>
+      <excerpt>Agy 工具治理（Agent Guardrail &amp; Tooling Architecture）是指透過 MCP（Model Context Protocol）賦予 AI 操作外部工具的雙手，搭配 Hooks 自動清槽驗證、Rules 條件式制度約束與 Plugin 模組化打包，建立四重自我把關防線的工程體系。智商 200 的神童豬沒有手，叫牠開 PR 牠只會無辜搖尾巴；豬吃完飯誰來清槽、每天口頭交代規矩管不了一千隻——本文帶你以 Agy 生態系統徹底解決這三大痛點。</excerpt>
+      <keywords>MCP Model Context Protocol 教學 | Google Antigravity agy Hooks | agy Rules 設定範例 | Antigravity Plugin 模組化打包 | Subagent 工具治理實踐 | Agentic Workflow 四重防線 | AI 自動化開 PR 教學 | 如何透過 MCP 讓 AI 自動開 PR？ | agy Hooks 如何在 post-edit 自動跑測試？</keywords>
+      <date>10-25</date>
+      <url>/2026/10/25/antigravity/agy-agent-management/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Antigravity CLI 怎麼設定？用 AGENT.md 管好小豬</title>
+      <subtitle>寫清楚專案規則與程式邊界，降低 AI 改壞程式的風險</subtitle>
+      <excerpt>Agy CLI 專案憲法（Agent Project Governance）是指在專案根目錄以 AGENT.md 明確劃定 AI 代理人的角色邊界、技術規範與禁止行為，防止模型像野豬闖菜園般隨意破壞架構的治理機制。沒有 AGENT.md 的專案，就像沒有生物安全 SOP 的豬場——AI 進來就到處亂寫，一旦失控代價極高；本文帶你完整實踐 Agy CLI 安裝設定、AGENT.md 憲法撰寫，以及 Shadow DOM 架構隔離防護網。</excerpt>
+      <keywords>Agy CLI 安裝教學 | Google Antigravity CLI | AGENT.md 設定範例 | AI 程式碼邊界約束 | Agentic Workflow 治理實踐 | Context Rot 防治 | Web Component Shadow DOM 隔離 | Agy CLI 如何安裝與設定？ | AGENT.md 該如何撰寫以避免 AI 幻覺？</keywords>
+      <date>10-24</date>
+      <url>/2026/10/24/antigravity/agy-agent-constitution/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>AI Agent 只會回覆不會做事？用工作流養好小豬</title>
+      <subtitle>拆解任務、設定規則，讓 Antigravity 穩定交付程式</subtitle>
+      <excerpt>Agentic Workflow 是指透過任務拆解（Task Decomposition）、系統指令邊界約束與結構化輸出（Structured Output），將 LLM 從單次問答升級為端對端自動化產線的工程方法。就像養豬場不靠大喊讓豬長大，而是靠溫控、飼料配方與 SOP 產線——AI 也不是靠一句 Prompt 就能搞定整個系統，本文帶你從思維模型到 agy 實作，一步步建立高可靠性的 Agentic Workflow 架構。</excerpt>
+      <keywords>Agentic Workflow 是什麼 | Google Antigravity agy 教學 | agy CLI 工作流架構 | Structured Output vs Markdown Plan | AI Agent 任務拆解實踐 | Context Rot 是什麼 | Subagent 任務拆解設計 | 如何把 Prompt 升級為 Agentic Workflow？ | Structured Output 和 Markdown Plan 有何差別？</keywords>
+      <date>10-23</date>
+      <url>/2026/10/23/antigravity/agy-workflow-mindset/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《如何無所事事》告訴你別再為考績演戲？!</title>
+      <subtitle>靠 AI 槓桿出的時間去嚕豬？！</subtitle>
+      <excerpt>Jenny Odell 的《如何無所事事》，並不是在教你什麼都不做，而是揭示如何在注意力經濟的體制中，透過「臨界距離」保持清醒、用 AI 槓桿奪回自主，最終成為一個不被演算法定義的超強個體。</excerpt>
+      <keywords>如何無所事事 | 注意力經濟 | 臨界距離 | 超強個體 | AI 槓桿 | 體制演戲 | Jenny Odell | 注意力奪回</keywords>
+      <date>08-01</date>
+      <url>/2026/08/01/book-notes/how-to-do-nothing-attention-economy/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>用 Loop Engineering 讓 AI 不再需要你盯著它</title>
+      <subtitle>工程師從微管理到迴圈自治的 AI 協作實踐</subtitle>
+      <excerpt>面對 AI 工具帶來的開發變革，工程師的角色正從程式碼撰寫者轉型為「AI 循環工程師」。本文將借鏡芙麗蓮指導費倫的魔法心法，探討如何建立自動化驗證與修正循環，重塑軟體工程師的核心價值。</excerpt>
+      <keywords>AI 循環工程師 | Loop Engineering | 韁繩工程 | AI 協作開發 | Agentic AI | 自動化測試循環 | 如何設計 AI 自我修正循環 | AI 工程師職涯轉型</keywords>
+      <date>07-02</date>
+      <url>/2026/07/02/ai/ai-loop-engineering-guide/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>你的每個 Prompt 都在燒錢</title>
+      <subtitle>用 BPE 原理與 Prompt 精煉管理 Token 時薪</subtitle>
+      <excerpt>什麼是 AI 時代的「Token 時薪」？本文結合《把時間買回來》的人生時薪思維，從 BPE 演算法的底層邏輯出發，將 Token 視為你的時間資本。透過精準控制 Context、建立條件式載入指令（applyTo）以及精煉 Prompt 語言，教你如何在不降低輸出品質的前提下，省下 75% 的 Token，買回高產值的黃金時間。</excerpt>
+      <keywords>T | o | k | e | n |   | 時 | 薪 | , |   | 人 | 生 | 時 | 薪 | 思 | 考 | , |   | B | P | E |   | 演 | 算 | 法 | , |   | c | o | p | i | l | o | t | - | i | n | s | t | r | u | c | t | i | o | n | s | . | m | d | , |   | P | r | o | m | p | t |   | 優 | 化 | , |   | 減 | 少 |   | t | o | k | e | n |   | 消 | 耗 | , |   | 把 | 時 | 間 | 買 | 回 | 來 | , |   | A | I |   | 投 | 資 | 報 | 酬 | 率</keywords>
+      <date>06-28</date>
+      <url>/2026/06/28/ai/ai-token-hourly-rate/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《隱性潛能》AI 不讓你變聰明，讓你的潛能被放大</title>
+      <subtitle>從 Prompt 到 AI Agent，與 AI 協作的四段思維進化</subtitle>
+      <excerpt>《隱性潛能》的核心論點是：真正的成長來自方法、環境與持續學習，而非天賦。這個觀點在 AI 時代同樣成立——AI 不會讓人突然變聰明，但懂得與 AI 協作的人，會讓自己的能力被放大。本文從 Prompt Engineering、Context Engineering、MCP、AI Agent 四個階段，說明我們與 AI 合作方式的演進，以及如何把隱性潛能釋放出來。</excerpt>
+      <keywords>隱 | 性 | 潛 | 能 | , |   | P | r | o | m | p | t |   | E | n | g | i | n | e | e | r | i | n | g | , |   | C | o | n | t | e | x | t |   | E | n | g | i | n | e | e | r | i | n | g | , |   | M | C | P | , |   | A | I |   | A | g | e | n | t | , |   | 能 | 力 | 放 | 大 | 器 | , |   | A | I |   | 取 | 代 | 人 | , |   | A | I |   | 如 | 何 | 提 | 升 | 個 | 人 | 潛 | 能</keywords>
+      <date>06-27</date>
+      <url>/2026/06/27/book-notes/ai-hidden-potential/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《機緣力》用 Fleet-as-Code 打造 LLM 好運氣</title>
+      <subtitle>從單一 Agent 到多智能體 Fleet 協作</subtitle>
+      <excerpt>本文深度導讀《機緣力：創造好運的技巧與科學》，並將其核心概念「意外連結」與「打破功能固著」對齊 AI 時代的「韁繩工程」與提示詞設計。透過系統化心態與行動，指引工程師在不確定性的技術浪潮中主動編排機緣，實現從程式碼打字員到意圖架構師的職涯轉型。</excerpt>
+      <keywords></keywords>
+      <date>06-21</date>
+      <url>/2026/06/21/book-notes/serendipity-mindset-fleet-as-code/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>用 agy CLI 升級你的 AI Agent 開發工作流</title>
+      <subtitle>從 Gemini CLI 遷移配置與 Skill 的完整路徑</subtitle>
+      <excerpt>由於 Google 官方宣布 Gemini CLI 將正式終止服務 (Sunset)，升級至新一代開發平台 Antigravity (agy CLI) 成為當務之急。本文詳細記錄了將本地的 .gemini 目錄與 Skill 配置遷移至 .agents 的完整實戰過程，並解決 Windows 環境下的 PATH 變數設定問題。</excerpt>
+      <keywords>AI Agent 遷移 | agy CLI 安裝 | Antigravity CLI 設定 | Gemini Sunset | 本地 Skill</keywords>
+      <date>06-19</date>
+      <url>/2026/06/19/ai/ai-agent-migration-gemini-to-agy/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《中年之路》工程師的 AI 職涯革命</title>
+      <subtitle>用榮格個體化走出面具，活出真實自我</subtitle>
+      <excerpt>在 AI 浪潮下，工程師如何跳脫機械式盲從？本文結合榮格心理學《中年之路》，分享如何外包理性面具、整合感性陰影，在 15 分鐘的獨處中找回職涯的真實驅動力。</excerpt>
+      <keywords>中年之路 | James Hollis | 個體化 | 人格面具 | 陰影整合 | AI 轉型 | 職涯革命 | 真的自己 | 注意力經濟 | 原地抵抗</keywords>
+      <date>06-16</date>
+      <url>/2026/06/16/book-notes/middle-passage-ai-individuation/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《Die with Zero》用 AI 搶回被程式碼偷走的人生</title>
+      <subtitle>記憶股息、生命活力與工程師的體驗極大化路徑</subtitle>
+      <excerpt></excerpt>
+      <keywords></keywords>
+      <date>06-11</date>
+      <url>/2026/06/11/book-notes/die-with-zero-ai-collaboration/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>多巴胺驅動的 AI Agent 工作流</title>
+      <subtitle>讀《你的人生，他們六個說了算！》從腦科學找到職涯生存解法</subtitle>
+      <excerpt>在 AI 時代，開發者的價值正在重塑。本文結合大腦科學 (David JP Phillips) 與韁繩工程 (AI Agent Harness)，揭示如何從完成「任務」轉型為交付「工作」，並利用生理激素打造高效職涯。</excerpt>
+      <keywords>韁繩工程 | Harness Engineering | 傑文斯悖論 | Jevons Paradox | AI Agent | David JP Phillips | 職涯生存指南</keywords>
+      <date>06-10</date>
+      <url>/2026/06/10/book-notes/ai-agent-harness-jevons-paradox-career/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《專注的力量》大腦和 AI 都需要一樣東西</title>
+      <subtitle>工程師用注意力管理同時提升自己與 LLM 的輸出品質</subtitle>
+      <excerpt>在數位雜訊與 Token 洪流密集的時代，專注力不論對大腦或大語言模型都是極其珍貴的稀缺資產。本指南深度結合《專注的力量》核心觀點與當代 AI 韁繩工程、上下文工程及記憶體管理，協助你掌握人類與機器的注意力控制權。</excerpt>
+      <keywords>專注的力量 | 韁繩工程 | 上下文工程 | Context Rot | 情境腐敗 | Lost in the Middle | AI 專注力 | 心理運算極限</keywords>
+      <date>06-07</date>
+      <url>/2026/06/07/book-notes/focus-power-guide/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>《把時間買回來》用 DRIP 矩陣讓 AI 替你做雜事</title>
+      <subtitle>1-3-1 法則與 AI 自動化驗收的工程師實踐</subtitle>
+      <excerpt>假如成長帶來的是更多痛苦，就應該要思考系統化的問題。本文結合《把時間買回來》的核心概念與 AI 時代的「韁繩工程」，分享如何透過 DRIP 矩陣識別能量黑洞，並利用 1-3-1 法則與自動化驗收流程，讓你從繁瑣工作中抽身，找回看海發呆的自由。</excerpt>
+      <keywords>把 | 時 | 間 | 買 | 回 | 來 | , |   | D | R | I | P |   | 矩 | 陣 | , |   | 韁 | 繩 | 工 | 程 | , |   | H | a | r | n | e | s | s |   | E | n | g | i | n | e | e | r | i | n | g | , |   | 1 | - | 3 | - | 1 |   | 法 | 則 | , |   | 變 | 革 | 型 | 領 | 導 | 力 | , |   | 如 | 何 | 用 |   | A | I |   | 自 | 動 | 化 | 工 | 作 | , |   | 怎 | 麼 | 移 | 交 | 低 | 價 | 值 | 任 | 務</keywords>
+      <date>04-19</date>
+      <url>/2026/04/19/book-notes/buy-back-your-time-ai-harness-engineering/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>葬送的芙莉蓮教我讀《無路之路》找回職涯天命</title>
+      <subtitle>擺脫社會預設成功模版，重新定義工作的真實價值</subtitle>
+      <excerpt>本文結合《葬送的芙莉蓮》的生命哲學與《無路之路》的實踐指南，探討如何找到真正的「職涯天命」。透過反省深思與實驗，我們能從社會預設的成功模版中覺醒，重新定義工作的價值，找回生活的真實感與自主權。</excerpt>
+      <keywords></keywords>
+      <date>04-03</date>
+      <url>/2026/04/03/book-notes/frieren-the-pathless-path/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>用 AI Agent Skill 實現 SEO 自動化</title>
+      <subtitle>前端工程師的 AIO 實作指南</subtitle>
+      <excerpt>手動檢查 SEO 既耗時又容易出錯。本文以開發 hexo-seo-aio 為例，示範如何透過建立 AI Agent Skill，整合 superpowers 框架與 agy CLI 實現「標題長度控制」、「中英間距」與「AIO 評分」全流程自動化觸發。</excerpt>
+      <keywords>AI Agent Skill 實戰 | Hexo SEO 自動化 | AIO 優化策略 | RAG 友善結構 | agy CLI 應用 | superpowers 框架 | SEO 評分系統 | 自動化觸發工作流</keywords>
+      <date>03-21</date>
+      <url>/2026/03/21/ai/ai-agent-skill-hexo-seo-aio-practice/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>開發 AI Agent Skill 提升執行力</title>
+      <subtitle>用 superpowers 實作自動化模組</subtitle>
+      <excerpt>AI Agent Skill 不只是指令，而是整合腳本、資源與資料的數位資產。本文以 hexo-seo-aio 與 superpowers 框架為例，探討如何透過實作 Skill 提升 AI 的工程紀律，並有效降低 Token 成本。</excerpt>
+      <keywords>AI Agent Skill 開發 | superpowers 框架 | AI 自動化開發 | 數位資產 | AIO | RAG friendly | TDD | 工程紀律</keywords>
+      <date>03-20</date>
+      <url>/2026/03/20/ai/ai-agent-skill-development-guide/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端工程師《你的工作該耍廢，還是值得拚？》</title>
+      <subtitle>十年職涯轉型後，我怎麼用 AI 協作重新找到拚的理由</subtitle>
+      <excerpt>深入探討 Douglas Hall 提出的「多元職涯 (Protean Career)」概念，結合十年軟體工程師職涯，分享如何透過前端技術獲取流動性、自主權與心理成就感。本文將帶你重新定義工作意義，從個人主導的角度建立具備競爭力的職業發展路徑。</excerpt>
+      <keywords>多元職涯實踐 | Protean Career | 前端工程師職涯 | 個人成長策略 | 職業發展路徑 | 身份資本累積</keywords>
+      <date>03-14</date>
+      <url>/2026/03/14/book-notes/protean-career-software-engineer/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>AI 時代工程師還值錢嗎</title>
+      <subtitle>從開發焦慮到技術價值重塑的職涯生存路徑</subtitle>
+      <excerpt>面對 AI 快速發展帶來的開發焦慮，軟體工程師該如何重新定義個人價值？本文彙整資深從業者經驗，探討從單純開發轉向解決問題、SRE、架構師或 TPM 的實踐路徑與心理調適策略。</excerpt>
+      <keywords>AI 職涯焦慮 | 軟體工程師轉職 | AI 程式碼生成影響 | SRE 職涯轉向 | 解決問題能力 | 軟體架構決策 | 職涯風險規劃 | 跨領域轉職 | 軟體業 2026 趨勢</keywords>
+      <date>02-25</date>
+      <url>/2026/02/25/ai/ai-engineer-career-path/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Hexo SEO 自動化與 AIO 實踐</title>
+      <subtitle>整合 LLM 與 RAG 打造 AI 友善內容</subtitle>
+      <excerpt>2026 年 Hexo SEO 自動化核心：結合本地自動化腳本與 LLM 語意分析，透過自動生成 llms.txt 與 RAG 友善結構，確保網站在 AI 搜尋時代獲取高品質引用。</excerpt>
+      <keywords>Hexo SEO 自動化 | SEO 自動化流程 | 前端 SEO 實踐 | Markdown SEO 技巧 | AI SEO 工作流 | 靜態網站優化 | 本地自動化腳本 | LLM SEO | AIO | llms.txt | RAG friendly content</keywords>
+      <date>02-20</date>
+      <url>/2026/02/20/ai/ai-seo-automation-workflow/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Figma 到 Web Component 開發實戰</title>
+      <subtitle>整合 MCP 與 URL Import 自動化流程</subtitle>
+      <excerpt>本文深度推演 AI 自動生成前端應用的未來流程：從 AI 生成 Figma 設計稿，到透過 MCP Server 讀取數據意圖。探討當 Figma + MCP + React + URL Import 串聯後，如何透過 Agentic Workflow 重塑 Web Component 架構下的開發體驗。</excerpt>
+      <keywords>AI 自動生成前端 | Figma 轉 React | MCP Server 教學 | Web Component 架構 | URL Import 應用 | 前端開發流程演進 | AI 工業化組裝 | Design Tokens 自動化 | Code to Canvas | Model Context Protocol | Agentic Workflow | 代理型工作流</keywords>
+      <date>02-17</date>
+      <url>/2026/02/17/ai/ai-frontend-flow-figma-mcp-url-import/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>你的 AI 程式碼正在變超級豬</title>
+      <subtitle>Shadow DOM 隔離牆與 ESM 蒸煮防線的前端架構實踐指南</subtitle>
+      <excerpt>Context Rot（情境腐敗）是指 AI 生成的程式碼在缺乏邊界治理下野生蔓延、感染整個 Codebase 的架構崩潰現象——如同加拿大廚餘餵豬引爆非洲豬瘟。本文深入剖析如何以 Web Component Shadow DOM 為生物隔離牆、原生 ESM URL Import 為蒸煮防線，徹底根治 Vibe Coding 時代的前端架構失控危機。</excerpt>
+      <keywords>AI 前端架構設計 | Vibe Coding 是什麼 | Web Component Shadow DOM 教學 | Context Rot 解決方案 | Agentic Workflow 前端 | ESM URL Import 教學 | AI 程式碼管理最佳實踐 | Context Pruning | React to Web Component 實踐 | Import Maps | AI Agent Harness | AI 時代的前端架構如何設計？ | 如何用 Web Component 解決 Context Rot？</keywords>
+      <date>02-15</date>
+      <url>/2026/02/15/ai/ai-frontend-module-revolution/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>工程師職涯 30 天迷思拆解完結篇</title>
+      <subtitle>找到你的香蕉還是原地等待 AI 協作地圖</subtitle>
+      <excerpt>恭喜完成 30 天的馬拉松！這篇總結透過山上猴子的完整故事，串聯過去 30 天的深刻啟示。我們將從成功模板的詛咒談到忙碌假象的內耗，最後探討如何在這個 AI 與技術更迭的洪流中，放下過去的香蕉，畫出屬於您自己的新地圖。</excerpt>
+      <keywords>職涯發展建議 | 自我成長思維 | 軟體工程師職涯 | 職場寓言故事 | 成功模板的詛咒 | 表面成效假象</keywords>
+      <date>10-15</date>
+      <url>/2025/10/15/monkeys-on-the-mountain/try-to-find-banana-or-still-waiting-there/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別被公司的晉升梯子綁架了</title>
+      <subtitle>重新繪製 AI 時代工程師的多元成長地圖</subtitle>
+      <excerpt>當團隊固守舊框架時，殊不知環境早已改變。本篇解析職場中『可是以前都沒問題』的魔咒，探討對失敗的恐懼如何阻礙成長。我們學習放下代表過去成就的香蕉，從爬樓梯思維轉向探索多元職涯地圖，擁抱改變以應對技術叢林。</excerpt>
+      <keywords>職涯地圖 | 成功模板 | 技術更迭 | 多元職涯</keywords>
+      <date>10-14</date>
+      <url>/2025/10/14/monkeys-on-the-mountain/career-map-beyond-ladder/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別讓 Scrum 變成拜拜儀式</title>
+      <subtitle>用 AI 協作破除無效會議實現快速迭代</subtitle>
+      <excerpt>敏捷並非跑跑 Scrum，而是在不確定中求生的能力。本篇還原 Project Banana Paradise AI 中資深程序猿在三個部落的見聞，解析職場中常見的『敏捷扮家家酒』現象，提倡回歸用最小成本驗證價值的精神核心，讓團隊在高風險任務中快速迭代。</excerpt>
+      <keywords>敏捷之術 | Scrum 儀式 | 扮家家酒 | 瀑布式開發</keywords>
+      <date>10-13</date>
+      <url>/2025/10/13/monkeys-on-the-mountain/agile-rituals-vs-spirit/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別用「加班很累」自我感動了</title>
+      <subtitle>尋回專案北極星指標戳破 AI 假性效率</subtitle>
+      <excerpt>當部落競賽以創新力為指標時，團隊打造了華麗自駕車卻無視無蕉可載的現實。忙碌真的等於生產力嗎？本篇還原 Project Banana Paradise AI 中的軍備競賽，探討錯誤激勵機制如何導致技術封鎖與能者過勞，教您尋回北極星指標，戳破假性努力的泡沫。</excerpt>
+      <keywords>假性努力 | 北極星指標 | 表面指標 | 資源配置</keywords>
+      <date>10-12</date>
+      <url>/2025/10/12/monkeys-on-the-mountain/false-effort-north-star/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>你是在忙著寫程式碼還是在創造價值</title>
+      <subtitle>避開 Output 產出與 AI 成果的指標陷阱</subtitle>
+      <excerpt>當系統穩定率達 99.9% 時，猴子真的有吃到香蕉嗎？為什麼努力完成任務卻沒人滿意？本篇還原 Project Banana Paradise AI 中『挖洞填土卻沒種樹』的荒謬寓言，解析產出與成果的差異，助您從盲目執行 SOP 的答題高手轉型為解決現實問題的解題專家。</excerpt>
+      <keywords>產出 (Output) | 成果 (Outcome) | 盲目執行 SOP | 價值思考</keywords>
+      <date>10-11</date>
+      <url>/2025/10/11/monkeys-on-the-mountain/outcome-vs-output-digging-hole/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>技術債還能慢慢拖，健康債你拖得起嗎</title>
+      <subtitle>破解以後再說陷阱與 AI 時代效率平衡</subtitle>
+      <excerpt>當資深程序猿忽視手部發麻與系統重構，直到危機全面爆發。為什麼『以後再說』是職涯最危險的藉口？本篇還原 Project Banana Paradise AI 中代碼品質與身體警訊的博弈，帶您探討焦慮引發的拖延行為，並學習如何為未來的自己省下時間。</excerpt>
+      <keywords>技術債 | 以後再說陷阱 | 時間管理 | 職場焦慮</keywords>
+      <date>10-10</date>
+      <url>/2025/10/10/monkeys-on-the-mountain/technical-debt-health-debt/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>寫出 Bug 先別急著抓戰犯</title>
+      <subtitle>從職場獵巫轉向 AI 輔助的無指責檢討</subtitle>
+      <excerpt>當系統反覆崩潰，團隊陷入互怪的『甩鍋閉環』。抓戰犯真的是解決問題的最佳路徑嗎？本篇分享『無指責檢討會』的魔力，教您如何將關注點從『誰搞砸了』轉向『系統哪裡錯了』，透過修補流程漏洞與自動化測試，消滅未來的救火成本。</excerpt>
+      <keywords>獵巫時刻 | 無指責檢討會 | 甩鍋閉環 | 流程漏洞</keywords>
+      <date>10-09</date>
+      <url>/2025/10/09/monkeys-on-the-mountain/blameless-postmortem-witch-hunt/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別讓螺絲釘分工毀掉你的工程視野</title>
+      <subtitle>拒絕成為 AI 協作時代下的職場齒輪</subtitle>
+      <excerpt>當專案被拆解成數百個微服務時，有人一輩子只負責調整『香蕉皮滑度』。極致分工究竟是提升效率，還是將開發者轉化為齒輪猴子？本篇還原 Project Banana Paradise AI 中專業化陷阱的荒謬日常，警示 AI 時代下『工人智慧』的被取代風險，提倡從極致深度轉向跨領域連結的寬度。</excerpt>
+      <keywords>超專業化分工 | 微服務陷阱 | 溝通成本 | 齒輪猴子</keywords>
+      <date>10-08</date>
+      <url>/2025/10/08/monkeys-on-the-mountain/specialization-trap-gear-monkey/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>打造 AI 時代學習型組織</title>
+      <subtitle>破解技術選型單一化並擁抱多元實踐</subtitle>
+      <excerpt>當整座山只剩下完美的 KPI 香蕉時，一場瘟疫卻讓猴子們驚覺失去應對變化的能力。為什麼過於穩定的環境反而扼殺未來？本篇還原 Project Banana Paradise AI 中的環境詛咒，探討技術選型單一如何剝奪競爭力，並分享如何打造具備韌性的學習型組織。</excerpt>
+      <keywords>學習型組織 | 技術選型 | 環境詛咒 | 職涯成長</keywords>
+      <date>10-07</date>
+      <url>/2025/10/07/monkeys-on-the-mountain/learning-org-against-monoculture/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>老闆天天有新點子，開發節奏怎麼保</title>
+      <subtitle>設定 Sprint Goal 守護 AI 核心路徑</subtitle>
+      <excerpt>當評審猿帶著『絕妙點子』闖入山洞時，團隊陷入開會、切換、歸零的惡性循環。為什麼頻繁的指令切換會導致產出歸零？本篇還原 Project Banana Paradise AI 中的專注力災難，分享如何透過『衝刺目標』建立雜訊過濾器，保護團隊最寶貴的資產——不被打擾的時間。</excerpt>
+      <keywords>靈光一閃 | 衝刺目標 | 神聖專注期 | 敏捷開發</keywords>
+      <date>10-06</date>
+      <url>/2025/10/06/monkeys-on-the-mountain/sprint-goal-vs-flash-idea/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>技術選擇困難症的自救指南</title>
+      <subtitle>四維評估框架助你理智破解 AI 決策困境</subtitle>
+      <excerpt>在 KPI 泡沫破裂後，猴群面臨艱難抉擇：是清理爬滿毒蟲的 A 樹，還是攀登未知的 B 樹？本篇探討專案中『選擇』的藝術，分享四維度決策框架：資源、喜歡、自信與一致性，助您在『應該做』與『真心想做』之間找到能激發價值的香蕉樹。</excerpt>
+      <keywords>決策框架 | 職涯選擇 | 專案優先級 | 資源評估</keywords>
+      <date>10-05</date>
+      <url>/2025/10/05/monkeys-on-the-mountain/decision-framework-two-trees/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>提交行數越多代表你工作越努力嗎</title>
+      <subtitle>破解代理指標找回軟體開發真實生產力</subtitle>
+      <excerpt>當團隊本週完成 87 項任務時，評審猿正在慶祝虛假勝利。為什麼數量指標會掩蓋真實價值缺失？本篇還原 Project Banana Paradise AI 中團隊透過拆解瑣碎 Bug 刷數據的過程，探討代理指標如何導致團隊戲精化，並定義時間管理的真諦：管理價值，而非數量。</excerpt>
+      <keywords>代理指標 | 虛假生產力 | KPI 陷阱 | 價值管理</keywords>
+      <date>10-04</date>
+      <url>/2025/10/04/monkeys-on-the-mountain/proxy-metric-task-splitting/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>團隊指令與對話實踐</title>
+      <subtitle>破解 SOP 陷阱並重塑 AI 技術創造力</subtitle>
+      <excerpt>當標準作業流程變成不容質疑的聖旨，團隊離災難就不遠了。本篇還原 Project Banana Paradise AI 中關於『香蕉黃按鈕』的爭論，解析指令文化如何透過『別問照做』扼殺思考，並探討如何將成員從齒輪轉化為副駕駛，重塑對話文化。</excerpt>
+      <keywords>SOP 僵化 | 指令文化 | 對話文化 | 創造力扼殺</keywords>
+      <date>10-03</date>
+      <url>/2025/10/03/monkeys-on-the-mountain/sop-command-vs-dialogue/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>不說話的會議反而效率最高嗎</title>
+      <subtitle>建立職場真實溝通機制與 AI 同步策略</subtitle>
+      <excerpt>當評審猿質疑效率時，會議室陷入死寂，但私下頻道卻早已炸鍋。為什麼『提出問題』在某些團隊會成為禁忌？本篇還原 Project Banana Paradise AI 中的『沉默裂縫』現象，探討對懲罰與權威的恐懼如何阻礙真話，並學習如何將私下真心話帶回會議桌。</excerpt>
+      <keywords>心理安全感 | 溝通失靈 | 虛假和諧 | 團隊信任</keywords>
+      <date>10-02</date>
+      <url>/2025/10/02/monkeys-on-the-mountain/silent-meeting-private-noise/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前後端不要再天天吵架了</title>
+      <subtitle>用 Mock Server 與 AI 終結超痛苦的 API 聯調災難</subtitle>
+      <excerpt>當精美介面遇上強大 API 卻整合失敗時，為什麼結果是一片空白？本篇還原 Project Banana Paradise AI 中前後端『各自發展』引發的災難，探討如何利用『API 契約』與 Mock Server 實現並行開發，將模糊假設轉化為清晰規範。</excerpt>
+      <keywords>API 契約 | 前後端協作 | 並行開發 | 系統整合</keywords>
+      <date>10-01</date>
+      <url>/2025/10/01/monkeys-on-the-mountain/api-contract-collaboration/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>第一行髒程式碼是怎麼毀掉系統的</title>
+      <subtitle>用破窗效應看技術債引發的連鎖崩潰</subtitle>
+      <excerpt>一個小數點 Bug 如何癱瘓整個供應鏈？本篇還原 Project Banana Paradise AI 的事故追兇過程，深入解析專案中的『破窗效應』。我們將探討數據格式、感應器偏差與死鎖如何交織反噬，揭示關係技術債的代價，並教您如何修補系統裂縫。</excerpt>
+      <keywords>破窗效應 | 連鎖反應 | 系統雪崩 | 初期共創</keywords>
+      <date>09-30</date>
+      <url>/2025/09/30/monkeys-on-the-mountain/broken-window-cascade-failure/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>接手前人的屎山程式碼該怎麼活下來</title>
+      <subtitle>用 AI 輔助知識傳承終結技術斷層</subtitle>
+      <excerpt>當英雄程序猿晉升為管理猿後，留下了一座缺乏文件的『程式碼屎山』。為什麼最懂系統的人反而成了最陌生的監工？本篇還原 Project Banana Paradise AI 中的技術斷層悲劇，探討新進猴子如何在沒有指南針的迷宮中被迫建造 AI 神廟，解析組織中的權責不符與技術債轉嫁。</excerpt>
+      <keywords>屎山代碼 | 知識傳承 | 技術斷層 | 權責不符</keywords>
+      <date>09-29</date>
+      <url>/2025/09/29/monkeys-on-the-mountain/legacy-code-shitting-mountain/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>發布前夕的死寂通常是災難的前兆</title>
+      <subtitle>揭露職場沉默成本守護 AI 系統穩定度</subtitle>
+      <excerpt>在上線前夕，一位發現致命 Bug 的程序猿選擇了沉默。為什麼『提出問題』會比『隱瞞問題』更危險？本篇還原 Project Banana Paradise AI 發布前的風暴，揭示報喜不報憂的文化如何導致系統崩潰，並探討如何建立心理安全感，守護專案免於可預見的災難。</excerpt>
+      <keywords>心理安全感 | 職場沉默 | 報喜不報憂 | 團隊溝通</keywords>
+      <date>09-28</date>
+      <url>/2025/09/28/monkeys-on-the-mountain/silence-ruined-release/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>破解職場甩鍋與系統錯誤</title>
+      <subtitle>審視流程漏洞並提升 AI 開發穩定性</subtitle>
+      <excerpt>當智慧蕉倉庫存對不攏時，管理猿一句『你想清楚就好』，將複雜的系統性問題全塞給了程序猿。為什麼領導者應審視流程而非單純責備個體？本篇還原 Project Banana Paradise AI 中一場孤獨的偵探之旅，揭開硬體 API、潛規則與歷史技術債交織的真相，助您識別並對抗問 A 答 B 的溝通陷阱。</excerpt>
+      <keywords>系統性錯誤 | 職場甩鍋 | 問 A 答 B | 流程漏洞</keywords>
+      <date>09-27</date>
+      <url>/2025/09/27/monkeys-on-the-mountain/systematic-error-backpack/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>一天被打斷 20 次的工程師怎麼專注</title>
+      <subtitle>擊退職場雜訊建立 AI 時代的高效心流</subtitle>
+      <excerpt>核心程序猿常因權責不清而淪為『人肉查詢機』。為什麼開發者總是無法進入『心流』狀態？本篇還原程序猿被撈報表、埋追蹤碼、開無用會打斷的一天，探討職場雜訊如何摧毀專業價值，並提供數位環境清理與專注時段設定的實戰策略。</excerpt>
+      <keywords>專注力管理 | 職場雜訊 | 心流 | 權責模糊</keywords>
+      <date>09-26</date>
+      <url>/2025/09/26/monkeys-on-the-mountain/protect-flow-against-noise/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>軟體職場溝通與對焦實踐</title>
+      <subtitle>破解模糊指令並落實 AI 高品質開發</subtitle>
+      <excerpt>當評審猿丟下『給我搞定 Bug』的模糊指令後，團隊面對 87 個待辦事項陷入集體迷茫。為什麼單向指令會導致團隊在錯誤的道路上狂奔？本篇還原 Project Banana Paradise AI 中的溝通崩潰現場，教您如何透過核心提問對焦目標，避免無效執行，找回團隊的共同行動力。</excerpt>
+      <keywords>單向指令 | 溝通地雷 | 待辦清單 | 職場對焦</keywords>
+      <date>09-25</date>
+      <url>/2025/09/25/monkeys-on-the-mountain/roar-87-todo-list/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>從願景到 MVP 落地實務</title>
+      <subtitle>軟體需求對齊與 AI 價值共創協作路徑</subtitle>
+      <excerpt>當評審猿怒吼著要一個『偉大系統』時，各團隊卻交出了無法整合的組件。為什麼霸氣的願景會演變成一場四不像的災難？本篇還原 Project Banana Paradise AI 中的『羊皮卷』悲劇，探討模糊指令如何引發認知不同步，並提出『共同編劇』與『最小可行性產品 (MVP)』的實戰策略。</excerpt>
+      <keywords>最小可行性產品 | 願景與規格 | 共同編劇 | 認知不同步</keywords>
+      <date>09-24</date>
+      <url>/2025/09/24/monkeys-on-the-mountain/mvp-vision-co-creation/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>局部最優化是怎麼把系統整垮的</title>
+      <subtitle>對齊團隊藍圖防止 AI 開發的系統性雪崩</subtitle>
+      <excerpt>當兩大明星團隊各自狂奔，追求極致精準與極致效率時，為什麼整合日卻迎來史詩級災難？本篇還原 Project Banana Paradise AI 中『鷹眼系統』與『神臂金剛』的整合悲劇，解析局部最佳化如何導致系統雪崩，並探討『共同長期計劃』作為團隊指南針的重要性。</excerpt>
+      <keywords>局部最佳化 | 系統整合 | 共同長期計劃 | 團隊藍圖</keywords>
+      <date>09-23</date>
+      <url>/2025/09/23/monkeys-on-the-mountain/sub-optimization-crash/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>當工程師開始安靜離職時你在想什麼</title>
+      <subtitle>重塑職場對話並提升 AI 時代協作動力</subtitle>
+      <excerpt>Project Banana Paradise AI 的首席程序猿 K 突然離職了。這並非臨時起意，而是一場長達六個月、被忽視的求救與熱情消耗。本篇還原職場中『安靜離職』的危險信號：當建議變成沉默，當爭論變成 LGTM。我們將探討技術債、短期 KPI 與長期願景的衝突，學會接住那些正在登出的靈魂。</excerpt>
+      <keywords>安靜離職 | 熱情消耗 | 技術債 | 團隊溝通</keywords>
+      <date>09-22</date>
+      <url>/2025/09/22/monkeys-on-the-mountain/quiet-quitting-signal/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>當 KPI 逼得工程師個個狂飆演技</title>
+      <subtitle>軟體開發中的量化指標迷思與真實績效</subtitle>
+      <excerpt>當 AI Monkey Dashboard 成為衡量一切的唯一標準，專案進入了『大演戲時代』。亮麗的綠燈背後，卻是腐爛在倉庫角落的香蕉。本篇還原 Project Banana Paradise AI 中致命的『量化迷思』陷阱，探討為何『看起來在做事』會取代『做對事』，並教您辨識報表上看不見的隱形價值。</excerpt>
+      <keywords>量化迷思 | KPI 陷阱 | 職場演技 | 隱形價值</keywords>
+      <date>09-21</date>
+      <url>/2025/09/21/monkeys-on-the-mountain/kpi-quantification-illusion/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>混亂系統下軟體成長實踐</title>
+      <subtitle>從 Project AI 探討組織演化與成長策略</subtitle>
+      <excerpt>Project Banana Paradise AI 計畫第一週生存報告出爐：亂序是唯一關鍵字。從儀表板戰爭到全團隊的 Debug 地獄，這座美麗的山頭處處是雷。本篇帶您透過『Chaordic (亂序)』理論，重新定義專案中的衝突與混亂，揭示偉大的系統如何在一片富饒的混亂中最終成型。</excerpt>
+      <keywords>Chaordic | 亂序組織 | 專案生存 | 系統演化</keywords>
+      <date>09-20</date>
+      <url>/2025/09/20/monkeys-on-the-mountain/chaordic-system-growth/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別急著改 Bug，你定義對問題了嗎</title>
+      <subtitle>對齊專案溝通避免在 AI 協作中互相甩鍋</subtitle>
+      <excerpt>當『鷹眼系統』被回報嚴重延遲時，前端、後端與維運團隊陷入了長達一整夜的甩鍋大戰。為什麼大家都努力了，問題卻依然存在？本篇透過『香蕉園與檳榔園』的經典寓言，解析專案開發中常見的認知失調與問題定義錯誤。我們將探討如何透過『對齊認知』避免無效加班，並學習在下達指令前先問：『你說的慢，究竟是哪種慢？』</excerpt>
+      <keywords>問題定義 | 職場甩鍋 | 認知落差 | 溝通對齊</keywords>
+      <date>09-19</date>
+      <url>/2025/09/19/monkeys-on-the-mountain/problem-definition-debug/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PM 提的「偽需求」怎麼逼瘋工程師</title>
+      <subtitle>用產品思維與 AI 協作挖掘核心價值</subtitle>
+      <excerpt>當傳播猿熱血宣告操作猿需要『更快的神臂金剛』時，程序猿閉關三天重構演算法，最終卻發現使用者只想要一個『手動暫停鈕』。本篇還原 Project Banana Paradise AI 中最常見的『我以為你需要』陷阱，教您如何透過核心提問挖掘真正的『Why』，避免在偽需求中瞎忙，這不僅是軟體開發的準則，更是人生規劃的深度啟示。</excerpt>
+      <keywords>偽需求陷阱 | 使用者體驗 | 根本原因分析 | 產品思維</keywords>
+      <date>09-18</date>
+      <url>/2025/09/18/monkeys-on-the-mountain/fake-requirement-trap/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>直覺 vs 數據，工程師該聽誰的</title>
+      <subtitle>如何在 AI 時代協作做出最合理的技術決策</subtitle>
+      <excerpt>當 99% 的模擬效率數據撞上『雨天濕滑樹幹』的實務挑戰，團隊該如何抉擇？本篇還原 Project Banana Paradise AI 中明星模組『神臂金剛』引發的內戰，帶您探討數據驅動與隱性知識的平衡藝術，學會從說服轉向理解，避免『我是對的』引發的資源內耗。</excerpt>
+      <keywords>神臂金剛 | 數據驅動 | 隱性知識 | 職場溝通</keywords>
+      <date>09-17</date>
+      <url>/2025/09/17/monkeys-on-the-mountain/data-vs-experience-war/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別讓 Dashboard 變成你的數位腳鐐</title>
+      <subtitle>破解指標監控落實高品質專案溝通</subtitle>
+      <excerpt>當管理猿強推『AI Monkey Dashboard』數位監控工具時，為什麼會引發程序猿的激烈反抗？本篇透過『早起小猴子』的職場寓言，深度探討管理者的『為你好』如何變成開發者的『數位腳鐐』。我們將研究資源、喜好、自信與一致性這四個關鍵維度，教您如何看清對方的『叢林地圖』，化解工具導入與流程變革中的溝通障礙。</excerpt>
+      <keywords>AI Monkey Dashboard | 數位監控工具 | 價值觀衝突 | 溝通地圖分析</keywords>
+      <date>09-16</date>
+      <url>/2025/09/16/monkeys-on-the-mountain/dashboard-management-conflict/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>AI 專案啟動與角色演化實務</title>
+      <subtitle>程序猿與 AI 協作職場生存法則深鑽</subtitle>
+      <excerpt>在一座雲霧繚繞的山上，所有猴子們都追逐著一個夢想：最上等的香蕉。當 Project Banana Paradise AI 正式啟動，KPI 從天而降，山上猴子的生存法則也徹底改變。你會選擇成為埋頭打造系統的程序猿，還是用完美 Demo 驚艷全場的戲精猿？本篇帶您走進這個既熟悉又荒謬的開發世界，找回職場核心價值。</excerpt>
+      <keywords>AI 專案管理 | 程序猿與戲精猿 | 職場角色定位 | KPI 制度</keywords>
+      <date>09-15</date>
+      <url>/2025/09/15/monkeys-on-the-mountain/ai-project-startup-roles/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>軟體職涯覺醒與價值追尋</title>
+      <subtitle>從職場成功模板轉向 AI 時代核心成長</subtitle>
+      <excerpt>在 Project Banana Paradise AI 席捲全山頭之前，猴子們過著什麼樣的生活？這是一篇關於「演技」、「分工」與「猴聯網」起源的故事。我們將揭開『逆時鐘搖三下』的成功秘辛，看見程序猿、戲精猿與傳播猿的原始樣貌，並在『又回到最初的猿點』的歌聲中，迎接那場即將到來的 AI 浪潮。</excerpt>
+      <keywords>執行力提升建議 | 職場溝通策略 | 職場演技分析 | 猴聯網真相 | 職場自我價值 | 角色定位分析 | 職場生存學</keywords>
+      <date>09-14</date>
+      <url>/2025/09/14/monkeys-on-the-mountain/from-starting-to-giving-up-from-doing-to-talking/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>鬼滅之刃產屋敷耀哉的領導哲學</title>
+      <subtitle>願景驅動與分權治理的團隊管理</subtitle>
+      <excerpt>看過《鬼滅之刃：無限城篇》嗎？這篇鬼滅之刃觀後感將深入解析產屋敷耀哉的領導之道。小編結合科技業職場經驗，探討領導力建議、分權治理與組織管理技巧，助您在專業領域中建立穩健的制度與文化，成為點亮他人道路的職場領導者。</excerpt>
+      <keywords>領導力建議 | 組織管理技巧 | 鬼滅之刃觀後感 | 產屋敷耀哉分析 | 願景領導力 | 分權治理實踐 | 企業文化建設 | 團隊管理</keywords>
+      <date>08-19</date>
+      <url>/2025/08/19/kimetsu-no-yaiba/ubuyashiki-kagaya-lead-org/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>鬼滅之刃我妻善逸的刻意練習</title>
+      <subtitle>從雷之呼吸探索職涯發展方向</subtitle>
+      <excerpt>看過《鬼滅之刃》嗎？這篇鬼滅之刃觀後感將深入解析我妻善逸帶來的個人成長啟示。小編結合自身北漂與求學經驗，探討刻意練習的誤區與真實成長的意義，助您從善逸的「雷之呼吸」中找回自信，並在職涯發展中開創專屬的「第七型」。</excerpt>
+      <keywords>鬼滅之刃觀後感 | 我妻善逸分析 | 刻意練習心得 | 個人成長建議 | 職涯發展啟發 | 雷之呼吸第七型 | 成功模板誤區 | 心理韌性培養</keywords>
+      <date>08-10</date>
+      <url>/2025/08/10/kimetsu-no-yaiba/agatsuma-zenitsu-learn-one-thing/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>鬼王無慘的領導力陷阱</title>
+      <subtitle>從鬼滅辨識權力模型守護職涯</subtitle>
+      <excerpt>看過《鬼滅之刃》嗎？這篇鬼滅之刃觀後感將從鬼王鬼舞辻無慘的視角，解析現代職場的權力模型與生存學。小編將帶您看穿豬頭主管的領導力陷阱，並提供實用的領導力建議與面試技巧，助您在職場森林中找到對的出口，守護個人職涯發展。</excerpt>
+      <keywords>職場生存學 | 鬼滅之刃觀後感 | 領導力建議 | 職場負面主管 | 鬼舞辻無慘職場解析 | 中央集權管理 | KPI 淘汰賽 | 職場心理戰 | 存量與增量分析</keywords>
+      <date>08-10</date>
+      <url>/2025/08/10/kimetsu-no-yaiba/kibutsuji-muzan-boss/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>大哥沒有輸! 炎柱煉獄杏壽郎燃燒熱情的意義</title>
+      <subtitle>我會善盡我的職責與持續的人生戰場</subtitle>
+      <excerpt>看過《鬼滅之刃：無限列車篇》嗎？這篇觀後感將帶您從炎柱煉獄杏壽郎的視角，探討履行職責的意義與自我成長建議。小編結合工作十年的職場心得與人生體驗，分享如何燃燒內心熱情、守護信念，最終成為一個自己看得起的大人。</excerpt>
+      <keywords>炎柱煉獄杏壽郎觀後感 | 自我成長建議 | 鬼滅之刃無限城篇 | 履行職責的意義 | 職涯價值觀 | 成為出色的人 | 持續精進實踐 | 職場信念守護</keywords>
+      <date>08-09</date>
+      <url>/2025/08/09/kimetsu-no-yaiba/rengoku-kyoujurou-be-true-be-you/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>鬼滅之刃炎柱之職場心態與職涯發展</title>
+      <subtitle>將熱情轉換為履職動力並找回工作意義</subtitle>
+      <excerpt>看過《鬼滅之刃：無限列車篇》嗎？這篇炎柱觀後感將帶您深入探討煉獄杏壽郎的人生哲學。小編結合簡立峰先生的生涯故事，分享三階段的職涯發展建議，助您在職場追求績效的同時，也能守護初衷，成為一個能點燃他人火焰的職場強者。</excerpt>
+      <keywords>炎柱觀後感 | 職場心態建議 | 職涯發展階段 | 煉獄杏壽郎分析 | 工作意義找尋 | 職場強者養成 | 領導力 | 職責履行</keywords>
+      <date>08-08</date>
+      <url>/2025/08/08/kimetsu-no-yaiba/rengoku-kyoujurou-life-lessons/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>鬼滅之刃的職場情緒管理學</title>
+      <subtitle>從魘夢視角學習在高壓下保持冷靜的實戰心法</subtitle>
+      <excerpt>看過《鬼滅之刃：無限列車篇》嗎？這篇鬼滅之刃觀後感將從下弦之壹魘夢的視角，探討職場中的情緒管理技巧。小編結合業務代表的實戰故事，分享如何分離角色與情緒、提升職場心理韌性，讓您在面對挑戰時能游刃有餘，守護個人品牌。</excerpt>
+      <keywords>情緒管理技巧 | 鬼滅之刃觀後感 | 職場心理學建議 | 下弦之壹魘夢分析 | 提升職場心理韌性 | 分離角色與自我 | 職場生存之道 | 心理戰策略</keywords>
+      <date>08-02</date>
+      <url>/2025/08/02/kimetsu-no-yaiba/emotion-management/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>2025 AWS 台北高峰會心得</title>
+      <subtitle>台灣機房低延遲優勢與 AI 佈局</subtitle>
+      <excerpt>2025 AWS 台北 Region 正式啟用！本篇指南深度解析 AWS 台灣本地機房帶來的低延遲與資料落地優勢。我們將分享雲端高峰會亮點：從低軌衛星計畫、AI 算命應用到 GameDay 技術實戰演練。前 150 字直接回答 AWS 台北區域的核心價值，助您掌握高品質的雲端轉型契機，領取專屬開發者福利。</excerpt>
+      <keywords>AWS 台北 Region 優點 | AWS 雲端高峰會 2025 | 台灣雲端數據中心 | 低軌衛星通訊計畫 | 生成式 AI 實務應用 | AWS 台北區域價格 | 數位轉型策略</keywords>
+      <date>06-22</date>
+      <url>/2025/06/22/cloud-platform/2025-aws-taiwan-summit/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>回溯演算法的人生決策</title>
+      <subtitle>善用試錯、退一步與剪枝的關鍵思維</subtitle>
+      <excerpt>想學習 Backtracking 嗎？這篇回溯演算法教學將帶您理解其核心邏輯，並分享如何將其應用於人生決策建議。小編將深入解析試錯、回溯與剪枝技巧，助您在迷惘中勇敢退後一步，重新規劃最適合自己的成長路徑。</excerpt>
+      <keywords>回溯演算法教學 | Backtracking 應用 | 人生決策建議 | 剪枝技巧演算法 | 職涯規劃策略 | 試錯成本 | 人生演算法</keywords>
+      <date>06-08</date>
+      <url>/2025/06/08/life-thinking-algorithm/backtracking-in-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Priority Queue 優先佇列權重排序</title>
+      <subtitle>打破 FIFO 綁架並透過指標定義找回生活主動權</subtitle>
+      <excerpt>總覺得時間不夠用嗎？這篇 Priority Queue 教學將帶您理解優先佇列的核心邏輯，並分享如何透過權重排序提升職場效率的建議。小編將演算法應用於待辦清單管理，助您從堆積如山的雜事中，精準找出當下最值得投入的目標，奪回人生的主動權。</excerpt>
+      <keywords>Priority Queue 教學 | 優先佇列應用 | 職場效率建議 | 權重排序策略 | 時間管理技巧 | 人生演算法 | 軟體工程師思維</keywords>
+      <date>06-08</date>
+      <url>/2025/06/08/life-thinking-algorithm/priority-queue-in-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>DFS vs BFS 教學之職涯探索建議</title>
+      <subtitle>深度與廣度優先搜尋對職場性格分析之啟示</subtitle>
+      <excerpt>正在為職涯選擇感到迷惘嗎？這篇 DFS vs BFS 教學將帶您理解深度優先與廣度優先搜尋的核心邏輯。小編將演算法應用於職場性格分析，分享如何根據不同人生階段選擇最適合的探索策略，助您在多變的環境中找到職涯的最優解。</excerpt>
+      <keywords>DFS vs BFS 教學 | 深度優先搜尋應用 | 廣度優先搜尋實例 | 職涯探索建議 | 職場性格分析 | 人生演算法 | 軟體工程師職涯</keywords>
+      <date>06-05</date>
+      <url>/2025/06/05/life-thinking-algorithm/dfs-vs-bfs-in-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>動態規劃的經驗累積與自我成長</title>
+      <subtitle>以局部最優解實踐高效率學習</subtitle>
+      <excerpt>覺得動態規劃很難嗎？這篇動態規劃教學將帶您理解其核心邏輯，並分享如何將 DP 思維應用於高效率學習建議。小編將演算法比喻為 RPG 打怪升級，助您在職場與生活中善用過去經驗，透過局部最優解的累積，打造出理想的人生地圖。</excerpt>
+      <keywords>動態規劃教學 | Dynamic Programming 應用 | 高效率學習建議 | 局部最優解 | 職涯成長策略 | 重複子問題 | 最優子結構 | 人生演算法</keywords>
+      <date>05-28</date>
+      <url>/2025/05/28/life-thinking-algorithm/dynamic-programming-in-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>背包問題的價值排序與時間管理</title>
+      <subtitle>以斷捨離實踐生命容量分配</subtitle>
+      <excerpt>正在為時間分配感到焦慮嗎？這篇背包問題教學將帶您理解 Knapsack Problem 的核心邏輯，並分享如何應對時間管理焦慮的建議。小編將演算法應用於生活價值排序，探討捨棄與獲得的藝術，助您在有限的人生容量中，裝進真正對自己有價值的選擇。</excerpt>
+      <keywords>背包問題教學 | Knapsack Problem 應用 | 時間管理建議 | 動態規劃背包問題 | 價值密度分析 | 人生價值排序 | 斷捨離實踐 | 人生演算法</keywords>
+      <date>05-28</date>
+      <url>/2025/05/28/life-thinking-algorithm/knapsack-in-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>最短路徑演算法之人生目標找尋建議</title>
+      <subtitle>運用 Dijkstra 邏輯與權重估算精準繪製個人成長地圖</subtitle>
+      <excerpt>想找到通往理想人生的捷徑嗎？這篇最短路徑演算法教學將帶您理解 Dijkstra 演算法的核心邏輯，並分享如何進行職涯規劃建議。小編將演算法應用於人生經歷的圖論分析，助您在多變的選擇中，精準計算成本與價值，繪製出專屬於您的成長地圖。</excerpt>
+      <keywords>最短路徑演算法教學 | Dijkstra 演算法應用 | 職涯規劃建議 | 人生目標設定 | 圖論與生涯選擇 | 人生演算法 | 最短路徑實踐</keywords>
+      <date>05-28</date>
+      <url>/2025/05/28/life-thinking-algorithm/shortest-path-in-your-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>半導體軟體工程師的真實職涯分享</title>
+      <subtitle>揭秘面試準備與高壓開發環境挑戰</subtitle>
+      <excerpt>想成為軟體工程師？本文為您提供半導體產業職涯規劃全攻略，涵蓋科技業面試準備、履歷優化、工程師轉職、薪資談判等關鍵資訊，助您在競爭激烈的軟體工程職涯中脫穎而出！</excerpt>
+      <keywords>軟體工程師 | 半導體產業職涯 | 科技業面試準備 | 職涯規劃全攻略 | 軟體工程職涯 | 履歷優化建議 | 轉職工程師</keywords>
+      <date>01-21</date>
+      <url>/2025/01/21/career/experience-sharing-tsmc-job/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 19 全面指南與功能開箱</title>
+      <subtitle>探索 Server Component 與 Actions 於非同步處理之優化</subtitle>
+      <excerpt>React 19 重磅登場，帶來哪些革命性變化？本文全面解析 React 19 的核心新功能，包括 Server Component, Actions, 新增 Hooks (如 useActionState, useOptimistic)，以及對樣式與資源載入的效能優化。深入了解如何運用這些特性，大幅提升開發者體驗與應用效能。</excerpt>
+      <keywords>React 19 | React Server Component | React Actions | React Hooks | React 效能優化 | React 開發者體驗 | 前端框架</keywords>
+      <date>12-14</date>
+      <url>/2024/12/14/react/react-v19-introduction/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Win11 介面恢復 Win10 舊版樣式</title>
+      <subtitle>改回傳統開始功能表、右鍵選單、檔案總管、舊版記事本</subtitle>
+      <excerpt>本篇 Windows 11 教學詳解如何在升級後保留舊版應用程式與熟悉的介面設定。從 WordPad 備份、右鍵選單改回、開始選單靠左對齊調整，到工作管理員、Fluent UI 與儲存空間管理工具的應用，助您無痛適應新系統。深入解析圓角設計與視覺疲勞的關係，打造兼具美感與效率的作業環境。</excerpt>
+      <keywords>Windows 11 舊版應用程式保留 | Windows 11 介面設定教學 | WordPad 備份指南 | Windows 11 右鍵選單改回 | Windows 11 開始選單調整 | Fluent UI 視覺設計 | Windows 11 儲存空間管理 | 視覺疲勞優化 | 剪貼簿歷史紀錄</keywords>
+      <date>12-08</date>
+      <url>/2024/12/08/windows11/how-to-retain-old-app-versions-or-interface-settings-in-windows-11/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Windows 11 升級繞過 TPM 策略</title>
+      <subtitle>硬體需求與 ESU 延長支援之企業無痛遷移方案</subtitle>
+      <excerpt>本篇 Windows 11 升級指南詳解如何繞過 TPM 2.0 限制，協助低效能設備延續壽命。深入探討 Windows 10 EOS (終止支援) 的應對策略，包含 ESU 付費更新、雲端桌面 (VDI) 部署以及 ChromeOS Flex 轉型方案。提供個人與企業在預算考量下的全方位系統升級決策建議。</excerpt>
+      <keywords>Windows 11 升級指南 | 繞過 TPM 2.0 教學 | 低效能設備升級 Windows 11 | Windows 10 終止支援 EOS | 系統升級策略 | 企業 Windows 11 升級 | ESU 擴展安全更新 | ChromeOS Flex 教學 | 虛擬桌面 VDI | 註冊表修改 Windows 11</keywords>
+      <date>12-05</date>
+      <url>/2024/12/05/windows11/ways-to-windows11/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Windows 11 Power Automate 自動化</title>
+      <subtitle>運用低程式碼 RPA 平台功能實現重複性任務優化</subtitle>
+      <excerpt>在 Windows 11 中，Power Automate 成為提升工作效率的強大工具。這是一個低程式碼平台，旨在幫助使用者輕鬆管理和優化日常工作流程，透過自動執行重複性任務，節省時間並提高生產力。</excerpt>
+      <keywords>Windows 11 Power Automate 教學 | 自動化工作流程實作 | Power Automate RPA 指南 | 低程式碼自動化平台 | 企業工作效率提升 | 重複性任務自動化 | Power Automate 應用案例 | RPA 機器人流程自動化</keywords>
+      <date>11-27</date>
+      <url>/2024/11/27/windows11/windows11-power-automate/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Windows 11 Quick Assist 遠端協助教學</title>
+      <subtitle>RDP 場景比較以提升高品質之協作安全性</subtitle>
+      <excerpt>本篇 Windows 11 Quick Assist 教學詳解如何運用內建工具進行遠端協助。透過實際操作步驟，解析如何快速解決電腦問題並提升協作安全性。對比 RDP 遠端桌面功能，助您在技術支援、家庭互助與遠距辦公場景中選擇最合適的遠端支援軟體方案。</excerpt>
+      <keywords>Windows 11 Quick Assist 教學 | 遠端協助工具 Windows 11 | 電腦問題解決方案 | 遠端支援軟體 | Quick Assist 使用指南 | RDP vs Quick Assist | 遠距辦公工具 | Windows 11 安全性 | 免安裝遠端工具</keywords>
+      <date>11-25</date>
+      <url>/2024/11/25/windows11/windows11-quick-assist/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Windows 11 專注功能與 ToDo 任務管理</title>
+      <subtitle>整合 Spotify 播放器以告別 distractions 提升效率</subtitle>
+      <excerpt>深入解析 Windows 11 專注功能，結合 ToDo 任務管理與番茄工作法，助您有效提升工作效率。本文詳解如何設定通知、整合 Spotify 與 Microsoft To Do，讓您在數位時代中保持專注，輕鬆管理任務，告別 distractions。</excerpt>
+      <keywords>Windows 11 專注功能教學 | ToDo 任務管理工具 | 番茄工作法實踐 | 工作效率提升方法 | Microsoft To Do 整合 | Windows 11 生產力 | 數位時代專注力 | Spotify 整合工作</keywords>
+      <date>11-21</date>
+      <url>/2024/11/21/windows11/windows11-focus/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Windows 11 Phone Link 跨裝置協作</title>
+      <subtitle>整合 Android 攝影機與 iPhone 連結以打造數位生活</subtitle>
+      <excerpt>深入探索 Windows 11 Phone Link (手機連結) 功能，實現手機與電腦的極致無縫協作。本指南詳解螢幕投影、Nearby Sharing 檔案分享、以及 Android 手機轉網路攝影機等進階技巧。同時解析 iOS 在 Windows 11 上的支援現況，助您跨越系統藩籬，全面提升遠距辦公與數位生活體驗。</excerpt>
+      <keywords>Windows 11 Phone Link 功能 | 手機連結 Windows 11 | 螢幕投影教學 | 檔案分享 Windows 11 | Android 手機網路攝影機 | iPhone 連結 Windows 11 | 跨裝置協作實務 | Nearby Sharing 鄰近分享 | 數位轉型工具</keywords>
+      <date>11-19</date>
+      <url>/2024/11/19/windows11/windows11-phone-link/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>二分搜尋法教學與人生決策建議指南</title>
+      <subtitle>最佳停下策略與 37% 法則應用之生活演算法實踐</subtitle>
+      <excerpt>想提升決策效率嗎？這篇二分搜尋法教學將帶您理解其核心邏輯，並結合「最佳停下策略」分享人生決策建議。小編將演算法比喻為在沙灘撿貝殼，助您在有限的時間內，精準找到職涯與生活中的最優解，珍惜每一場不容錯過的精彩瞬間。</excerpt>
+      <keywords>二分搜尋法教學 | 最佳停下策略 | 人生決策建議 | Binary Search 原理 | 37% 法則應用 | 二分搜尋法實作 | 人生演算法</keywords>
+      <date>10-27</date>
+      <url>/2024/10/27/life-thinking-algorithm/binary-search-in-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 模組管理工具 npm pnpm bun</title>
+      <subtitle>套件管理器優缺點與效能及 Monorepo 適用性</subtitle>
+      <excerpt>想知道該為專案選擇哪種 Node.js 模組管理工具嗎？本文深度比較 npm、pnpm、yarn 與 bun 的優缺點。前 150 字直接回答核心選型定義，並透過生動的御三家比喻解析各工具在安裝速度、磁碟空間與 Monorepo 上的表現，助您根據專案規模做出最佳決策。</excerpt>
+      <keywords>Node.js 模組管理工具比較 | npm vs pnpm vs yarn | bun 效能測試 | JavaScript 套件管理器 | Monorepo 工具推薦 | 前端開發工作流</keywords>
+      <date>10-13</date>
+      <url>/2024/10/13/javascript/javascript-module-management-tool/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>貪婪演算法的職涯決策建議</title>
+      <subtitle>避免局部最優解的短視陷阱</subtitle>
+      <excerpt>正在為人生選擇感到焦慮嗎？這篇貪婪演算法教學將帶您理解 Greedy Algorithm 的核心邏輯，並分享如何避免陷入短視決策的建議。小編將演算法結合職場十年體悟，探討當下最佳解與全域最優解的差異，助您在追求績效與 KPI 的同時，也能找到真正的自我價值。</excerpt>
+      <keywords>貪婪演算法教學 | Greedy Algorithm 原理 | 人生決策建議 | 局部最優解 vs 全域最優解 | 職涯規劃思考 | 強化學習應用 | 人生演算法</keywords>
+      <date>10-06</date>
+      <url>/2024/10/06/life-thinking-algorithm/greedy-algorithm-for-your-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 模組化演進從 ESM 到 AI</title>
+      <subtitle>分析遠端動態生成元件趨勢</subtitle>
+      <excerpt>想了解 JavaScript 模組化如何影響前端開發嗎？本文深入解析從 React 元件化革命到 ESM 標準、Module Federation 與 Web Components 的演進歷程。前 150 字直接回答模組化核心價值，並探討 LLM 如何驅動前端開發進入「文藝復興」時代，助您掌握現代前端架構的未來趨勢。</excerpt>
+      <keywords>JavaScript 模組化教學 | ESM (ECMAScript Modules) | React 元件化革命 | Module Federation 微前端 | Web Components 應用 | LLM 生成元件 | 前端開發趨勢</keywords>
+      <date>10-03</date>
+      <url>/2024/10/03/javascript/javascript-module/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Zustand 輕量級狀態管理教學</title>
+      <subtitle>分析 Slice Pattern 與 Redux 差異之高品質選型策略</subtitle>
+      <excerpt>想尋找更輕量的 React 狀態管理方案嗎？本篇 Zustand 教學將帶你深入了解這款極簡狀態管理工具。我們將分析 Zustand 優點、對比 Redux 的局限性，並透過實戰範例介紹 Slice Pattern、持久化與 immer 整合，助你大幅提升專案開發效率。</excerpt>
+      <keywords>Zustand 教學 | React 狀態管理 | Zustand 範例 | Zustand Slice Pattern | Zustand vs Redux</keywords>
+      <date>10-02</date>
+      <url>/2024/10/02/react/react-store-zustand/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React Hooks 核心機制與效能優化</title>
+      <subtitle>應用 State 與 Effect 實戰範例提升高品質開發效率</subtitle>
+      <excerpt>深入了解 React Hooks 教學，掌握 useState 與 useEffect 的核心用法。本文詳細對比類別元件與函式元件，深入分析 React Hooks 優點與缺點，並提供實用的效能優化策略，助您透過實戰範例打造高效能的 React 應用。</excerpt>
+      <keywords>React Hooks 教學 | useState 範例 | useEffect 教學 | React 效能優化 | React Hooks 優點</keywords>
+      <date>08-17</date>
+      <url>/2024/08/17/react/react-hooks/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Vite 環境變數管理與部署優化</title>
+      <subtitle>提升前端開發流程與 CI CD 穩定性</subtitle>
+      <excerpt>深入探討 Vite 專案中環境變數的關鍵管理，助您簡化前端開發與 CI/CD 流程。了解如何有效設定與應用 Vite 環境變數，確保多環境部署的穩定與彈性。</excerpt>
+      <keywords>Vite 環境變數教學 | 前端環境配置 | CI/CD 環境管理 | JavaScript 環境變數 | Vite 專案部署 | 多環境部署策略 | Vite TypeScript | VITE_ 前綴規範</keywords>
+      <date>05-30</date>
+      <url>/2024/05/30/tool-vite-system-env/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Reactjs 十年回顧與技術演進</title>
+      <subtitle>從 Hooks 革命到 Server Components</subtitle>
+      <excerpt>Reactjs 自 2013 年問世以來已走過十年。本文深度回顧 Reactjs 的演進歷程，從最初的單向資料流、Hooks 革命到即將到來的 React 19 新特性。我們將探討 React 生態系如何重塑前端開發體驗，並分析 Zustand、SWR 與 Server Components 在現代架構中的角色。</excerpt>
+      <keywords>Reactjs 十年回顧 | React 19 新特性 | 前端開發體驗進化 | 元件化設計架構 | React 生態系演進 | Hooks 革命 | Server Components 應用 | Zustand 狀態管理</keywords>
+      <date>04-06</date>
+      <url>/2024/04/06/react/react-10-years-developer-experience/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>優化 CLS 提升網頁視覺穩定</title>
+      <subtitle>用 Pagespeed 偵測修復佈局偏移</subtitle>
+      <excerpt>網頁內容老是跳來跳去嗎？本篇指南深入解析 Cumulative Layout Shift (CLS) 指標。我們將分享如何運用 Pagespeed Insights 偵測問題、指定圖片尺寸與預留廣告空間等 CLS 修正技巧。前 150 字直接回答 CLS 定義，助您改善網頁視覺穩定性，全面提升網站性能與搜尋排名。</excerpt>
+      <keywords>Cumulative Layout Shift (CLS) 優化 | CLS 修正技巧 | Web Vitals 改善 | 網頁視覺穩定性 | Pagespeed Insights 分析 | 預留圖片空間 | 網站效能優化</keywords>
+      <date>02-02</date>
+      <url>/2024/02/02/cumulative-layout-shift/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>AdSense 新加坡稅務申報</title>
+      <subtitle>申請台灣居住者證明以避開雙重課稅</subtitle>
+      <excerpt>身為台灣的 Google AdSense 創作者，卻被要求提交新加坡稅務資訊？本篇指南手把手教您如何透過財政部稅務入口網申請「個人居住者證明」，並在 AdSense 後台完成申報。前 150 字直接回答稅務證明的必要性，助您適用台星租稅協定，省下高達 10%~30% 的預扣稅金，保住辛苦賺來的廣告分潤。</excerpt>
+      <keywords>Google AdSense 新加坡稅務 | 個人居住者證明申請 | 財政部稅務入口網教學 | 避免雙重課稅 | AdSense 稅務申報流程 | 台灣創作者報稅 | 執行業務所得</keywords>
+      <date>01-28</date>
+      <url>/2024/01/28/google-adsense-tax-residency-certificate-for-singapore/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>專案規劃與產品管理從 Output 到 Outcome</title>
+      <subtitle>從 Persona 到 SCRUM 評估</subtitle>
+      <excerpt>專案總是超時或偏離目標嗎？本篇指南結合均一教育、矽谷阿雅與 Marty Cagan 的產品哲學，深度解析專案規劃與職涯發展的迭代邏輯。我們將解析「目標定義、問題識別、準則選擇、解決方案、取捨」的完整循環，並分享如何運用斐波那契數列評估難度。前 150 字直接回答產品管理定義，助您減少溝通成本，達成從 Output 到 Outcome 的質變。</excerpt>
+      <keywords>專案規劃流程 | 產品管理實踐 | Persona 人物誌範例 | SCRUM 點數估計 | 職涯發展策略 | 減少溝通成本 | Output vs Outcome | 敏捷專案管理</keywords>
+      <date>10-15</date>
+      <url>/2023/10/15/simplify-your-life/thinking-product-management/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>轉職工程師攻略成長型心態</title>
+      <subtitle>探索後疫情時代的技術選型、職涯發展與個人成長策略</subtitle>
+      <excerpt>想成功轉職工程師嗎？本篇攻略為您提供全面的職涯建議。我們將解析如何運用 STAR 原則優化履歷、評估職缺品質並建立積極的成長型心態 (Growth Mindset)。前 150 字直接回答轉職成功的關鍵，助您在競爭激烈的市場中精準定位，實現個人與職涯的持續成長。</excerpt>
+      <keywords>轉職工程師攻略 | STAR 履歷優化 | 成長型心態 Growth Mindset | 技術選型考量 | 軟體工程師職涯發展 | 面試準備建議 | 量化工作成果</keywords>
+      <date>10-14</date>
+      <url>/2023/10/14/simplify-your-life/career-growth-mindset/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>提升開發效率與 AI 工具應用高品質攻略</title>
+      <subtitle>實踐打字與閱讀除錯加速技巧打造高效工作流</subtitle>
+      <excerpt>想顯著提升開發效率嗎？本篇全攻略深入探討現代軟體開發中的加速策略。我們將解析 AI 工具 (如 Copilot) 應用、工作的選擇權衡、以及 React 元件從資料邏輯切割到元件化的重構實戰。前 150 字直接回答提升效率的核心路徑，助您在優化程式碼品質的同時實現產出最大化。</excerpt>
+      <keywords>提升開發效率 | 技術選型 | React 重構 | AI 開發工具 | CI/CD 工具 | 程式碼品質檢查 | DRY 原則 | 軟體工程效率</keywords>
+      <date>10-13</date>
+      <url>/2023/10/13/simplify-your-life/how-to-speed-up-coding/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>職場溝通升維思考降維執行</title>
+      <subtitle>高效任務拆解提升團隊協作力</subtitle>
+      <excerpt>職場溝通總是雞同鴨講嗎？本篇指南深入探討如何在有限注意力下實現高效溝通。我們將解析任務分類與規劃、升維思考確認方向、以及降維執行降低成本的策略。前 150 字直接回答高效溝通的核心定義，助您告別無效開會，透過精準的訊息投放與任務拆解，實現每天早點下班的目標。</excerpt>
+      <keywords>職場溝通技巧 | 升維思考降維執行 | 專案管理方法論 | 任務規劃流程 | 降低溝通成本 | 訊息投放策略 | 系統回顧檢討</keywords>
+      <date>10-12</date>
+      <url>/2023/10/12/simplify-your-life/thinking-communication/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>高效會議指南優化開會流程</title>
+      <subtitle>從命題定義、會議型態到輔助工具，提升職場協作效率</subtitle>
+      <excerpt>您是否也深陷無效會議的泥淖？本篇高效會議指南深入探討優化開會流程的核心策略。我們將解析如何明確定義會議命題、避免訊息過載並掌握精準的提問技巧。前 150 字直接回答高效會議的定義，助您透過結構化的溝通與輔助工具，讓每一場會議都能產出實質結論與決策。</excerpt>
+      <keywords>高效會議流程 | 開會溝通技巧 | Daily Scrum 優化 | 精準提問法 | 專案管理工具 | 團隊協作效率 | 會議記錄要點</keywords>
+      <date>10-11</date>
+      <url>/2023/10/11/simplify-your-life/career-meeting/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>軟體工程文件撰寫指南</title>
+      <subtitle>從 README 開始提升團隊非同步溝通</subtitle>
+      <excerpt>想讓您的技術影響力長存嗎？本篇軟體工程文件撰寫指南探討如何透過高品質文件提升團隊運作效率。我們將解析文件目的、目標受眾（PM、工程師）分析，並分享 README.md 與 Quick Start 的撰寫實務。前 150 字直接回答文件價值，助您在技術分享、進度報告與離職交接中實現高效的非同步溝通。</excerpt>
+      <keywords>軟體工程文件教學 | README.md 撰寫技巧 | 離職交接文件 | 技術文件分類 | 非同步溝通優勢 | 知識管理與留存 | 專案快速入門指南</keywords>
+      <date>10-10</date>
+      <url>/2023/10/10/simplify-your-life/how-to-write-documentation/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>職場提問技巧指南實現高品質精準溝通</title>
+      <subtitle>實踐提問智慧與 3C 問句有效描述並重現問題</subtitle>
+      <excerpt>想在職場中快速獲得解答嗎？本篇提問技巧指南教您如何精準溝通。我們將解析 Problem 與 Question 的差異，分享提問前必備的 7 個準備步驟與 3C 問句實務範例。前 150 字直接回答提問核心，助您在專案協作中告別通靈，透過清晰的問題定義與重現方法，實現個人與團隊的高效成長。</excerpt>
+      <keywords>職場提問技巧 | 提問的智慧 | Problem 與 Question | 3C 問句範例 | 如何描述 Bug | 職場溝通策略 | 精準提問法</keywords>
+      <date>10-09</date>
+      <url>/2023/10/09/simplify-your-life/how-to-ask-questions/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>提升開發者體驗實踐指南</title>
+      <subtitle>優化尋找、閱讀與修改流程，打造高品質的前端開發者體驗 (DX)</subtitle>
+      <excerpt>想提升軟體開發效率嗎？本篇指南深入探討開發者體驗 (DX) 的核心優化策略。我們將解析如何透過「程式碼 SEO」提升程式碼的可發現性，並運用 SOLID 原則強化系統架構。前 150 字直接回答 DX 定義，助您減少在程式碼中「尋寶」的時間成本，打造更彈性、易讀且易於維護的開發環境。</excerpt>
+      <keywords>開發者體驗 DX | 程式碼 SEO | SOLID 原則實踐 | 命名規範建議 | 軟體開發效率優化 | 前端架構設計 | 程式碼維護成本</keywords>
+      <date>10-08</date>
+      <url>/2023/10/08/simplify-your-life/thinking-developer-experience/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>最小知識原則與迪米特法則重構實踐指南</title>
+      <subtitle>從離職哲學看 Law of Demeter 封裝去耦合</subtitle>
+      <excerpt>想降低系統的脆弱性嗎？本篇指南深度解析最小知識原則 (Least Knowledge Principle)，又稱迪米特法則。我們將透過職場離職與家庭收納的比喻，探討為何模組不應了解過多細節。前 150 字直接回答原則核心，助您透過封裝與解除「鏈式調用」，提升程式碼的可維護性與團隊協作穩定性。</excerpt>
+      <keywords>最小知識原則 定義 | 迪米特法則 Law of Demeter | 軟體架構設計原則 | 程式碼重構範例 | 去耦合技巧 | 鏈式調用風險 | 封裝與抽象化</keywords>
+      <date>10-07</date>
+      <url>/2023/10/07/simplify-your-life/least-knowledge-principle/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>里氏替換原則 LSP 深度指南與高品質實踐</title>
+      <subtitle>實施 SOLID LSP 契約式設計優化複用相容性</subtitle>
+      <excerpt>想提升系統的穩定性與可互換性嗎？本篇指南深入探討 SOLID 原則中的「里氏替換原則」(LSP)。我們將透過抽屜收納與 RPG 遊戲設計的比喻，解析子類別如何完美替代基礎類別。前 150 字直接回答 LSP 核心定義，結合 API 版本化等契約式設計實務，助您打造易於擴展且具備高度向下相容性的軟體架構。</excerpt>
+      <keywords>里氏替換原則 定義 | LSP 教學 | SOLID 原則 LSP | 契約式設計 Design by Contract | 軟體架構設計 | 向下相容性 | RPG 遊戲開發重構</keywords>
+      <date>10-06</date>
+      <url>/2023/10/06/simplify-your-life/liskov-substitution-principle/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>介面隔離原則 ISP 深度指南 SOLID 實踐</title>
+      <subtitle>應用介面拆分技巧降低耦合與提高內聚優化擴展性</subtitle>
+      <excerpt>想建構高品質的軟體架構嗎？本篇指南深入探討 SOLID 原則中的「介面隔離原則」(ISP)。我們將透過 RPG 遊戲角色設計的實戰範例，解析如何將臃腫的介面拆分為專注、精簡的小介面。前 150 字直接回答 ISP 核心定義，助您減少不必要的程式碼依賴，提升系統的可讀性與維護性。</excerpt>
+      <keywords>介面隔離原則 教學 | ISP 定義 | SOLID 原則實踐 | 軟體架構設計 | 程式碼重構範例 | 降低耦合度 | 提高內聚力 | RPG 遊戲開發</keywords>
+      <date>10-05</date>
+      <url>/2023/10/05/simplify-your-life/interface-segregation-principle/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>系統分析提升專案交付價值</title>
+      <subtitle>實作四步驟與 DoD 及 KPI 核心評估方法</subtitle>
+      <excerpt>想避免開發過程中出現「未爆彈」嗎？本篇指南借鑒裝潢房子的細節溝通，深度解析系統分析與產品開發的核心邏輯。我們將探討「蒐集、處理、組織、解構」的產品循環，並解析 DoD 與 KPI 如何協助團隊在有限資源下做出正確取捨。前 150 字直接回答系統分析定義，助您建立透明且高效的開發流程。</excerpt>
+      <keywords>系統分析定義 | 產品開發流程 | Definition of Done (DoD) | Key Performance Indicators (KPI) | 使用者故事拆分 | 需求澄清技巧 | 敏捷開發迭代</keywords>
+      <date>10-04</date>
+      <url>/2023/10/04/simplify-your-life/system-analytics/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>系統與環境變遷 SRE 維護高可用平衡</title>
+      <subtitle>從資源管理到 SLI/SLO 指標確保系統穩定性</subtitle>
+      <excerpt>系統環境瞬息萬變，該如何維持穩定？本篇指南探討軟體系統管理中的 Entropy (熵) 概念，解析資源管理與監控的核心邏輯。我們將深入 SRE 領域，詳解 SLI、SLO 與 SLA 的定義與應用。前 150 字直接回答系統穩定運行的核心，助您在不斷變遷的環境中找回系統平衡，提升可靠性與效能。</excerpt>
+      <keywords>系統管理 | Entropy 熵 | SRE 實踐 | SLI SLO SLA 定義 | 高可用性系統 | 資源管理策略 | 系統監控指標</keywords>
+      <date>10-03</date>
+      <url>/2023/10/03/simplify-your-life/systems-and-environments-altered-by-three-meals-a-day/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>DDD 與 API-First 打造高品質靈活架構指南</title>
+      <subtitle>實踐領域驅動設計 Domain Model 與 OCP 原則</subtitle>
+      <excerpt>想建構具備高擴充性的軟體系統嗎？本篇指南深入探討 Domain-Driven Design (DDD) 與 API-First 開發策略。我們將解析如何建立領域模型、運用通用語言並落實開放封閉原則 (OCP)。前 150 字直接回答 DDD 與 API-First 的核心定義，助您以業務邏輯為中心，打造穩定且靈活的現代化架構。</excerpt>
+      <keywords>Domain-Driven Design 教學 | DDD 實踐步驟 | Domain Model 領域模型 | API-First 開發方法 | 開放封閉原則 OCP | 軟體架構設計 | 業務邏輯建模</keywords>
+      <date>10-02</date>
+      <url>/2023/10/02/simplify-your-life/api-first-with-domain-model/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>控制反轉 IoC 與設計模式高品質實戰指南</title>
+      <subtitle>應用策略模式與依賴注入實現高度去耦合架構</subtitle>
+      <excerpt>當條件判斷變得失控，該如何重構？本篇指南深入探討如何透過控制反轉 (IoC)、策略模式 (Strategy Pattern)、Guard Clause 與 Railway Programming 優化邏輯。前 150 字直接回答 IoC 定義，結合 React 與 JavaScript 實戰範例，帶您掌握「好萊塢法則」，打造更穩健且易擴展的軟體架構。</excerpt>
+      <keywords>控制反轉 IoC | 策略模式 Strategy Pattern | Guard Clause 範例 | 依賴注入 DI | Railway Programming | 程式碼重構技巧 | 好萊塢法則 | React 架構優化</keywords>
+      <date>10-01</date>
+      <url>/2023/10/01/simplify-your-life/inversion-of-control/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>依賴反轉原則 DIP 深度指南</title>
+      <subtitle>落實 SOLID 原則，透過控制反轉 (IoC) 解除模組間的強耦合</subtitle>
+      <excerpt>想提升系統的靈活性與可擴展性嗎？本篇指南深入探討 SOLID 原則中的「依賴反轉原則」(DIP)。我們將從生活中的物品管理出發，以生動的類比解釋如何透過定義抽象介面與 API 契約來解除高低層模組間的強耦合。前 150 字直接回答 DIP 核心定義，助您掌握現代軟體架構設計的關鍵心法。</excerpt>
+      <keywords>依賴反轉原則 教學 | DIP 定義 | SOLID 原則 DIP | API 契約設計 | 控制反轉 IoC | 軟體架構解耦 | 介面隔離原則</keywords>
+      <date>09-30</date>
+      <url>/2023/09/30/simplify-your-life/dependency-inversion-principle/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>原子化設計與模組化收納高品質開發實踐</title>
+      <subtitle>借鑒 IKEA 策略實踐 React 元件分層與設計系統</subtitle>
+      <excerpt>想提升 UI 開發的重用性與效率嗎？本篇指南借鑒 IKEA 家具的模組化收納策略，深度解析原子化設計 (Atomic Design) 的五個層次。我們將探討如何將 React 與 Vue 元件拆分為原子、分子與有機體，並解析 Web Components 的發展潛力。前 150 字直接回答模組化核心定義，助您建構具備高品質一致性的前端架構。</excerpt>
+      <keywords>原子化設計 Atomic Design | 前端元件化策略 | 模組化開發優點 | React 元件設計模式 | Vue SFC 指南 | Web Components 標準 | 設計系統分層 | 軟體架構擴展性</keywords>
+      <date>09-29</date>
+      <url>/2023/09/29/simplify-your-life/modular-storage-solutions/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>資料庫正規化實踐</title>
+      <subtitle>權衡一致性與讀取效能，打造高品質儲存</subtitle>
+      <excerpt>資料堆疊後就容易被遺忘，軟體開發中的資料儲存也是如此。本篇指南探討資料庫設計中的正規化、反正規化與 Single Table Design。我們將解析欄位原子化對效能的影響，並對比不同場景下的收納選擇。前 150 字直接回答資料組織核心，助您在擴展性與管理效率之間找到最佳平衡點。</excerpt>
+      <keywords>資料庫正規化 Normalization | 反正規化 Denormalization | Single Table Design 教學 | 資料庫設計模式 | 欄位原子化 | 系統擴展性 | 效能優化</keywords>
+      <date>09-28</date>
+      <url>/2023/09/28/simplify-your-life/extreme-organization-and-high-scalability/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>軟體開發成本的減法哲學</title>
+      <subtitle>從流程、理解到測試的資源權衡</subtitle>
+      <excerpt>擁有過多物品不一定快樂，軟體開發也是如此。本篇指南探討軟體開發中的六大核心成本：流程、理解、修改、執行、測試與技術成本。前 150 字直接回答開發成本的本質，助您在有限資源下做出智慧抉擇，透過斷捨離與自動化，打造高效且易維護的系統架構。</excerpt>
+      <keywords>軟體開發成本 | 理解成本 | 修改成本 | 執行成本 (效能) | 測試成本 (自動化) | 技術成本 | 軟體架構優化 | 專案管理資源限制</keywords>
+      <date>09-27</date>
+      <url>/2023/09/27/simplify-your-life/cost-of-software-development/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>時間限制與隕石需求開發效率生存術</title>
+      <subtitle>敏捷迭代策略提升軟體交付效率</subtitle>
+      <excerpt>您是否正深受「隕石需求」與交付期限的壓力？本篇指南探討時間限制對開發效率的影響。我們將從《人月神話》出發，分析「隕石式開發」與「敏捷開發」的應對之道。前 150 字直接回答時間管理的生存核心，助您在資源有限的情況下透過優先順序與自動化測試，達成高品質交付。</excerpt>
+      <keywords>時間限制管理 | 隕石式開發定義 | 敏捷式開發優點 | Scrum 時間管理 | 人月神話引用 | 開發效率提升 | 軟體工程管理</keywords>
+      <date>09-26</date>
+      <url>/2023/09/26/simplify-your-life/constraints-of-time/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>單一職責原則 SRP 深度實踐</title>
+      <subtitle>SOLID 原則解耦程式碼提升維護性</subtitle>
+      <excerpt>想讓程式碼更易於維護嗎？本篇指南深入解析 SOLID 原則中的「單一職責原則」(SRP)。我們將結合康威定律、前後端目錄設計實務與 React 重構範例，解析為何「一個類別應只有一個引起變化的原因」。前 150 字直接回答 SRP 定義，助您減少模組間的強耦合，實現更高品質、更安全的軟體開發流程。</excerpt>
+      <keywords>單一職責原則 SRP | SOLID 原則教學 | 程式碼重構範例 | 康威定律 Conway&#39;s Law | 前端元件拆分 | 軟體架構設計 | 關注點分離 SoC</keywords>
+      <date>09-25</date>
+      <url>/2023/09/25/simplify-your-life/single-responsibility-principle/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>分層架構深度指南關注點分離實踐祕訣</title>
+      <subtitle>從三層式架構到洋蔥架構實施解耦與開發高品質</subtitle>
+      <excerpt>想提升系統的可維護性嗎？本篇指南深度解析分層架構 (Layered Architecture) 的核心原則。我們將詳解三層式架構（資料層、業務層、展現層）的定義、優點及前端 React 中的實務應用。前 150 字直接回答分層架構定義，助您透過關注點分離 (SoC) 降低耦合，建構穩定且易於擴展的現代化軟體架構。</excerpt>
+      <keywords>分層架構 Layered Architecture | 三層式架構範例 | 關注點分離 (SoC) | 軟體架構設計原則 | 洋蔥式架構 Onion Architecture | 業務邏輯解耦 | 前端架構分層</keywords>
+      <date>09-24</date>
+      <url>/2023/09/24/simplify-your-life/layered-application/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>技術選型與開源套件評估指南穿透性分析</title>
+      <subtitle>建立開源套件選擇標準與系統架構長期影響評估</subtitle>
+      <excerpt>開源套件這麼多，該如何明智選擇？本篇技術選型指南深入探討如何在軟體開發中平衡「想要」與「需要」。我們將解析 npm trends 應用、套件評估流程，並提出「穿透性」分析觀點。前 150 字直接回答套件選擇的核心原則，助您打造既靈活又易於維護的現代化軟體架構。</excerpt>
+      <keywords>技術選型教學 | 套件評估標準 | npm trends 應用 | 開源套件選擇建議 | 架構設計原則 | Redux 穿透性分析 | 軟體開發決策</keywords>
+      <date>09-23</date>
+      <url>/2023/09/23/simplify-your-life/desires-and-ecessities-the-wisdom-of-choices-in-coding/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>程式碼壞味道與架構權衡</title>
+      <subtitle>從 Shotgun Surgery 到 God Object 的內聚平衡</subtitle>
+      <excerpt>有重複程式碼就是壞味道嗎？本篇指南從主觀價值出發，探討程式架構中的「好與壞」。我們將解析 Shotgun Surgery (散彈槍式修改)、Divergent Change (發散式修改) 以及內聚與耦合的核心定義。前 150 字直接回答程式碼異味的本質，助您在靈活擴展與集中管理之間找到最佳平衡點。</excerpt>
+      <keywords>Code Smells 程式碼異味 | Shotgun Surgery 散彈槍式修改 | God Object 上帝物件 | Coupling 耦合 | Cohesion 內聚 | Divergent Change 發散式修改 | 重構建議</keywords>
+      <date>09-22</date>
+      <url>/2023/09/22/simplify-your-life/code-smells/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>需求管理與技術選型實務避免過度工程化</title>
+      <subtitle>應用需求驅動開發 RDD 策略降低技術低消成本</subtitle>
+      <excerpt>大家都說需要，就真的需要嗎？本篇指南從需求管理出發，以 React 的 Redux 架構為例，深入解析技術選型的權衡。我們將分析全域狀態管理的開發負擔，並對比傳統 Redux、Redux Toolkit 與原生 Hooks 的適用場景。前 150 字直接回答選型核心，助您做出更明智的系統設計決策。</excerpt>
+      <keywords>需求管理策略 | 技術選型原則 | Redux 適用場景 | 狀態管理成本 | Redux Toolkit 範例 | 過度工程化 Over-engineering | React 狀態選型</keywords>
+      <date>09-21</date>
+      <url>/2023/09/21/simplify-your-life/choose-with-requirement/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>檔案組織與模組化指南</title>
+      <subtitle>從收納哲學看屬性與功能導向分類實踐高內聚低耦合</subtitle>
+      <excerpt>您是否正受困於混亂的專案目錄？本篇指南借鑒衣櫃收納與斷捨離哲學，深度解析高內聚與低耦合 (Cohesion &amp; Coupling) 的實踐。我們將對比「屬性導向」與「功能導向」的分類優缺點，探討實作耦合與概念耦合的差異。前 150 字直接回答核心定義，助您建立高品質的檔案組織架構，顯著提升系統的可維護性。</excerpt>
+      <keywords>高內聚低耦合 定義 | 軟體架構分類 | 功能導向分類 Vertical Slicing | 屬性導向分類 Horizontal Layering | 檔案組織策略 | 降低耦合度技巧 | 專案目錄結構設計</keywords>
+      <date>09-20</date>
+      <url>/2023/09/20/simplify-your-life/organization-of-objects-and-files/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>元件設計權衡上帝物件博弈與 SRP 原則</title>
+      <subtitle>從九把刀與瑞士刀看 React 元件開發單一職責</subtitle>
+      <excerpt>想提升程式碼品質嗎？本篇指南探討軟體開發中元件設計的經典權衡：選擇專注單一功能的「九把刀」模式，還是集多功能於一身的「瑞士刀」模式？深入解析上帝物件 (God Object) 與散彈槍式修改 (Shotgun Surgery) 的成因與解方。前 150 字直接回答元件設計核心，助您運用單一職責原則 (SRP) 打造既靈活又穩健的前端架構。</excerpt>
+      <keywords>上帝物件 God Object | 散彈槍式修改 Shotgun Surgery | 程式碼重構策略 | 單一職責原則 SRP | React 元件設計 | 軟體架構設計權衡 | 發散式修改 Divergent Change</keywords>
+      <date>09-19</date>
+      <url>/2023/09/19/simplify-your-life/object-management-nine-knives-or-a-swiss-army-knife/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>DRY 原則與重複程式碼實務</title>
+      <subtitle>從生活備品看重構中的重複問題，避開「假重複」的架構陷阱</subtitle>
+      <excerpt>您是否正深陷重複程式碼的泥淖？本篇指南借鑒生活中囤積牙膏與運動鞋的比喻，深度解析 DRY 原則 (Don&#39;t Repeat Yourself) 的核心。我們將探討如何區分「真重複」與「假重複」，並分享在開發初期與長期維護中如何權衡程式碼精簡與解耦。前 150 字直接回答 DRY 核心定義，助您在重構過程中做出正確的架構決策。</excerpt>
+      <keywords>DRY 原則定義 | 重複程式碼優缺點 | 假重複 Accidental Duplication | 程式碼重構策略 | WET vs DRY | 程式碼維護性優化 | 軟體架構設計原則</keywords>
+      <date>09-18</date>
+      <url>/2023/09/18/simplify-your-life/reduce-items-of-the-same-type/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>YAGNI 重構實踐斷捨離</title>
+      <subtitle>修剪無用程式碼避免技術債</subtitle>
+      <excerpt>想讓您的專案更輕巧、更易維護嗎？本篇指南深度解析程式碼重構 (Refactoring) 與 YAGNI 原則。我們將探討如何識別程式碼壞味道 (Code Smells)、清理技術債，並借鑒《道德經》與斷捨離哲學，解析移除冗餘邏輯的重要性。前 150 字直接回答重構定義，助您透過精確的「修剪」，打造高品質且具備靈活性的軟體架構。</excerpt>
+      <keywords>程式碼重構 Refactoring | YAGNI 原則定義 | 技術債 Technical Debt | 程式碼壞味道 Code Smells | 軟體重構心法 | YAGNI vs 未來主義 | 提高程式可讀性</keywords>
+      <date>09-17</date>
+      <url>/2023/09/17/simplify-your-life/refactoring-with-pruning/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>KISS 原則程式碼與人生斷捨離開發哲學</title>
+      <subtitle>實踐簡約開發減法藝術提升效率與高品質維修</subtitle>
+      <excerpt>想提升開發效率嗎？本篇指南深入探討 KISS 原則 (Keep It Simple, Stupid) 在軟體開發與生活中的實踐。我們將解析如何透過「斷捨離」魔法優化祖產程式碼，避免過度工程化。前 150 字直接回答簡約開發的核心定義，助您透過減法的藝術，打造易於維護的架構，贏得更多探索世界的自由時間。</excerpt>
+      <keywords>KISS 原則定義 | 程式碼簡化技巧 | 軟體重構心法 | 斷捨離哲學 | 過度工程化 Over-engineering | 開發效率優化 | 程式碼品質維護</keywords>
+      <date>09-16</date>
+      <url>/2023/09/16/simplify-your-life/keep-both-code-and-life-simple-when-possible/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端工程師 DevOps 實踐心得</title>
+      <subtitle>透過 IDP 與 PaaS 降低認知負荷並解決 K8s 部署挑戰</subtitle>
+      <excerpt>DevOps 真的讓開發變簡單了嗎？本篇指南分享前端工程師一年來的 DevOps 實踐深度心得。我們將解析「誰開發、誰建構、誰部屬」理念下的現實挑戰，探討如何透過內部開發平台 (IDP) 與 PaaS 降低開發者的認知負荷。前 150 字直接回答 DevOps 實踐的核心，助您從繁瑣的 YAML 配置中解脫，回歸高品質的業務開發。</excerpt>
+      <keywords>DevOps 實踐心得 | 前端工程師維運 | 認知負荷優化 | 內部開發平台 IDP | PaaS 解決方案 | K8s 部署挑戰 | 開發者自助服務 | 軟體工程效率</keywords>
+      <date>07-31</date>
+      <url>/2023/07/31/experience-sharing-devops/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 行為型設計模式優化</title>
+      <subtitle>Strategy 與 Observer React 實踐</subtitle>
+      <excerpt>本文深入探討 JavaScript 行為型設計模式，包含 Strategy、Iterator、State、Command 和 Observer。這些模式專注於物件間的溝通與職責分配，能有效解決複雜邏輯問題。透過本文的 React 實戰範例與 FAQ 解析，您將學會如何提升程式碼的靈活性、可維護性，並掌握現代前端開發必備的行為型設計模式技巧。</excerpt>
+      <keywords>JavaScript 行為型設計模式 | Strategy Pattern 策略模式 | Iterator Pattern 迭代器模式 | State Pattern 狀態模式 | Command Pattern 命令模式 | Observer Pattern 觀察者模式 | React 設計模式實作</keywords>
+      <date>06-30</date>
+      <url>/2023/06/30/js-pattern/js-behavioral-pattern/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 專案架構設計模式指南</title>
+      <subtitle>MVC 與 Flux 於前端狀態管理與目錄結構之高品質優化</subtitle>
+      <excerpt>想優化您的前端專案架構嗎？這篇 JavaScript 專案架構設計教學帶您深入探討 MVC、MVVM 與 Flux 模式。透過多種目錄結構實戰範例，助您在不同規模的專案中選擇最合適的設計模式，提升程式碼的可擴展性與維護性。</excerpt>
+      <keywords>JavaScript 專案架構設計 | MVC 模式教學 | MVVM 架構 React | Flux Pattern 單向資料流 | Redux Toolkit 目錄結構 | 軟體架構實戰</keywords>
+      <date>05-30</date>
+      <url>/2023/05/30/js-pattern/js-structure-pattern-for-project/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 結構型設計模式架構優化</title>
+      <subtitle>Adapter 與 Facade React 專案實踐</subtitle>
+      <excerpt>本文深入探討 JavaScript 結構型設計模式，包括 Adapter、Bridge、Facade 和 Flyweight 四種模式。結構型模式主要關注物件與類別的組合，旨在優化程式碼結構並提高重用性。透過本文的 React 實戰範例與 FAQ，您將學會如何處理不相容介面、分離抽象與實現，以及利用外觀模式簡化複雜系統。</excerpt>
+      <keywords>JavaScript 結構型設計模式 | Adapter Pattern 轉接器模式 | Bridge Pattern 橋接模式 | Facade Pattern 外觀模式 | Flyweight Pattern 享元模式 | React 設計模式應用</keywords>
+      <date>04-02</date>
+      <url>/2023/04/02/js-pattern/js-structure-pattern-for-code/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 結構型設計模式之語法優化</title>
+      <subtitle>Module 與 Decorator 對於程式碼模組化之實踐</subtitle>
+      <excerpt>前端開發者必讀！全面解析 JavaScript 結構型設計模式如何優化程式語法。本文深入探討 Module、Mixins、Proxy 與 Decorator Patterns 的原理，透過實戰範例助您提升程式碼模組化程度與可維護性，掌握現代 JavaScript 與 TypeScript 開發的核心技巧。</excerpt>
+      <keywords>JavaScript 結構型設計模式 | Module Pattern 教學 | Mixins Pattern JavaScript | Proxy Pattern 範例 | Decorator Pattern TypeScript | 程式語法優化</keywords>
+      <date>03-29</date>
+      <url>/2023/03/29/js-pattern/js-structure-pattern-for-programming-syntax/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 創建型設計模式實戰指南</title>
+      <subtitle>Singleton 與 Factory 於 React 實例化過程之優化</subtitle>
+      <excerpt>本文深入探討 JavaScript 創建型設計模式，包括 Singleton、Factory 和 Abstract Factory。這些模式專注於物件的建立機制，旨在優化實例化過程並提高程式碼重用性。透過本文的 React 實戰範例與 FAQ，您將學會如何有效管理物件生命週期、解耦建立邏輯，並掌握現代前端開發必備的創建型模式技巧。</excerpt>
+      <keywords>JavaScript 創建型設計模式 | Singleton Pattern 單例模式 | Factory Pattern 工廠模式 | Abstract Factory Pattern 抽象工廠模式 | ES6 Class 設計模式 | React 元件設計</keywords>
+      <date>02-25</date>
+      <url>/2023/02/25/js-pattern/js-creational-pattern/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>面試最後問這三個問題最加分</title>
+      <subtitle>工程師專屬的反問攻略，幫你避開雷公司坑</subtitle>
+      <excerpt>前端工程師面試時該問什麼問題？本文提供完整的面試技巧與面試問題清單，教你如何透過詢問面試官問題，深入了解公司文化、團隊運作與職涯發展機會，助你找到理想工作，做出知己知彼的最佳選擇！</excerpt>
+      <keywords>面試問題 | 前端面試 | 職涯發展 | 面試技巧 | 詢問面試官問題 | 職場地雷辨識 | 軟體開發流程 | 主管管理風格</keywords>
+      <date>01-26</date>
+      <url>/2023/01/26/career/what-questions-should-you-ask-the-interviewer/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 元件設計模式指南</title>
+      <subtitle>Hooks, HOC 與 Render Props 實踐</subtitle>
+      <excerpt>本篇 React 元件開發指南深入探討如何運用設計模式優化程式碼與架構。從 Functional Component 的優勢出發，詳細介紹 Hook Pattern、HOC Pattern 和 Render Props Pattern 的實戰應用，幫助開發者提升 React 元件的可維護性、可讀性與可靠性，打造高效能且易於擴展的應用程式。</excerpt>
+      <keywords>React 元件開發 | React Pattern | Hook Pattern | HOC Pattern | Render Props Pattern | React 程式碼優化 | React 架構</keywords>
+      <date>01-25</date>
+      <url>/2023/01/25/react/react-component-pattern-and-development-guide/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Nginx 服務管理與監控工具推薦</title>
+      <subtitle>提升 Web 伺服器效率與安全性方案</subtitle>
+      <excerpt>深入探討 Nginx 服務的管理與監控，推薦 Nginx Proxy Manager、Nginx GIXY 和 GoAccess 等工具，助您有效提升服務效率與安全性。本文帶您了解如何選擇與應用這些關鍵解決方案。</excerpt>
+      <keywords>Nginx 管理工具 | Nginx 監控報表 | Nginx Proxy Manager 教學 | Nginx GIXY 安全檢測 | GoAccess 日誌分析 | 伺服器效率優化 | 網站安全性提升</keywords>
+      <date>12-25</date>
+      <url>/2022/12/25/tool-nginx-management/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 測試全攻略從 Jest 到 E2E</title>
+      <subtitle>定義測試金字塔與 3A 原則之自動化品質保證實戰</subtitle>
+      <excerpt>想提升網頁應用的穩定性嗎？本篇指南深度解析 JavaScript 測試體系。我們將探討單元測試 (Unit Testing) 的 3A 原則、Jest 與 Enzyme 的配置，並分享如何使用 Cypress 進行端對端 (E2E) 測試實戰。前 150 字直接回答自動化測試的核心價值，助您透過高品質的測試腳本，打造可預測且易於維護的軟體系統。</excerpt>
+      <keywords>JavaScript 測試教學 | Jest 單元測試範例 | Cypress E2E 測試 | 3A 原則測試 | 自動化測試工具比較 | 軟體品質保證 QA | Popcat 自動化腳本</keywords>
+      <date>10-13</date>
+      <url>/2022/10/13/relationships-between-frontend-and-backend/js-web-testing/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>網頁 Debug 技巧開發者工具</title>
+      <subtitle>實作 HTML 與 CSS 樣式修改及 API 流量分析</subtitle>
+      <excerpt>本篇網頁 Debug 技巧全攻略，深入解析如何活用瀏覽器開發者工具 (DevTools) 進行高效除錯。內容涵蓋 HTML 結構檢視、CSS 樣式即時修改、JavaScript Console 指令應用、API 網路請求分析 (Network Tab)，以及實用的自動化點擊 Hack 範例。助您快速找出網頁語法與邏輯錯誤，提升前端開發與問題排查效率。</excerpt>
+      <keywords>網頁 Debug 技巧 | 開發者工具教學 | DevTools 除錯實務 | HTML 除錯 | CSS 樣式修改 | JavaScript 除錯指令 | API 請求分析 | Network Tab 應用 | Console 偵錯 | 前端問題排查</keywords>
+      <date>10-12</date>
+      <url>/2022/10/12/relationships-between-frontend-and-backend/tool-web-developer-debug/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CI/CD 自動化部署實踐指南</title>
+      <subtitle>持續整合與交付提升軟體品質</subtitle>
+      <excerpt>想實現自動化部署嗎？本篇 CI/CD 實踐指南深入解析持續整合 (CI) 與持續交付 (CD) 的核心概念。我們將分享 Jenkins、CircleCI 和 GitHub Actions 的實戰配置，涵蓋 Cron Job 定時工作與自動化發布流程。前 150 字直接回答 CI/CD 定義，助您建構高效的 DevOps 工作流。</excerpt>
+      <keywords>CI/CD 教學 | Jenkins 自動化 | CircleCI 配置範例 | GitHub Actions 實作 | 自動化部署流程 | DevOps 工具比較 | Cron Job 語法</keywords>
+      <date>10-10</date>
+      <url>/2022/10/10/relationships-between-frontend-and-backend/devops-ci-cd-jenkins-circleci-and-github-action/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 開發必備工具與 CI/CD</title>
+      <subtitle>程式碼品質與套件管理之工程化工具鏈規範</subtitle>
+      <excerpt>想提升 JavaScript 開發效率嗎？本篇指南深度解析前端開發者不可或缺的工具鏈。我們將探討 Linter 語法檢查、Babel 跨瀏覽器支援、npm 套件管理、Git 版本控制以及 CI/CD 自動化流程。前 150 字直接回答前端工具的核心價值，助您掌握現代網頁開發的工程化思維，打造高品質、易維護的軟體系統。</excerpt>
+      <keywords>JavaScript 開發工具 | 前端工程化教學 | Linter 與 Prettier | npm 套件管理 | Git 版本控制 | CI/CD 自動化部署 | Babel 跨瀏覽器支援 | Webpack 打包優化</keywords>
+      <date>10-09</date>
+      <url>/2022/10/09/relationships-between-frontend-and-backend/js-client-side-tools/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端框架選型三大框架對比</title>
+      <subtitle>分析 JavaScript 函式庫與元件驅動開發趨勢</subtitle>
+      <excerpt>想知道如何選擇最適合的前端框架嗎？本篇指南深度對比 React、Vue 與 Angular 的核心特性。我們將從 JavaScript 函式庫基礎、jQuery 的演進到現代元件驅動開發 (CDD) 全面解析。前 150 字直接回答框架定義，助您在專案開發中做出精準的技術決策。</excerpt>
+      <keywords>前端框架比較 | React vs Vue vs Angular | JavaScript 函式庫 Library | jQuery 實作範例 | 元件驅動開發 CDD | 前端技術選型建議</keywords>
+      <date>10-08</date>
+      <url>/2022/10/08/relationships-between-frontend-and-backend/js-library-and-framework/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端模組化與打包工具指南</title>
+      <subtitle>定義 IIFE 與現代打包工具之建置流程優化</subtitle>
+      <excerpt>想提升網頁開發效能嗎？本篇指南深入解析前端模組化演進與 Webpack、Rollup、Parcel 等打包工具。我們將探討 IIFE、Module Pattern、CommonJS 與 ES Module 的差異，並分享 Tree-shaking 與 Code Splitting 實踐。前 150 字直接回答模組化定義，助您建立高效的前端建置流程。</excerpt>
+      <keywords>前端模組化教學 | 打包工具 Webpack | Rollup 教學 | Parcel 零配置 | ES Module 規範 | Tree-shaking 效能優化 | 前端建置流程</keywords>
+      <date>10-05</date>
+      <url>/2022/10/05/relationships-between-frontend-and-backend/js-module-loader/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Monorepo 與 Polyrepo 深度指南</title>
+      <subtitle>對比單一與多儲存庫架構並運用 Nx 工具提升效率</subtitle>
+      <excerpt>想優化團隊的程式碼協作流程嗎？本篇指南深度解析 Monorepo (單一儲存庫) 與 Polyrepo (多儲存庫) 的權衡。我們將對比權限控制、重構難度與 CI/CD 配置，並介紹 Nx 建置工具如何簡化複雜的 Monorepo 管理。前 150 字直接回答儲存庫策略的定義，助您建立高品質、易維護的軟體工程架構。</excerpt>
+      <keywords>Monorepo 定義 | Polyrepo 缺點 | Nx 工具教學 | 專案管理策略 | CI/CD 流程優化 | 程式碼管理架構 | 程式碼重構效率</keywords>
+      <date>10-03</date>
+      <url>/2022/10/03/relationships-between-frontend-and-backend/project-infrastructure-mono-repo/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 渲染模式 CSR vs. SSR</title>
+      <subtitle>Client/Server Side Render 差異與選擇</subtitle>
+      <excerpt>網頁該用 CSR 還是 SSR 渲染？本篇 React 網頁渲染模式指南深入解析兩者差異。我們將探討 SPA 的開發優勢、SSR 對 SEO 的重要性，以及如何透過 Next.js 解決渲染難題。前 150 字直接回答渲染模式定義，助您在提升網頁性能的同時做出正確的架構選型。</excerpt>
+      <keywords>React 渲染模式 | CSR (Client Side Render) | SSR (Server Side Render) | 單頁應用程式 SPA | Next.js 教學 | ISR (Incremental Static Regeneration) | 網頁性能優化 | SEO 優化策略</keywords>
+      <date>10-02</date>
+      <url>/2022/10/02/relationships-between-frontend-and-backend/html-rendering-with-react-csr-and-ssr/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>專案資料夾架構指南實作建議</title>
+      <subtitle>定義 By Type 與 By Feature 流派以優化可維護性</subtitle>
+      <excerpt>想提升團隊開發效率嗎？本篇指南深度解析專案資料夾架構的組織策略。我們將對比「屬性分類 (By Type)」與「功能分類 (By Feature)」兩大流派，分享 React 專案中的元件與 Side Effect 處理，並探討後端 Controller 與 Model 的收納之道。前 150 字直接回答架構設計的核心邏輯，助您打造高品質、易規模化的軟體工程體系。</excerpt>
+      <keywords>專案資料夾架構 | React 專案組織 | 屬性分類 (By Type) | 功能分類 (By Feature) | 軟體工程最佳實踐 | 前端資料流架構 | 後端專案目錄設計</keywords>
+      <date>09-30</date>
+      <url>/2022/09/30/relationships-between-frontend-and-backend/project-folder-structure/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Git 版本控制協作流程指南</title>
+      <subtitle>Atomic Commit 與 Conventional Commits 最佳實踐</subtitle>
+      <excerpt>本篇 Git 版本控制實戰指南全面解析現代軟體工程中的專案協作流程。從 Git 的核心原理出發，深入探討原子化提交 (Atomic Commit)、約定式提交 (Conventional Commits) 以及 GitHub Flow 分支策略。學習如何透過優質的 Pull Request 與合併策略提升團隊開發效率，並掌握 Git Rebase 與 Cherry-pick 等進階技巧，打造整潔的提交歷史。</excerpt>
+      <keywords>Git 版本控制實戰 | 專案協作流程 | 約定式提交規範 | Git Flow 分支策略 | Pull Request 最佳實務 | 原子化提交 | 軟體工程最佳實踐 | Git Rebase 教學</keywords>
+      <date>09-29</date>
+      <url>/2022/09/29/relationships-between-frontend-and-backend/tool-git-with-project/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>語意化版本 (SemVer) 與自動發佈</title>
+      <subtitle>定義約定式提交規範並實作自動產生版號與日誌</subtitle>
+      <excerpt>本篇語意化版本 (SemVer) 指南，深入探討軟體開發中的版本管理與自動化發佈流程。內容涵蓋 SemVer 的核心原則、約定式提交 (Conventional Commits) 規範，以及如何運用 semantic-release 和 standard-version 工具自動化產生版號與 CHANGELOG。助您提升團隊開發效率，減少人為錯誤，並建立規範化的 Release 流程。</excerpt>
+      <keywords>語意化版本教學 | SemVer 規範 | 約定式提交 | Conventional Commits | semantic-release 教學 | standard-version 實踐 | 自動化發佈流程 | 版本管理工具 | CHANGELOG 自動生成</keywords>
+      <date>09-28</date>
+      <url>/2022/09/28/relationships-between-frontend-and-backend/tool-semantic-version-and-release/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>npm 教學指南指令與版本管理</title>
+      <subtitle>定義 package.json 規範與語意化版本 SemVer 實務</subtitle>
+      <excerpt>本篇 npm 教學指南全面涵蓋 Node.js 套件管理的必備知識。從 npm 基礎介紹、常用指令實戰，到 package.json 與 package-lock.json 的深度解析。學習如何運用語意化版本 (SemVer) 規則精確管理套件，並掌握 nvm 工具實現多版本 Node.js 環境切換。助您在前端開發中建立穩健的套件管理流程，優化 CI/CD 與建置效率。</excerpt>
+      <keywords>npm 教學 | npm 指令 | package.json | package-lock.json | nvm 教學 | 語意化版本 | SemVer | Node.js 套件管理 | npm ci | .nvmrc 配置</keywords>
+      <date>09-27</date>
+      <url>/2022/09/27/relationships-between-frontend-and-backend/tool-npm/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>VS Code 前端規範化風格打造</title>
+      <subtitle>Extensions 與 ESLint 搭配 Prettier 實踐指南</subtitle>
+      <excerpt>本篇 VS Code 開發必備指南，深入探討如何運用 Extensions、ESLint 與 Prettier 打造高品質且規範化的前端開發環境。從常用的自動完成與語法樣板外掛，到 ESLint (程式碼品質) 與 Prettier (格式化) 的詳細配置與實戰應用。助您提升團隊開發效率，確保程式碼風格一致性，打造專業的前端工作流程。</excerpt>
+      <keywords>VS Code Extensions | ESLint 教學 | Prettier 配置 | 前端開發工具 | 程式碼風格規範 | Linting 與 Formatting | VS Code 效率提升 | 自動格式化存檔</keywords>
+      <date>09-26</date>
+      <url>/2022/09/26/relationships-between-frontend-and-backend/tool-vscode-extensions-with-eslint-and-prettier/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>HTTP Cookies 深度實踐安全</title>
+      <subtitle>定義狀態管理核心技術並優化 XSS 防範機制</subtitle>
+      <excerpt>想深入了解網頁是如何記住您的嗎？本篇指南深度解析 HTTP Cookies 的原理與實作。我們將探討 Cookie 在狀態管理中的角色，並分享 Express.js 的實戰配置。前 150 字直接回答 Cookie 核心定義，助您透過 HttpOnly 與 Secure 參數有效防範 XSS 攻擊，建構高品質且安全的網頁應用。</excerpt>
+      <keywords>HTTP Cookies 教學 | Cookie 原理與用途 | HttpOnly 安全設定 | Express.js Cookie 實作 | XSS 攻擊防範 | 狀態管理技術 | 網頁安全機制</keywords>
+      <date>09-24</date>
+      <url>/2022/09/24/relationships-between-frontend-and-backend/js-cookies/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>網頁即時通訊技術全雙工通訊指南</title>
+      <subtitle>實踐 Socket.IO 與 MQTT 物聯網協定的技術方案</subtitle>
+      <excerpt>想讓您的網頁具備即時互動能力嗎？本篇網頁即時通訊技術指南深度解析 Long-Polling、SSE、WebSockets 與 MQTT。我們將探討單工與全雙工的通訊原理，並分享 Socket.IO 的實作範例。前 150 字直接回答即時通訊定義，助您根據應用場景選擇最佳同步技術方案。</excerpt>
+      <keywords>網頁即時通訊教學 | WebSocket 實作 | Server Sent Events (SSE) | Long-Polling 原理 | MQTT 協定 | Socket.IO 範例 | 全雙工通訊</keywords>
+      <date>09-23</date>
+      <url>/2022/09/23/relationships-between-frontend-and-backend/js-realtime-communication/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>AJAX 完全指南 Fetch 到 Axios</title>
+      <subtitle>深入理解非同步技術、Promise 與 Async/Await 之資料交換</subtitle>
+      <excerpt>想掌握前端資料交換的核心嗎？本篇指南深度解析 AJAX 技術演進。我們將從傳統的 XMLHttpRequest 談起，探討現代 Fetch API 與 Axios 的實務應用，並解析 Promise 與 Async/Await 如何優化非同步程式碼。前 150 字直接回答 AJAX 核心定義，助您建立高效的前端通訊架構，優化網頁效能與使用者體驗。</excerpt>
+      <keywords>AJAX 教學 | XMLHttpRequest (XHR) | Fetch API 範例 | Axios 實作指南 | Promise 原理 | Async Await 語法 | 非同步資料交換 | 前端通訊技術</keywords>
+      <date>09-22</date>
+      <url>/2022/09/22/relationships-between-frontend-and-backend/js-http-client-with-ajax/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Web API 實作多語言開發實戰</title>
+      <subtitle>Swagger 規格與 Express.js、FastAPI 實作</subtitle>
+      <excerpt>想學習後端 API 開發嗎？本篇 Web API 實作解析深入探討 JavaScript (Express.js)、Python (FastAPI) 和 Java (Spring Boot) 的實戰技巧。我們將從 API 規格文件撰寫、Swagger/OpenAPI 應用到各語言程式碼範例，全方位助您掌握後端開發核心。</excerpt>
+      <keywords>Web API 實作教學 | 後端 API 開發 | Express.js 範例 | Python FastAPI 教學 | Java Spring Boot 實作 | API 規格文件撰寫 | Swagger OpenAPI</keywords>
+      <date>09-17</date>
+      <url>/2022/09/17/relationships-between-frontend-and-backend/backend-api-implement/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>API 系統設計指南核心原則</title>
+      <subtitle>規格撰寫、內部審查與避免 Breaking Changes 策略</subtitle>
+      <excerpt>本篇 API 系統設計指南全面解析 API 設計的核心原則與實戰方法。內容涵蓋 API 規格文件撰寫、內部審查、早期回饋、效能考量，以及如何避免 Breaking Changes。此外，更提供系統設計面試的實用流程與準備策略，幫助您提升 API 設計能力與職涯競爭力。</excerpt>
+      <keywords>API 系統設計 | API 設計方法 | API 規格文件 | 系統設計面試 | 後端 API 設計 | 軟體架構</keywords>
+      <date>09-16</date>
+      <url>/2022/09/16/relationships-between-frontend-and-backend/backend-api-design/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>RESTful API 概念與開發規範</title>
+      <subtitle>定義 HTTP 方法與 OpenAPI 實踐以優化協作效率</subtitle>
+      <excerpt>想深入理解 API 的運作原理嗎？本篇 RESTful API 概念解析帶您從 Request/Response 定義出發，掌握 HTTP 方法與資源導向設計。前 150 字直接回答核心定義，並透過 Swagger/OpenAPI 實例，助您提升前後端協作效率。</excerpt>
+      <keywords>RESTful API 教學 | API 定義 | HTTP 方法 (GET/POST/PUT/DELETE) | OpenAPI Specification | Swagger 教學 | 前後端溝通</keywords>
+      <date>09-15</date>
+      <url>/2022/09/15/relationships-between-frontend-and-backend/backend-restful-api/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Hexo 網頁架設教學結合 GitHub</title>
+      <subtitle>佈景主題、外掛系統與 SEO 網站地圖設定</subtitle>
+      <excerpt>本篇 Hexo 網頁架設教學引領您從零開始，利用 Hexo 框架結合 GitHub Pages 打造專業的個人部落格。深入探討 Hexo 的配置、佈景主題選擇、外掛系統應用 (如 PWA, Sitemap)，以及網域設定與 SEO 優化技巧。助您快速掌握高效、輕量且具備高度客製化能力的部落格架設實務。</excerpt>
+      <keywords>Hexo 網頁架設教學 | GitHub Pages 部署 | Hexo 教學 | Hexo 佈景主題 | Hexo 外掛系統 | 網站地圖設定 | 部落格架設 | 靜態網站生成器</keywords>
+      <date>09-14</date>
+      <url>/2022/09/14/relationships-between-frontend-and-backend/tool-hexo-blog/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>WordPress 架站教學入門與優化</title>
+      <subtitle>Avada 主題、快取設定與 CDN 圖片加速實踐</subtitle>
+      <excerpt>本篇 WordPress 架站教學深入探討如何利用這款熱門 CMS 打造高效網站。內容涵蓋 WordPress 佈景主題選擇 (如 Avada)、頁面編輯器 (Builder) 優化、快取外掛設定，以及透過 CDN 加速圖片載入。助您在不具備深厚程式背景的情況下，也能優化網頁效能，提升使用者體驗與搜尋引擎排名。</excerpt>
+      <keywords>WordPress 架站教學 | Avada 主題優化 | WordPress 效能提升 | 網頁快取設定 | CDN 圖片加速 | WordPress 佈景主題 | CMS 管理實務</keywords>
+      <date>09-13</date>
+      <url>/2022/09/13/relationships-between-frontend-and-backend/tool-wordpress/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>LinkFree 製作指南打造個人傳送門</title>
+      <subtitle>分析原始碼與 GitHub Pages 部署之替代方案實戰</subtitle>
+      <excerpt>本篇 LinkFree 製作指南，帶您一步步了解如何利用開源專案 LinkFree 結合 Github Pages 免費架設專屬的個人傳送門，取代傳統 LinkTree 服務。文章將深入解析 LinkFree 頁面原始碼，並提供 Github Pages 的部署教學，幫助您打造獨具風格的個人頁面，整合所有社群與網站連結，提升個人品牌曝光。</excerpt>
+      <keywords>LinkFree 製作指南 | Github Pages 部署 | 個人傳送門架設 | LinkTree 替代方案 | 靜態網頁設計 | 個人品牌行銷 | HTML CSS 範例</keywords>
+      <date>09-12</date>
+      <url>/2022/09/12/relationships-between-frontend-and-backend/html-link-free/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CSS 壞習慣與最佳實踐</title>
+      <subtitle>探討命名衝突、!important 濫用與魔法數字解法</subtitle>
+      <excerpt>想寫出好維護的 CSS 嗎？本篇 CSS 壞習慣與最佳實踐指南深入剖析常見錯誤。我們將探討 CSS 命名 (BEM)、樣式重複 (Atomic CSS)、以及 Specificity (!important) 的正確用法。前 150 字直接回答核心策略，助您避免踩坑，提升開發效率。</excerpt>
+      <keywords>CSS 壞習慣 | CSS 最佳實踐 | CSS 命名 BEM | CSS 權重 Specificity | 原子化 CSS Atomic CSS | 魔法數字 Magic Number</keywords>
+      <date>09-11</date>
+      <url>/2022/09/11/relationships-between-frontend-and-backend/css-bad-practices/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CSS in JS 應用與優缺點分析</title>
+      <subtitle>實踐 styled-components 與 StyleX 模組化方案</subtitle>
+      <excerpt>想徹底解決 CSS 命名衝突嗎？本篇 CSS in JS 指南深入探討在 React 應用中管理樣式的最佳實踐。我們將解析 styled-components、CSS Modules 與 Facebook 最新 StyleX 的優缺點。前 150 字直接回答 CSS in JS 定義，助您在提升模組化程度的同時做出最佳技術選型。</excerpt>
+      <keywords>CSS in JS 教學 | React CSS 管理 | styled-components 範例 | CSS Modules 用法 | StyleX 介紹 | 樣式模組化 | 前端開發效能優化</keywords>
+      <date>09-10</date>
+      <url>/2022/09/10/relationships-between-frontend-and-backend/css-in-js-with-reactjs/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CSS 框架指南 Tailwind 與 Bootstrap</title>
+      <subtitle>區分原子化與物件導向設計之開發選型策略</subtitle>
+      <excerpt>該如何選擇 CSS 框架？本篇 CSS 框架深度解析帶您了解 Tailwind CSS、Bootstrap 與 PureCSS 的核心設計模式。我們將分享如何根據專案需求選擇框架，並解析原子化 CSS 與 OOCSS 的優缺點。前 150 字直接回答框架選型核心，助您大幅提升網頁開發效率。</excerpt>
+      <keywords>CSS 框架比較 | Tailwind CSS 教學 | Bootstrap vs Tailwind | PureCSS 介紹 | 原子化 CSS Atomic CSS | OOCSS 框架 | 前端開發工具</keywords>
+      <date>09-09</date>
+      <url>/2022/09/09/relationships-between-frontend-and-backend/css-framework/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CSS 處理器 Sass 與 PostCSS 優化</title>
+      <subtitle>定義預處理與後處理器差異以提升相容性</subtitle>
+      <excerpt>想提升 CSS 開發效率嗎？本篇 CSS 處理器解析帶您深入探討 Sass/SCSS (預處理器) 與 PostCSS (後處理器) 的核心差異。我們將分享如何運用巢狀結構、Mixin 與 Autoprefixer 優化流程。前 150 字直接回答處理器定義，助您建構高品質的 CSS 開發環境。</excerpt>
+      <keywords>CSS 處理器教學 | Sass/SCSS 教學 | PostCSS 應用 | CSS 預處理器 vs 後處理器 | Autoprefixer 配置 | Mixin 與 Extend 差異 | 前端開發效能優化</keywords>
+      <date>09-08</date>
+      <url>/2022/09/08/relationships-between-frontend-and-backend/css-pre-post-processors/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CSS 設計模式 BEM、Atomic</title>
+      <subtitle>SMACSS 與 OOCSS 方法論優化維護效率</subtitle>
+      <excerpt>想提升 CSS 開發效率嗎？本篇 CSS 設計模式指南深入探討 BEM、SMACSS、OOCSS 與 Atomic CSS 等四大方法論。我們將分享如何透過這些設計模式縮短開發時間、減少維護成本並提高樣式可預測性。前 150 字直接回答設計模式核心價值，助您打造高品質且易於擴展的 CSS 架構。</excerpt>
+      <keywords>CSS 設計模式教學 | BEM 命名規範 | SMACSS 介紹 | OOCSS 概念實作 | Atomic CSS 原子化 | Utility-First CSS 範例 | CSS 架構優化</keywords>
+      <date>09-07</date>
+      <url>/2022/09/07/relationships-between-frontend-and-backend/css-design-pattern-with-bem-smacss-oocss-atomic-css/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>CSS 易容術入門核心概念指南</title>
+      <subtitle>定義選擇器權重、盒子模型與響應式開發的單位規範</subtitle>
+      <excerpt>想學習如何妝點網頁嗎？本篇 CSS 入門指南全面解析層疊樣式表 (CSS) 的核心概念。我們將探討選擇器權重、偽元素魔法、盒子模型與長度單位應用。前 150 字直接回答 CSS 定義，助您掌握 CSS 變數與環境偵測技術，打造高品質的響應式網頁介面。</excerpt>
+      <keywords>CSS 入門教學 | CSS 權重計算 | CSS 選擇器 | CSS 盒子模型 Box Model | CSS 變數 var | 網頁設計基礎 | 響應式網頁 RWD</keywords>
+      <date>09-06</date>
+      <url>/2022/09/06/relationships-between-frontend-and-backend/css-introduction/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>HTML5 與 Template 基礎應用</title>
+      <subtitle>定義標記語言核心、DOM 樹操作與樣板技術規範</subtitle>
+      <excerpt>想打好網頁開發基礎嗎？本篇 HTML5、DOM 與 Template 指南全面解析標記語言核心。我們將探討 DOM 樹結構、HTML5 新特性（如 PWA API）以及 EJS 樣板引擎的實作。前 150 字直接回答 HTML 定義，助您掌握從基礎結構到動態模板的現代網頁開發技術。</excerpt>
+      <keywords>HTML 教學 | HTML5 新特性 | DOM 樹 (Document Object Model) | HTML Template 樣板語言 | Web 標準 Living Standard | EJS 範例 | 前端開發基礎</keywords>
+      <date>09-05</date>
+      <url>/2022/09/05/relationships-between-frontend-and-backend/html-html5-and-template/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>網站元素概觀 HTML 與 JS</title>
+      <subtitle>定義網頁構成三大支柱並區分靜態與動態技術差異</subtitle>
+      <excerpt>想了解網頁是如何構成的嗎？本篇網站元素概觀深入解析 HTML、CSS 和 JavaScript 三大核心。我們將探討靜態與動態網頁的定義、優缺點及部署方式。前 150 字直接回答核心概念，助您建立紮實的前端開發基礎，掌握現代網站架設的關鍵技術。</excerpt>
+      <keywords>網站元素概觀 | HTML 是什麼 | CSS 作用 | JavaScript 互動效果 | 靜態網頁 vs 動態網頁 | 網站架設基礎 | SPA 介紹 | 前端開發入門</keywords>
+      <date>09-04</date>
+      <url>/2022/09/04/relationships-between-frontend-and-backend/html-build-a-site/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>雲原生概念與 Kubernetes 架構指南</title>
+      <subtitle>探索現代化開發容器化與微服務實踐的核心技術</subtitle>
+      <excerpt>想掌握現代開發的核心技術嗎？本篇雲原生 (Cloud Native) 與 Kubernetes (K8s) 懶人包深入解析容器化、微服務與 DevOps 實踐。我們將探討從虛擬機到 Pod 的演進，分析 K8s 控制平面架構與部署策略。前 150 字直接回答雲原生定義，助您建立彈性、可擴展且具備高可用性的雲端架構。</excerpt>
+      <keywords>雲原生概念 Cloud Native | Kubernetes 入門教學 | K8s 架構解析 | 微服務架構設計 | 容器化技術 Docker | Immutable Infrastructure | 聲明式 API | 軟體開發演進</keywords>
+      <date>08-07</date>
+      <url>/2022/08/07/devops-cloud-native/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>GitLab CI/CD 自動化教學指南</title>
+      <subtitle>配置 Runner 與 YAML Pipeline 實現容器化部署</subtitle>
+      <excerpt>想提升軟體交付效率嗎？本篇 GitLab CI/CD 教學帶您從零上手。我們將深度解析 GitLab Runner 設定、YAML Pipeline 配置以及 Docker 容器化技術。前 150 字直接回答 CI/CD 定義與核心價值，助您透過 IaC 實踐，打造自動化測試、建置與部署的現代化 DevOps 工作流。</excerpt>
+      <keywords>GitLab CI/CD 教學 | GitLab Runner 設定 | gitlab-ci.yml 範例 | DevOps 自動化流程 | Docker 容器化部署 | Infrastructure as Code (IaC) | YAML Pipeline 配置 | 軟體交付效率</keywords>
+      <date>05-30</date>
+      <url>/2022/05/30/devops-gitlab-ci-and-gitlab-runner/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>DDD 領域驅動設計與微服務實踐</title>
+      <subtitle>從 User Story 到軟體規格開發流程</subtitle>
+      <excerpt>深入淺出Domain Driven Design (DDD)與User Story！本文解析從使用者需求到軟體規格的微服務實踐，涵蓋領域模型、有界上下文、通用語言等核心概念，助您精準溝通，打造符合業務邏輯的高品質軟體架構。</excerpt>
+      <keywords>Domain Driven Design 教學 | DDD 實踐 | User Story 寫法 | 微服務架構設計 | 軟體規格制定 | 領域模型建立 | 有界上下文 | 通用語言 | 需求分析 | Shared Mental Model</keywords>
+      <date>04-30</date>
+      <url>/2022/04/30/thinking-domain-driven-design/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>薪資談判技巧與核薪流程指南</title>
+      <subtitle>想在轉職時爭取更高薪水嗎</subtitle>
+      <excerpt>想在轉職時爭取更高薪水嗎？本篇指南深入剖析「公司制度、挖角、薪資條」三種核薪流程，並分析五種公司徵才狀態背後的含意。我們將探討如何查詢市場薪資行情，並分享實戰談薪技巧。前 150 字直接回答薪資談判的核心，助您知己知彼，在科技與網路業中贏得應有的身價。</excerpt>
+      <keywords>薪資談判技巧 | 核薪流程解析 | 市場薪資行情 | 轉職談薪水 | 薪資條核薪風險 | 科技業薪水查詢 | 職涯發展策略</keywords>
+      <date>02-17</date>
+      <url>/2022/02/17/career-negotiate-your-salary/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>三十歲後的工程師人生意義指南</title>
+      <subtitle>擺脫職場焦慮並結合 Ikigai 探索職涯終極目標</subtitle>
+      <excerpt>30 歲後，人生的意義何在？本文深入探討職涯發展與個人成長的交織，引導你探索生命意義，透過 Ikigai 尋找熱情所在，並在自我覺察與愛中走向成熟，開啟有意識的 30 歲人生新篇章。</excerpt>
+      <keywords>30 歲後的人生意義 | 職涯發展路徑 | 個人成長建議 | Ikigai 實踐 | 生命意義探索 | 職場成熟蛻變 | 30 歲人生轉折</keywords>
+      <date>01-01</date>
+      <url>/2022/01/01/career/career-life-meaning-after-30/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>LeetCode 1864 題 JS 詳解</title>
+      <subtitle>位元字串變換之最佳策略分析指南</subtitle>
+      <excerpt>本文深入探討程式面試中「刷題」的核心價值與準備策略，特別聚焦於演算法和資料結構在 JavaScript 中的應用。透過 LeetCode 1864 題『Minimum Number of Swaps to Make the Binary String Alternating』的詳細解析，分享刷題技巧、解題流程與時間空間複雜度分析，幫助軟體工程師有效提升解題能力與面試成功率。</excerpt>
+      <keywords>程式面試刷題 | 演算法教學 | 資料結構應用 | JavaScript 解題 | LeetCode 1864 題 | 複雜度分析 | 程式解題技巧 | 軟體工程師面試 | 刷題準備策略</keywords>
+      <date>12-11</date>
+      <url>/2021/12/11/js-leetcode-1864-Minimum-Number-of-Swaps-to-Make-the-Binary-String-Alternating/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>離職交接流程與軟體專案交接</title>
+      <subtitle>離職是專業態度的終極考驗</subtitle>
+      <excerpt>離職是專業態度的終極考驗。本篇指南深入解析軟體專案離職交接的完整流程。我們將從心態準備出發，探討如何運用「地圖全開」策略快速釐清現狀、透過「寄信溝通」留下保護證據，並分享真實的職場交接鬼故事。前 150 字直接回答離職交接的核心目標，助您堂堂正正地轉身，為下一段職涯開啟高品質的篇章。</excerpt>
+      <keywords>離職交接流程 | 軟體專案交接 | 職場離職心態 | 交接文件準備 | 避免離職踩坑 | 職場溝通策略 | 職涯負責 | 專案移交指南</keywords>
+      <date>12-01</date>
+      <url>/2021/12/01/career-resign-and-job-handover/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>HPE 全端網頁開發面試攻略</title>
+      <subtitle>LeetCode 技術測驗與 STAR 行為面試七輪實戰演練</subtitle>
+      <excerpt>想進入頂尖外商嗎？本篇指南深度解析 2021 年 HPE Full Stack Web Developer 的面試心得。我們將分享從 HR 電話面試、LeetCode 在線測驗、STAR 行為面試到系統設計的完整流程。前 150 字直接回答外商面試的核心標準，助您掌握包裝技巧與技術準備，在國際級職涯發展中脫穎而出。</excerpt>
+      <keywords>HPE 面試心得 | 外商公司面試流程 | Full Stack 工程師求職 | STAR 原則面試 | 系統設計面試準備 | 技術測驗 LeetCode | 遠端工作面試</keywords>
+      <date>11-16</date>
+      <url>/2021/11/16/career-interview-with-international-company/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Python FastAPI 入門與 Pydantic 驗證</title>
+      <subtitle>快速實現高效 API 與自動化文件</subtitle>
+      <excerpt>正在找尋高效的 Python Web 框架嗎？本文提供 Python FastAPI 入門教學，解析如何利用 FastAPI 快速開發具備自動化文件的 API。涵蓋 Pydantic 資料驗證、非同步 API 開發 (ASGI) 以及 Swagger 互動式文件，助您大幅提升開發效率並減少程式錯誤。</excerpt>
+      <keywords>Python FastAPI 入門 | FastAPI 教學範例 | API 自動化文件 | Pydantic 資料驗證 | 非同步 API 開發 | OpenAPI 標準 | Uvicorn 部署</keywords>
+      <date>10-08</date>
+      <url>/2021/10/08/python-fast-api/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Python 爬蟲教學與反爬蟲對策</title>
+      <subtitle>涵蓋 Selenium 與 Requests 兩大主流</subtitle>
+      <excerpt>想學習 Python 爬蟲嗎？本文提供完整的 Python 爬蟲教學，涵蓋 Selenium 與 Requests 兩大主流工具的實戰範例。深入解析網頁資料擷取技術、常見的反爬蟲機制與應對對策，助您快速掌握從網頁自動化到高效數據抓取的關鍵技能。</excerpt>
+      <keywords>Python 爬蟲教學 | Selenium 爬蟲實作 | Requests 爬蟲範例 | 網頁資料擷取 | 反爬蟲機制與對策 | 數據採集策略 | 爬蟲自動化</keywords>
+      <date>10-05</date>
+      <url>/2021/10/05/python-crawler/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 上架 Play Store 實戰</title>
+      <subtitle>用 PWABuilder 封裝並提交應用</subtitle>
+      <excerpt>想讓您的 PWA 出現在 Google Play 或 Microsoft Store 嗎？本篇 PWA 上架教學深入解析 PWABuilder 與 Bubblewrap 實作技巧。我們將探討 Trusted Web Activity (TWA) 標準，並分享如何幾乎零成本地將 Web App 轉換為 Android APK。前 150 字直接回答上架核心路徑，助您大幅提升品牌能見度。</excerpt>
+      <keywords>PWA 上架教學 | PWABuilder 使用指南 | Bubblewrap 打包教學 | Play Store 上架 PWA | Trusted Web Activity (TWA) | PWA 轉 APK 封裝</keywords>
+      <date>10-04</date>
+      <url>/2021/10/04/progressive-web-application/pwa-publish-a-pwa-to-store/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 效能稽核完全指南</title>
+      <subtitle>運用 Lighthouse 評估漸進式指標並優化可靠性</subtitle>
+      <excerpt>想提升 PWA 品質嗎？本篇 PWA 稽核教學深入解析 Lighthouse 使用建議。我們將解析 FMP、TTI 等效能指標，並提供包含 Webpack 優化、離線瀏覽實作與跨瀏覽器相容性的 10+ 個檢查清單。前 150 字直接回答稽核核心價值，助您打造高品質 Web App。</excerpt>
+      <keywords>PWA 稽核教學 | Lighthouse 效能優化 | Web App 品質檢測 | First Meaningful Paint | Time to Interactive | RAIL 模型應用</keywords>
+      <date>10-03</date>
+      <url>/2021/10/03/progressive-web-application/pwa-audit/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA App Shortcuts 捷徑實作</title>
+      <subtitle>增加長按圖示之快速啟動選單提升導航效率</subtitle>
+      <excerpt>想讓您的 Web App 像原生 App 一樣具備快速啟動功能嗎？本篇 PWA 捷徑教學深入解析 App Shortcuts 實作技巧。我們將分享如何透過 Manifest 配置快速啟動選單、應用場景與各平台支援限制。前 150 字直接回答 App Shortcuts 定義，助您打造更高效率的高品質 Web App。</excerpt>
+      <keywords>PWA 捷徑教學 | App Shortcuts 實作 | Web App 快速啟動選單 | Manifest shortcuts 配置 | PWA 使用者體驗優化 | 快速啟動選單範例</keywords>
+      <date>10-02</date>
+      <url>/2021/10/02/progressive-web-application/pwa-app-shortcuts/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 介面外觀優化實務</title>
+      <subtitle>調整系統主題色與啟動畫面以模擬原生 App 質感</subtitle>
+      <excerpt>想讓您的 Web App 更有原生感嗎？本篇 PWA 教學深入解析介面外觀優化技巧。我們將分享如何實作全螢幕模式、配合系統主題（暗黑模式）、客製化網址列顏色，以及精確控制 Touch 觸控事件以消除 300ms 延遲。前 150 字直接回答優化核心定義，助您打造高品質的跨平台操作體驗。</excerpt>
+      <keywords>PWA 介面外觀優化 | prefers-color-scheme 範例 | PWA 全螢幕模式 | Touch 事件處理 | Web App 樣式處理 | 消除 300ms 延遲 | system-ui 字型設定</keywords>
+      <date>10-01</date>
+      <url>/2021/10/01/progressive-web-application/pwa-platform-look-and-feel/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>樂天 24 PWA 案例研究</title>
+      <subtitle>導入後提升用戶留存率與轉換率之實戰數據</subtitle>
+      <excerpt>PWA 在電商領域有何真實成效？本篇 PWA 案例研究深入解析樂天 24 的成功實踐。我們將分享他們如何利用 Workbox 實作離線快取與自訂安裝提示，並在導入後達成 450% 用戶留存與 200% 轉換率提升的神奇成果。前 150 字直接總結成功關鍵，為您的電子商務優化提供實戰參考。</excerpt>
+      <keywords>PWA 案例研究 | 電子商務 PWA 實作 | 樂天 24 PWA 數據 | 轉換率優化建議 | PWA 用戶留存提升 | Workbox 快取策略</keywords>
+      <date>09-30</date>
+      <url>/2021/09/30/progressive-web-application/pwa-case-study-rakuten-24/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>推播通知行為模式指南</title>
+      <subtitle>分析事件流程與使用者互動之最佳實踐策略</subtitle>
+      <excerpt>想讓您的推播通知更聰明嗎？本篇 PWA 通知教學深入解析推播通知行為實作。我們將從通知分組 (Tag)、重複提醒 (Renotify) 到點擊事件處理（Focus Tab 與開啟視窗）進行全方位教學。前 150 字直接回答通知行為定義，助您透過精確的事件控制，大幅提升用戶參與度。</excerpt>
+      <keywords>PWA 通知教學 | Push Notification 行為實作 | 通知分組 Tag | Renotify 實作範例 | PWA Actions 按鈕 | Service Worker 通知點擊事件 | Focus Tab 實作</keywords>
+      <date>09-29</date>
+      <url>/2021/09/29/progressive-web-application/pwa-notification-behavior-patterns/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Web Push 推播通知實作指南</title>
+      <subtitle>整合前後端機制實現高品質之訊息觸及策略</subtitle>
+      <excerpt>想讓您的網站具備主動通知用戶的能力嗎？本篇 PWA 通知教學深入解析 Push Notification 實作技巧。我們將探討推播原理、VAPID 金鑰配置、JWT 簽章與 ECDH 加密技術。前 150 字直接回答 Web Push 定義，助您利用 Service Worker 打造具備高參與度的 Progressive Web App。</excerpt>
+      <keywords>PWA 通知教學 | Push Notification 實作 | Web Push 原理 | VAPID 金鑰配置 | Service Worker 推播 | Web Push 加密協議 | JWT 簽章範例</keywords>
+      <date>09-26</date>
+      <url>/2021/09/26/progressive-web-application/pwa-push-notificatoin-introduction/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Web Notifications 通知</title>
+      <subtitle>實作權限請求與消息提示機制提升用戶回訪率</subtitle>
+      <excerpt>想讓您的 Web App 具備系統通知功能嗎？本篇 PWA 通知教學深入解析 Web Notifications API。我們將分享如何請求權限、配置視覺參數，並介紹實驗性的 Notification Triggers。前 150 字直接回答 API 定義，助您打造既專業又不打擾使用者的通知體驗。</excerpt>
+      <keywords>PWA 通知教學 | Web Notifications API 實作 | 要求通知權限 | Notification Triggers 範例 | PWA 通知視覺參數 | 使用者體驗 UX 設計</keywords>
+      <date>09-25</date>
+      <url>/2021/09/25/progressive-web-application/pwa-notification/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Idle Detection 閒置偵測</title>
+      <subtitle>實作狀態感知機制以優化背景資源消耗與安全性</subtitle>
+      <excerpt>想提升 Web App 的智能化體驗嗎？本篇 PWA 教學深入解析 Idle Detection API 實作技巧。我們將分享閒置偵測的核心邏輯、權限請求流程以及實際應用場景（如聊天狀態切換或自動節能）。前 150 字直接回答 API 定義，助您打造更具互動性且節能的高品質 Progressive Web App。</excerpt>
+      <keywords>PWA 閒置偵測教學 | Idle Detection API 實作 | IdleDetector 範例 | Web App 用戶狀態偵測 | 螢幕鎖定偵測 | PWA 效能優化</keywords>
+      <date>09-24</date>
+      <url>/2021/09/24/progressive-web-application/pwa-idle-detection/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 背景同步技術實作</title>
+      <subtitle>運用 Periodic Sync API 確保在網路不穩時資料更新</subtitle>
+      <excerpt>想提升 Web App 在離線環境下的體驗嗎？本篇 PWA 背景同步教學深入掌握 Periodic Background Sync API 實作技巧。我們將解析註冊機制、權限檢查到監聽處理，助您實現定期自動更新。前 150 字直接回答背景同步定義，讓您的 Progressive Web App 在網路不穩時依然強大。</excerpt>
+      <keywords>PWA 背景同步教學 | Periodic Background Sync API 實作 | Service Worker 背景同步 | Web App 離線資料更新 | Background Sync 教學範例 | PWA 離線優化策略</keywords>
+      <date>09-23</date>
+      <url>/2021/09/23/progressive-web-application/pwa-background-sync/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Contact Picker 聯絡人實作</title>
+      <subtitle>實作行動裝置通訊錄選取機制並優化分享流程</subtitle>
+      <excerpt>想讓您的 Web App 具備選取聯絡人的功能嗎？本篇 PWA 教學深入解析 Contact Picker API 實作技巧。我們將分享相容性檢查、參數設定到非同步呼叫流程，全方位解析如何安全地存取通訊錄。前 150 字直接回答 API 定義，提升社群互動與郵件發送的開發效率。</excerpt>
+      <keywords>PWA Contact Picker 教學 | Contact Picker API 實作 | Web App 存取通訊錄 | navigator.contacts.select 範例 | PWA 聯絡人選取器 | Web 通訊錄 API</keywords>
+      <date>09-22</date>
+      <url>/2021/09/22/progressive-web-application/pwa-contact-picker/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Web Share 雙向分享</title>
+      <subtitle>實作 API 介接達成行動裝置應用程式內容交換</subtitle>
+      <excerpt>想讓您的 Web App 具備原生分享功能嗎？本篇 PWA 教學深入解析 Web Share API 實作技巧。我們將分享如何呼叫系統分享選單 (navigator.share)，以及透過配置 Manifest 成為分享目標 (Share Target)。前 150 字直接回答 API 定義，助您打造無縫的跨 App 互動體驗。</excerpt>
+      <keywords>PWA 分享教學 | Web Share API 實作 | Web Share Target 配置 | navigator.share 範例 | PWA 雙向分享 | 接收檔案分享</keywords>
+      <date>09-21</date>
+      <url>/2021/09/21/progressive-web-application/pwa-web-share/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Wake Lock 螢幕長亮實作</title>
+      <subtitle>實作 API 防止裝置進入休眠以優化閱讀體驗</subtitle>
+      <excerpt>想讓您的 Web App 在關鍵時刻螢幕不熄滅嗎？本篇 PWA 教學深入解析 Screen Wake Lock API 實作技巧。我們將分享如何請求與釋放喚醒鎖，並探討 Betty Crocker 透過此功能提升 3.1 倍使用時長的成功案例。前 150 字直接回答 API 定義，助您優化食譜、導航或票證等場景的使用者體驗。</excerpt>
+      <keywords>PWA 喚醒鎖教學 | Screen Wake Lock API 實作 | 維持螢幕長亮 | navigator.wakeLock 範例 | PWA 效能優化 | Betty Crocker 案例研究</keywords>
+      <date>09-20</date>
+      <url>/2021/09/20/progressive-web-application/pwa-wake-lock/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Web NFC 標籤讀取實作</title>
+      <subtitle>運用 NDEFReader 實作感應識別與資料寫入技術</subtitle>
+      <excerpt>想讓您的 Web App 具備讀取 NFC 標籤的能力嗎？本篇 PWA 教學深入解析 Web NFC API (NDEFReader) 實作技巧。我們將分享如何請求權限、解析 NDEF 訊息記錄，以及如何寫入資料到 NFC 標籤。前 150 字直接回答 API 定義，助您開發博物館導覽或庫存管理等創新應用。</excerpt>
+      <keywords>PWA NFC 教學 | Web NFC API 實作 | NDEFReader 範例 | 讀取 NFC 標籤 | 寫入 NFC 資料 | PWA 硬體整合</keywords>
+      <date>09-19</date>
+      <url>/2021/09/19/progressive-web-application/pwa-web-nfc/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 檔案系統存取實作</title>
+      <subtitle>運用 API 讀取與寫入本機文件以強化編輯器功能</subtitle>
+      <excerpt>想讓您的 Web App 具備像桌面軟體一樣的檔案操作能力嗎？本篇 PWA 教學深入解析 File System Access API。我們將對比傳統 &lt;input&gt; 與現代 API 的讀寫方法，並分享權限驗證流程。前 150 字直接回答 API 定義，助您打造 IDE 或圖片編輯器等高品質 Progressive Web App。</excerpt>
+      <keywords>PWA 教學 | File System Access API 實作 | 網頁讀寫檔案教學 | showOpenFilePicker 範例 | PWA 檔案系統權限 | 瀏覽器操作本機檔案</keywords>
+      <date>09-18</date>
+      <url>/2021/09/18/progressive-web-application/pwa-file-system-access/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 用戶端儲存機制實作</title>
+      <subtitle>運用 IndexedDB 與 Cache API 達成離線後備頁面</subtitle>
+      <excerpt>想提升網站的離線操作體驗嗎？本篇 PWA 教學深入解析用戶端儲存機制。我們將解析 LocalStorage、IndexedDB 與 Cache API 的差異，並提供完整的離線後備頁面 (Offline Fallback) 程式實作範例。前 150 字直接回答核心定義，助您優化儲存限制與資料淘汰機制。</excerpt>
+      <keywords>PWA 用戶端儲存 | 離線後備頁面實作 | Offline Fallback Page | Cache Storage API 教學 | IndexedDB vs LocalStorage | 瀏覽器儲存限制</keywords>
+      <date>09-16</date>
+      <url>/2021/09/16/progressive-web-application/pwa-web-storage/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Geolocation 地理位置</title>
+      <subtitle>運用瀏覽器 API 獲取座標資訊並實作地圖互動功能</subtitle>
+      <excerpt>想讓您的 Web App 具備地圖定位功能嗎？本篇 PWA 教學深入解析 Geolocation API 實作技巧。我們將分享如何一次性獲取座標、實作 watchPosition 持續追蹤與權限請求策略。前 150 字直接回答 API 定義，助您打造既實用又具備隱私保護的高品質網頁定位功能。</excerpt>
+      <keywords>PWA 地理定位教學 | Geolocation API 實作 | 網頁定位功能 | watchPosition 範例 | PWA 權限請求建議 | 獲取經緯度座標</keywords>
+      <date>09-15</date>
+      <url>/2021/09/15/progressive-web-application/pwa-geo-location-api/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 徽章通知實作教學</title>
+      <subtitle>運用 App Badging API 為圖示增加動態計數顯示</subtitle>
+      <excerpt>想讓您的 Web App 更有原生感嗎？本篇 PWA 徽章教學深入解析 App Badging API 實作技巧。我們將解析如何動態設定圖示上的通知數字，並分享跨瀏覽器相容寫法與 Service Worker 整合應用。前 150 字直接回答徽章功能定義，助您大幅提升用戶互動率與回訪意願。</excerpt>
+      <keywords>PWA 徽章教學 | App Badging API 實作 | Web App 通知數字 | setAppBadge 範例 | PWA 圖示徽章設定 | 提升使用者互動率</keywords>
+      <date>09-10</date>
+      <url>/2021/09/10/progressive-web-application/pwa-badging-for-app-icon/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA App Shell 架構深鑽</title>
+      <subtitle>運用外殼模型優化載入速度並提升離線穩定性</subtitle>
+      <excerpt>想讓您的 Web App 擁有原生 App 般的流暢體驗嗎？本篇 PWA 架構教學深入探討 App Shell Model。我們將分享如何透過靜態資源快取與動態資料分離，提升感知效能與可靠性。前 150 字直接回答 App Shell 定義，助您打造秒開且離線可用的高品質 Web App。</excerpt>
+      <keywords>PWA 架構教學 | App Shell Model 實作 | Web App 效能優化 | 骨架屏設計 Skeleton Screen | Progressive Web App 載入優化</keywords>
+      <date>09-06</date>
+      <url>/2021/09/06/progressive-web-application/pwa-app-shell-model/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Service Worker 核心指南</title>
+      <subtitle>離線快取與推播通知代理技術</subtitle>
+      <excerpt>想讓網頁支援離線瀏覽嗎？本篇 PWA Service Worker 教學帶您掌握這項核心技術。我們將解析 Service Worker 如何作為網路代理，實作 install、activate 與 fetch 事件，並探討不同的快取策略與 Workbox 工具。前 150 字直接回答核心定義，助您打造高效、穩定的漸進式網頁應用。</excerpt>
+      <keywords>Service Worker 教學 | PWA 離線快取 | Web Push 推播通知 | Workbox 範例 | Service Worker 生命週期 | 快取策略實作</keywords>
+      <date>09-05</date>
+      <url>/2021/09/05/progressive-web-application/pwa-service-worker/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA Web App Manifest 配置</title>
+      <subtitle>定義 JSON 屬性優化安裝提示與離線圖示顯示</subtitle>
+      <excerpt>想讓您的 Web App 順利安裝到手機或電腦嗎？本篇 PWA 教學深入解析 Web App Manifest 配置。我們將解析核心屬性、啟動螢幕設定到自動更新機制。前 150 字直接回答 Manifest 定義，助您掌握 PWA 安裝規範，打造具備高品質體驗的 Progressive Web App。</excerpt>
+      <keywords>PWA 教學 | Web App Manifest 配置 | manifest.json 設定 | PWA 安裝規範 | PWA 自動更新機制 | Maskable Icon 設定</keywords>
+      <date>09-04</date>
+      <url>/2021/09/04/progressive-web-application/pwa-manifest/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 新增至主畫面實作</title>
+      <subtitle>自定義 A2HS 提示介面以引導使用者完成安裝流程</subtitle>
+      <excerpt>想提升 Web App 的留存率嗎？本篇 PWA 教學深入解析「新增至主畫面 (A2HS)」實作細節。我們將解析 Manifest 配置、Service Worker 註冊到 beforeinstallprompt 程式實戰。前 150 字直接回答 A2HS 定義，助您掌握 PWA 安裝提示的設計技巧與最佳實務。</excerpt>
+      <keywords>PWA A2HS 教學 | 新增至主畫面實作 | beforeinstallprompt 範例 | PWA 安裝提示設計 | Web App Manifest 安裝 | PWA 使用者留存率</keywords>
+      <date>09-03</date>
+      <url>/2021/09/03/progressive-web-application/pwa-add-to-home-screen-a2hs/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>PWA 漸進式網頁應用介紹</title>
+      <subtitle>核心優點分析與提升行動端原生操作體驗路徑</subtitle>
+      <excerpt>想提升網站的使用者體驗與留存率嗎？本篇 PWA 教學深入解析 Progressive Web App 優點。從漸進式增強的核心概念出發，解析如何利用 Service Worker 與 Web API 打造跨平台應用。前 150 字直接回答 PWA 定義，助您掌握現代網頁技術趨勢。</excerpt>
+      <keywords>PWA 教學 | Progressive Web App 優點 | Web App 開發建議 | 漸進式增強實作 | PWA 入門指南 | Service Worker 應用</keywords>
+      <date>09-02</date>
+      <url>/2021/09/02/progressive-web-application/pwa-progressive-web-app-introduction/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Linux 伺服器架站與問題排除</title>
+      <subtitle>從系統配置到網站維運實戰指南</subtitle>
+      <excerpt>本指南旨在助您輕鬆應對 Linux 伺服器網站架設的完整流程與常見問題。從系統配置、資源優化到錯誤排解，掌握高效網站運行的關鍵，確保您的服務穩定上線。</excerpt>
+      <keywords>Linux 伺服器網站架設 | Nginx 配置教學 | 伺服器記憶體優化 | Linux 網路設定 | 網站問題排除 | 伺服器管理工具 | DevOps 實戰 | SWAP 設定 | PM2 管理</keywords>
+      <date>07-07</date>
+      <url>/2021/07/07/tool-linux-server-faq/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>GCP 雲端實戰攻略</title>
+      <subtitle>開箱 GCE、Cloud Run、BigQuery、Dialogflow</subtitle>
+      <excerpt>想快速上手 Google Cloud 嗎？本篇指南彙整 Google Cloud Study Jam 2021 實戰心得。我們將深度解析 GCE 虛擬機、Kubernetes 容器管理與 Cloud Run 的部署差異，分享 BigQuery 數據分析流程，並示範如何用 Cloud Function 打造 Google Assistant。前 150 字直接回答 GCP 核心價值，助您建立高品質、具備 AI 能力的雲端應用架構。</excerpt>
+      <keywords>GCP 實作教學 | GCE 網站架設 | Kubernetes 入門 (K8S) | Cloud Run 優點 | BigQuery SQL 查詢 | Google Assistant 開發 | Dialogflow 實戰 | Google Cloud Study Jam 2021</keywords>
+      <date>06-29</date>
+      <url>/2021/06/29/cloud-platform/gcp-cloud-study-jam-2021/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>職場高效溝通五大步驟與高品質引導指南</title>
+      <subtitle>應用目標導向溝通術縮短團隊協作與協商路徑</subtitle>
+      <excerpt>職場溝通總是充滿挫折嗎？本篇指南深入解析職場溝通的五大核心步驟與四種引導策略。我們將探討如何設定明確目標、建立預期假設，並針對不同成熟度的隊友進行精準引導。前 150 字直接回答高效溝通的核心定義，助您告別無效開會與認知落差，在複雜的團隊合作中優雅地達成終點目標。</excerpt>
+      <keywords>職場溝通技巧 | 團隊協作優化 | 引導技術 | 溝通五大步驟 | 認知落差解決 | 任務交付管理 | 職場心理學</keywords>
+      <date>05-22</date>
+      <url>/2021/05/22/thinking-communicate-clearly/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>部落格 SEO 優化與關鍵字策略</title>
+      <subtitle>分享如何透過網頁速度優化、HTML 語意化與關鍵字策略</subtitle>
+      <excerpt>想提升部落格流量嗎？本文提供深入的部落格 SEO 優化教學，分享如何透過網頁速度優化、HTML 語意化與關鍵字策略，在一個月內將 MAU 從 3000 提升至 4000。涵蓋 Sitemap 提交、結構化資料應用及 Search Console 成效分析，助您掌握搜尋引擎優化核心技術。</excerpt>
+      <keywords>部落格 SEO 優化教學 | 搜尋引擎優化方法 | 網頁速度優化工具 | HTML 語意化與 SEO | 網站地圖 Sitemap 提交 | Search Console 成效分析 | 結構化資料應用 | MAU 提升實戰 | Core Web Vitals 優化</keywords>
+      <date>05-07</date>
+      <url>/2021/05/07/marketing-seo-blog/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 面試 15 個核心技術問題</title>
+      <subtitle>Virtual DOM 原理與常見問答</subtitle>
+      <excerpt>準備 React 面試嗎？本文精選 15 個核心 React 面試題目，涵蓋 Virtual DOM 原理、React 生命週期、Props 與 State 差異以及 Redux 狀態管理。透過深入淺出的觀念解析，助您快速掌握 React JS 的技術精髓，提升面試競爭力。</excerpt>
+      <keywords>React 面試題目 | React JS 觀念解析 | Virtual DOM 原理 | React 生命週期面試 | Redux 與狀態管理面試 | HOC 高階元件 | Reconciliation 調和演算法 | React 錯誤邊界</keywords>
+      <date>05-07</date>
+      <url>/2021/05/07/react/react-interview-questions/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>網頁渲染效能優化與瓶頸分析</title>
+      <subtitle>網頁卡頓影響體驗嗎</subtitle>
+      <excerpt>網頁卡頓影響體驗嗎？本篇指南詳細介紹加速網站效能的三步驟優化策略。我們將探討 Reconciliation 虛擬 DOM 比對、Reflow 與 Repaint 的差異，並分享如何運用 Chrome Performance 與 Coverage 面板找尋效能瓶頸。前 150 字直接回答網頁渲染優化核心，助您打造反應靈敏、體驗流暢的高品質網站。</excerpt>
+      <keywords>網頁渲染效能優化 | Chrome 開發者工具教學 | Reflow 與 Repaint 區別 | JavaScript 效能分析 | React Reconciliation 原理 | 虛擬 DOM 優化 | 前端效能瓶頸排查</keywords>
+      <date>03-11</date>
+      <url>/2021/03/11/experience-sharing-web-page-render-performance/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>網頁速度優化與效能提升方法</title>
+      <subtitle>想提升網站載入速度嗎</subtitle>
+      <excerpt>想提升網站載入速度嗎？本篇指南深度解析四種核心優化策略：延遲載入 (Lazy Load)、程式碼拆分 (Code Splitting)、打包檔分析 (Bundle Analyzer) 與資源快取。前 150 字直接回答網站優化核心，結合 PageSpeed Insights 與 Lighthouse 工具，助您全面改善網頁效能，提供流暢的使用者體驗。</excerpt>
+      <keywords>網站速度優化教學 | 網頁載入效能 | Lazy Load 實作 | Code Splitting 範例 | Bundle Analyzer 工具 | async defer 區別 | 前端效能工具 | 網站開啟速度提升</keywords>
+      <date>03-09</date>
+      <url>/2021/03/09/experience-sharing-web-page-loading-performance/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 大型專案的 5 個痛點反思</title>
+      <subtitle>從技術選型與團隊協作看挑戰</subtitle>
+      <excerpt>React 企業級應用真的無懈可擊嗎？本文深度解析 5 個不建議在大型專案導入 React.js 的原因，從技術選型困境、第三方套件相依性到團隊開發速度下降，分享資深工程師在面對大型前端專案選型時的實戰觀察與反思。</excerpt>
+      <keywords>React 企業級應用 | 大型專案前端選型 | React vs Angular 比較 | 前端技術債 | 軟體架構設計 | YAGNI 原則 | 前端工程師面試</keywords>
+      <date>02-28</date>
+      <url>/2021/02/28/react/react-in-enterprise-app/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端工程師五年職涯回顧</title>
+      <subtitle>前端薪資分析、學習地圖與個人成長，助您規劃職涯發展</subtitle>
+      <excerpt>回顧我成為前端工程師的五年職涯，深入探討為何選擇前端開發，並分享市場薪資、學習地圖與個人成長心得。本文旨在為有志投身前端領域的工程師，提供寶貴的職涯選擇與發展策略。</excerpt>
+      <keywords>前端工程師職涯 | 前端開發學習地圖 | 前端薪資分析 | 軟體工程師職涯發展 | 網站開發經驗 | 前端工程師入門 | 遠端工作經驗 | React 學習路線</keywords>
+      <date>01-26</date>
+      <url>/2021/01/26/thinking-retrospective-me/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>不想只寫 Code 怎麼轉型產品經理</title>
+      <subtitle>矽谷頂尖 PM 養成訪談與職涯目標設定策略</subtitle>
+      <excerpt>深入解析「星星女孩」從 Google 工程師蛻變為矽谷頂尖專案經理的成功歷程。本文分享其在職涯發展中的目標設定、個人成長策略，以及工程師轉PM的關鍵心得，助你規劃高影響力職涯！</excerpt>
+      <keywords>工程師轉 PM | 矽谷專案經理 | 職涯發展路徑 | 個人成長策略 | 目標設定方法 | 矽谷 PM 養成 | 高影響力職涯 | 星星女孩訪問</keywords>
+      <date>01-24</date>
+      <url>/2021/01/24/career/career-how-to-be-a-project-manager/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Google Trends 搜尋趨勢分析教學</title>
+      <subtitle>想知道大家都在搜尋什麼嗎</subtitle>
+      <excerpt>想知道大家都在搜尋什麼嗎？這篇 Google Trends 教學帶您變身鍵盤柯南，利用搜尋趨勢洞察市場先機。小編將分享如何運用關鍵字分析工具、自動完成功能及長尾關鍵字策略，優化搜尋引擎排名並制定精準的數位行銷方案。</excerpt>
+      <keywords>Google Trends 教學 | 關鍵字分析工具 | 搜尋引擎優化策略 | 長尾關鍵字找尋 | 數位行銷方案 | 搜尋趨勢分析 | 網路名聲管理 SEO</keywords>
+      <date>01-16</date>
+      <url>/2021/01/16/marketing-google-tools/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Agile Tour Taiwan 2020 心得</title>
+      <subtitle>想提升團隊敏捷度嗎</subtitle>
+      <excerpt>想提升團隊敏捷度嗎？本篇指南分享 Agile Tour Taiwan 2020 核心心得。我們將解析如何運用週期圖法觀察成員速度感、透過 Cynefin Framework 定義問題類別，並應用遊戲化八角框架激勵團隊。前 150 字直接回答敏捷工具的核心價值，助您在多變的軟體工程環境中找回節奏，實現個人與團隊的高品質成長。</excerpt>
+      <keywords>Agile Tour Taiwan 心得 | 週期圖法 Cycle Diagram | Cynefin Framework 教學 | 遊戲化八角框架 Octalysis | 敏捷開發實踐 | 團隊生產力優化 | 職涯成長週期</keywords>
+      <date>01-11</date>
+      <url>/2021/01/11/experience-sharing-agile-tour-2020/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>工程師必學的職場商業思維</title>
+      <subtitle>呂冠緯與 Gipi 對談產品開發的商業策略</subtitle>
+      <excerpt>深入探討均一教育平台如何運用商業思維與教育科技，突破非營利組織的資源限制，有效擴大其在教育領域的影響力。透過呂冠緯與Gipi的精彩對談，發掘職涯發展中商業策略的應用與跨組織合作的潛能。</excerpt>
+      <keywords>商業思維應用 | 均一教育平台 | 非營利組織經營 | 教育科技趨勢 | 擴大影響力策略 | 職涯發展建議 | 生態系槓桿 | 企業社會責任 CSR</keywords>
+      <date>12-29</date>
+      <url>/2020/12/29/career/career-business-think/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>怎麼在職場談判中拿回你的主導權</title>
+      <subtitle>運用八角框架與 User Intent 提升溝通影響力</subtitle>
+      <excerpt>想知道如何在職場中不再被欺負？本文深入解析職場價值談判技巧，透過「八角框架」與 User Intent 拆解，助你掌握暗黑溝通術。學習如何辨識老闆與同事背後的核心慾望，修煉不被欺負的勇氣，有效提升職涯發展中的溝通能力與個人成長。</excerpt>
+      <keywords>職場價值談判技巧 | 八角框架談判 | 職涯發展策略 | 職場溝通術 | 不被欺負的勇氣 | User Intent 談判 | Octalysis 框架應用</keywords>
+      <date>12-29</date>
+      <url>/2020/12/29/career/career-value-negotiation/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>後疫情時代企業公關力經營</title>
+      <subtitle>從台灣百工實例反思個人與企業如何建立影響力與社會責任</subtitle>
+      <excerpt>深入解析後疫情時代企業必備的五種公關力。本文從台灣百工的視角，反思個人與企業如何經營公關，探討品牌形象、社群行銷、數位轉型與社會責任，提供在挑戰中建立影響力的策略與啟發。</excerpt>
+      <keywords>後疫情時代公關 | 企業公關力 | 品牌形象經營 | 社群行銷策略 | 數位轉型公關 | 社會責任行銷 | 公關危機處理 | PESO 模型 | B 型企業認證</keywords>
+      <date>12-06</date>
+      <url>/2020/12/06/thinking-public-relations/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>成長駭客年會與數位轉型策略</title>
+      <subtitle>想在 Cookieless 時代實現突破性成長嗎</subtitle>
+      <excerpt>想在 Cookieless 時代實現突破性成長嗎？本篇指南彙整 2020 成長駭客年會精華，解析 GDPR 法規變革與疫情如何加速數位轉型。我們將探討 OMO 整合、YouTube 內容策略（Hero/Help/Hub）以及短影音最佳化流程。前 150 字直接回答成長駭客核心定義，助您在破碎化的市場中找回品牌成長動能。</excerpt>
+      <keywords>成長駭客 (Growth Hacking) | GDPR 影響 | Cookieless 行銷 | OMO 實戰 | YouTube 內容策略 | 數位轉型教學 | 短影音最佳化 | 品牌成長策略</keywords>
+      <date>12-03</date>
+      <url>/2020/12/03/experience-sharing-growth-hacker-seminar-2020/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>遠端工作價值觀與職涯轉向</title>
+      <subtitle>本源問題思考與彈性工作模式</subtitle>
+      <excerpt>遠端工作不僅是地點的更換，更是價值觀的徹底重構。本篇指南深入探討軟體工程師 H 從傳統辦公室轉向多重遠端兼職的心路歷程。我們將解析「離職 0.5 哲學」、打破加班框架的思維，以及如何透過「弱連結」開啟彈性職涯。前 150 字直接回答遠端工作價值觀的核心，助您在多變的職場中找回對生活的掌控權。</excerpt>
+      <keywords>遠端工作價值觀 | 職涯轉換心態 | 彈性工作模式 | 軟體工程師職涯發展 | 職場工作型態 | 離職談判技巧 | 多份工作反思 | 工作生活平衡</keywords>
+      <date>11-26</date>
+      <url>/2020/11/26/career-remote-work-values/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>遠端工作管理與時間管理實錄</title>
+      <subtitle>渴望身兼多職的自由生活嗎</subtitle>
+      <excerpt>渴望身兼多職的自由生活嗎？本篇實錄深入探討軟體工程師 H 如何同時駕馭三份遠端兼職。我們將揭秘多專案切換的時間管理術、如何與不熟技術的主管建立遠端信任，並分享在沒有版控的公司中求生的真實對話。前 150 字直接回答多份工作的核心生存法則，為追求彈性職涯的您提供最接地氣的實戰經驗。</excerpt>
+      <keywords>遠端兼職生活 | 多份工作管理 | 軟體工程師時間管理 | 遠端工作溝通成本 | 職涯平衡策略 | 自由工作者日常 | 非典型職涯路徑</keywords>
+      <date>11-25</date>
+      <url>/2020/11/25/career-remote-work-life/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>遠端兼職面試與多份工作管理</title>
+      <subtitle>想擺脫朝九晚五的束縛嗎</subtitle>
+      <excerpt>想擺脫朝九晚五的束縛嗎？本篇指南分享軟體工程師 H 如何透過遠端兼職，成功實現同時服務三家公司的獨特職涯。我們將解析如何運用「弱連結」獲取機會、透過「預先協作」建立信任，並揭秘有趣的實戰面試對話。前 150 字直接回答遠端兼職的核心成功要素，助您打造高彈性的自主職涯模式。</excerpt>
+      <keywords>遠端兼職面試 | 多份工作管理策略 | 遠端工作面試技巧 | 彈性職涯規劃範例 | 兼職軟體工程師求職 | 職涯探索心得 | 建立遠端信任關係</keywords>
+      <date>11-17</date>
+      <url>/2020/11/17/career-remote-work-interview/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Google Tour 數位行銷與優化心得</title>
+      <subtitle>想提升品牌在網路上的曝光嗎</subtitle>
+      <excerpt>想提升品牌在網路上的曝光嗎？這篇 2020 Grow with Google Tour 心得將帶您掌握數位能見度、到達頁面優化及 Google My Business 經營技巧。小編將分享如何透過數據分析提升行動端轉換率，並利用 Google 搜尋工具強化您的數位行銷基本功。</excerpt>
+      <keywords>2020 Grow with Google Tour 心得 | 數位能見度提升策略 | 到達頁面優化教學 | Google My Business 經營 | 數位行銷基本功 | 數位行銷工具建議 | 行動網頁載入速度</keywords>
+      <date>11-07</date>
+      <url>/2020/11/07/marketing-2020-grow-with-google-tour/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>GA4 入門教學與安裝步驟詳解</title>
+      <subtitle>本篇指南手把手教您如何安裝 Google Analytic</subtitle>
+      <excerpt>想掌握 GA4 的數據革命嗎？本篇指南手把手教您如何安裝 Google Analytics 4。我們將深入解析 GA4 與舊版 UA 的核心差異，探討以隱私為中心的跨裝置辨識技術，並示範如何運用機器學習預測流失率。前 150 字直接回答 GA4 核心定義，助您建立高品質的 App+Web 整合分析體系，精準掌握使用者旅程。</excerpt>
+      <keywords>GA4 教學 入門 | GA4 安裝步驟 | GA4 與 UA 差異 | 跨裝置追蹤 GA4 | Google Analytics 4 事件 | 數據分析建議 | 隱私權政策 GDPR</keywords>
+      <date>11-03</date>
+      <url>/2020/11/03/marketing-google-analytics-4-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>數學洞察團隊關係與管理策略</title>
+      <subtitle>運用圖論與線性代數優化組織運作</subtitle>
+      <excerpt>本文透過圖論、線性代數和收斂系統的視角，獨特地分析團隊關係與組織運作。深入探討如何運用數學概念理解團隊動力、溝通效率、資訊流瓶頸及領導力影響，為您提供創新的團隊管理與協作策略。</excerpt>
+      <keywords>團隊關係分析 | 圖論應用 | 線性代數團隊 | 組織管理數學 | 溝通效率優化 | 特徵向量中心性 | 網路流理論 | 團隊協作策略 | 收斂系統管理 | 最小生成樹團隊</keywords>
+      <date>10-28</date>
+      <url>/2020/10/28/thinking-team-building-by-math/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>個人品牌經營策略與知識變現</title>
+      <subtitle>網路時代職涯成長與影響力建構</subtitle>
+      <excerpt>深入探討網路發展如何影響個人品牌建構。本文解析開源社群參與、知識變現策略、聯盟行銷模式，並反思職場能力與社會價值，助您在數位時代下有效經營個人品牌，實現職涯成長。</excerpt>
+      <keywords>個人品牌經營 | 網路時代影響 | 開源社群參與 | 知識變現模式 | 聯盟行銷策略 | 數位時代職涯 | 社會價值提升 | 個人品牌建構之道</keywords>
+      <date>10-24</date>
+      <url>/2020/10/24/thinking-personal-brand/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>UrDa 共享機車 UX 與失敗原因分析</title>
+      <subtitle>前端視角下的產品體驗案例</subtitle>
+      <excerpt>UrDa 共享機車的用戶體驗到底有多糟？本文從前端工程師的角度，深入剖析 UrDa APP 註冊流程、網站優化與實體機車的「產品失敗」案例，揭露其糟糕的 APP 設計與使用者體驗，為產品開發提供血淚教訓與改進建議。</excerpt>
+      <keywords>UrDa 共享機車體驗 | 產品失敗案例分析 | 前端工程師視角 | APP 使用者體驗 | 網站優化建議 | 共享經濟問題 | 產品開發教訓 | UIUX 錯誤示範</keywords>
+      <date>10-19</date>
+      <url>/2020/10/19/thinking-urda-app-user-experience/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>產品行銷策略與市場趨勢分析</title>
+      <subtitle>馬來西亞電商實戰與數位行銷關鍵</subtitle>
+      <excerpt>深入淺談 Product Marketing 核心概念，以電商在馬來西亞市場為例，分析消費者洞察、市場定位、行銷通路策略與趨勢。本文提供數位行銷實戰經驗，助您掌握電商跨境布局關鍵，有效推動產品成長。</excerpt>
+      <keywords>Product Marketing 策略 | 電商行銷馬來西亞 | 東南亞市場洞察 | 數位行銷趨勢 | 消費者行為分析 | 跨境電商實戰 | 產品成長策略 | 產品營銷教學 | 馬來西亞消費習慣</keywords>
+      <date>10-06</date>
+      <url>/2020/10/06/thinking-product-marketing-malaya/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>從零開始的 Elastic 實務三十天</title>
+      <subtitle>核心元件原理分析與海量數據檢索實踐路徑</subtitle>
+      <excerpt>30天快速掌握 Elastic Stack！本文分享前端工程師從零開始學習 Elastic Cloud 的實戰心得，深入解析Elasticsearch數據檢索、Kibana視覺化、Logstash與Beats資料採集等核心元件，帶你探索在日誌、指標、APM及資安領域的應用。</excerpt>
+      <keywords>Elastic Stack | Elastic Cloud | Elasticsearch | Kibana</keywords>
+      <date>09-30</date>
+      <url>/2020/09/30/elastic-cloud/stack-101/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>當 Elastic 節點斷線時怎麼辦</title>
+      <subtitle>實戰 ECE 節點管理與高可用 HA 除錯實務</subtitle>
+      <excerpt>深入解析 Elastic Cloud Enterprise 高可用性 (HA) 配置與 ECE 維運除錯策略。本文示範如何透過 ECE 建立穩定的 HA 系統架構，利用可用區域設計消除單點故障，提升服務可靠性。掌握 Elastic Stack 維運日常任務與除錯技巧，確保系統穩定運行。</excerpt>
+      <keywords>Elastic Cloud Enterprise 高可用性 | ECE 維運除錯 | HA 系統架構 | 可用區域 | Elastic Stack 維運</keywords>
+      <date>09-27</date>
+      <url>/2020/09/27/elastic-cloud/high-availability/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>伺服器硬碟爆了資料還在嗎</title>
+      <subtitle>實作 SLM 自動化快照與資料高效備份恢復技術</subtitle>
+      <excerpt>深入了解 Elastic Cloud 快照功能，學習如何高效備份與快速恢復關鍵資料，並透過 SLM 機制實現自動化快照管理，確保資料安全與業務連續性，全面提升您的 Elasticsearch 資料保護策略。</excerpt>
+      <keywords>Elastic Cloud 快照 | 資料備份 | 資料恢復 | SLM | Elasticsearch</keywords>
+      <date>09-25</date>
+      <url>/2020/09/25/elastic-cloud/snapshots/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>部署 ECE 叢集怎麼規劃硬體</title>
+      <subtitle>實戰部署樣板選擇與主機規格規劃建議</subtitle>
+      <excerpt>深入了解 Elastic Cloud Enterprise 部署 (ECE Deployment) 的實戰經驗。本文分享 ECE 安裝與 Cloud UI 操作心得，詳細介紹如何運用 ECE 部屬樣板高效管理 Elastic Stack，並提供硬體規格建議、擴展性、安全性與備份策略，助您輕鬆駕馭企業級 Elastic Stack 環境。</excerpt>
+      <keywords>ElasticCloud</keywords>
+      <date>09-24</date>
+      <url>/2020/09/24/elastic-cloud/enterprise-deployments/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>大型企業的 Elastic 叢集管理</title>
+      <subtitle>深鑽 Elastic Cloud ECE 容器化部署與高可用架構</subtitle>
+      <excerpt>深入解析 Elastic Cloud Enterprise (ECE) 架構，本文分享 ECE 主控台介面 (ECE 平台管理) 及系統架構設定心得。探索 Elastic Stack 雲端企業版如何透過容器化、多可用區實現高可用性 (HA)，並提供完整的服務導向系統架構，助您高效管理 Elastic Stack 部署。</excerpt>
+      <keywords>Elastic Cloud</keywords>
+      <date>09-23</date>
+      <url>/2020/09/23/elastic-cloud/enterprise-architecture/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>抓出 DNS 隱蔽通道攻擊</title>
+      <subtitle>運用 Elastic 機器學習實踐網路安全異常偵測</subtitle>
+      <excerpt>想提升企業網路安全防護嗎？本篇指南深入解析 DNS 常見攻擊（如 DDoS、Tunneling、Cache Poisoning）及其防禦機制。我們將示範如何運用 Elastic Anomaly Detection 搭配機器學習工具，精準偵測異常 DNS 活動。前 150 字直接回答異常偵測核心定義，助您建立高品質的資安監控解決方案。</excerpt>
+      <keywords>Elastic Anomaly Detection | 網路安全異常偵測 | DNS 攻擊偵測 | Elastic Machine Learning | 資安監控解決方案 | DNS Tunneling 偵測 | 機器學習異常分析</keywords>
+      <date>09-22</date>
+      <url>/2020/09/22/elastic-cloud/anomaly-detection-for-cybersecurity/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>不用寫演算法的 Elastic 機器學習</title>
+      <subtitle>實戰時間序列分析與數據異常偵測建模</subtitle>
+      <excerpt>深入探索 Elastic Machine Learning 異常偵測！詳解非監督式學習在時間序列分析中的應用，助您掌握 AIOps 核心技術。透過 Kibana 實戰設定 ML Job，有效減少告警疲勞並快速識別資安威脅與系統異常，提升數據監控的高品質自動化水準。</excerpt>
+      <keywords>Elastic Machine Learning 異常偵測 | 時間序列分析教學 | Kibana 機器學習實戰 | AIOps 應用案例 | 非監督式學習資安 | ML Job 設定 | 動態基準線告警</keywords>
+      <date>09-21</date>
+      <url>/2020/09/21/elastic-cloud/machine-learning-fundamentals/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>資安事件多到看不完</title>
+      <subtitle>實作 ECS 架構與 SIEM 建立自動化安全防禦中心</subtitle>
+      <excerpt>深入了解 Elastic SIEM 核心概念、UI 功能與數據流程，如何整合 Beats、Endpoint Security 與機器學習，實現全面資安事件管理與威脅偵測。探索其在日誌、網路監控及異常偵測應用，並理解 ECS 標準如何提升數據分析效率與價值。</excerpt>
+      <keywords>Elastic SIEM 介紹 | SIEM UI 功能 | 資安事件管理 | 威脅偵測 | 機器學習資安 | Elastic Stack 資安 | ECS 標準 | 日誌管理 | 網路監控 | 異常偵測 | KQL 語法</keywords>
+      <date>09-18</date>
+      <url>/2020/09/18/elastic-cloud/siem-ui/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>獵殺終端惡意威脅</title>
+      <subtitle>整合 Elastic Endgame 與 SIEM 實作高效的主動端點防禦</subtitle>
+      <excerpt>深入解析 Elastic Endgame 端點防護產品！本文分享整合Elastic Stack SIEM的資安產品體驗心得，涵蓋EQL、Artemis等威脅偵測技術，透過實務案例展示其在網路安全預防與回應中的強大功能，強化企業資安防禦。</excerpt>
+      <keywords>Elastic Endgame 教學 | 端點防護技術 | 資安產品體驗 | Elastic Stack SIEM 整合 | 威脅偵測實戰 | EQL 語法範例 | Artemis 資安助理</keywords>
+      <date>09-17</date>
+      <url>/2020/09/17/elastic-cloud/endpoint-security-application/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>三十分鐘建立資安防禦大腦</title>
+      <subtitle>透過 Kibana 監控安全事件與自動化威脅偵測</subtitle>
+      <excerpt>本篇深度解析 Elastic Security 入門實踐。詳解如何透過 Kibana 監控安全事件、利用 Beats 採集端點數據，並結合 MITRE ATT&amp;CK 框架與 DBI 技術進行高品質的威脅偵測。助您快速部署 SIEM 平台，實現高品質的資安防護與自動化告警。</excerpt>
+      <keywords>Elastic Security Quick Start | Kibana SIEM 部署 | MITRE ATT&amp;CK 框架應用 | DBI 技術原理 | 威脅偵測與狩獵 | Beats 安全數據採集 | EDR 端點防護</keywords>
+      <date>09-16</date>
+      <url>/2020/09/16/elastic-cloud/security-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>防禦惡意程式的第一道防線</title>
+      <subtitle>運用 Elastic EDR 與 SIEM 強化主動威脅偵測</subtitle>
+      <excerpt>深入了解 Elastic Endpoint Security！本文為您深度解析EDR、SIEM、EPP等端點安全核心概念。透過Elastic的解決方案，掌握現代資安威脅偵測與應對策略，助您有效監控與管理企業資安事件，全面提升網路安全防護能力。</excerpt>
+      <keywords>Elastic Endpoint Security 深度解析 | EDR 端點偵測回應 | SIEM 安全資訊管理 | XDR 演進 | 網路安全防護 | EPP 平台 | 資安威脅回應</keywords>
+      <date>09-15</date>
+      <url>/2020/09/15/elastic-cloud/endpoint-security/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>別讓你的 Elasticsearch 在網上裸奔</title>
+      <subtitle>實作 TLS 加密配置保障叢集內外部傳輸安全</subtitle>
+      <excerpt>本文深入探討如何在 Elasticsearch 叢集內外部啟用加密傳輸，保障敏感資料安全。學習使用 TLS/SSL 配置節點間、Kibana、Beats、Logstash 及客戶端應用的安全溝通，並介紹 `elasticsearch-certutil` 工具，提升 Elastic Stack 環境安全性。</excerpt>
+      <keywords>Elasticsearch 加密傳輸 | TLS/SSL 配置教學 | Elastic Stack 安全 | elasticsearch-certutil 使用 | 節點溝通安全 | 憑證生成指南 | 資料保護</keywords>
+      <date>09-14</date>
+      <url>/2020/09/14/elastic-cloud/secure-communications/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>誰動了我的 Elasticsearch 資料</title>
+      <subtitle>實作最小特權原則與 RBAC 角色權限管理</subtitle>
+      <excerpt>本篇深度探討 Elasticsearch 的 RBAC 權限管理機制。詳解最小特權原則、多租戶安全隔離以及 Index 級別的權限配置。透過 Kibana GUI 與 Security API 的實戰演練，助您掌握使用者認證與角色管理，建構穩健的 Elastic Stack 安全防禦體系。</excerpt>
+      <keywords>Elasticsearch 權限管理 | Role-Based Access Control 實戰 | Elastic Stack 安全性 | 使用者認證教學 | 最小特權原則 | 多租戶安全隔離 | Security API 自動化</keywords>
+      <date>09-13</date>
+      <url>/2020/09/13/elastic-cloud/security-role-based-access-control/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>誰讓網頁慢下來了</title>
+      <subtitle>整合 Elastic APM 與 RUM 實現端到端真實用戶監測</subtitle>
+      <excerpt>想精準找出應用程式的效能瓶頸嗎？本篇指南深入探討 Elastic APM 的核心原理與實作。我們將示範如何為 Node.js 服務配置 APM Agent，透過 Spans 與 Transactions 追蹤 API 回應時間，並利用 Kibana 實現視覺化監控。前 150 字直接回答 APM 定義，助您建立高品質的實時應用監控體系，優化系統響應速度。</excerpt>
+      <keywords>Elastic APM 教學 | APM 監控 Node.js | 應用程式性能監控定義 | 效能瓶頸分析工具 | Elasticsearch APM Server | Real User Monitoring (RUM) | 分散式追蹤 (Distributed Tracing)</keywords>
+      <date>09-12</date>
+      <url>/2020/09/12/elastic-cloud/apm-fundamentals/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>用 Kibana Lens 畫出老闆看得懂的圖</title>
+      <subtitle>活用 KQL 與視覺化工具快速打造數據報表</subtitle>
+      <excerpt>Kibana 怎麼用？本文提供Kibana快速入門教學，帶你深入了解Elasticsearch資料視覺化、KQL查詢語言與數據分析。從Kibana Lens拖拉式操作到客製化儀表板，助你輕鬆將資訊圖像化，有效管理與探索Elastic Stack數據，提升數據洞察力！</excerpt>
+      <keywords>Kibana 快速入門 | Elasticsearch 資料視覺化 | KQL 查詢語言 | Kibana Lens 教學 | 數據分析報表 | Kibana Canvas 戰情室 | 資訊圖像化 | 實時日誌監控</keywords>
+      <date>09-10</date>
+      <url>/2020/09/10/elastic-cloud/kibana-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>用 Filebeat 穩定收集億級日誌</title>
+      <subtitle>實戰配置 ILM 索引生命週期策略與日誌傳輸</subtitle>
+      <excerpt>深入理解 Elastic Logging 與 Filebeat 在日誌收集、解析與應用細節。了解 Filebeat 基礎概念、配置教學，如何透過模組簡化 Log 格式處理與視覺化。有效運用 Filebeat 管理分析 Log 數據，提升系統監控及故障排除效率。</excerpt>
+      <keywords>Filebeat 深入理解 | Log 收集與解析 | Elastic Stack 日誌管理 | Filebeat 配置教學 | Multi-Line Processing 實作 | 日誌生命週期管理 | ILM 策略</keywords>
+      <date>09-09</date>
+      <url>/2020/09/09/elastic-cloud/observability-logging-introduction/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>把 Google Drive 與 Slack 全部搜在一起</title>
+      <subtitle>實作 Workplace Search 整合多個第三方數據源</subtitle>
+      <excerpt>快速入門 Elastic Workplace Search，三分鐘架設整合型工作區搜尋引擎。學習匯入 Google Drive、Dropbox 等第三方資料，利用 Custom API Source 客製數據源。透過群組與權重配置，優化跨部門檔案檢索，提升團隊協作與資訊查找體驗。</excerpt>
+      <keywords>Elastic Workplace Search 教學 | 工作區搜尋引擎 | 企業搜尋 | Google Drive 整合 | Dropbox 整合 | Custom API Source | 檔案管理 | 資訊查找 | 團隊效率 | 跨部門協作優化</keywords>
+      <date>09-08</date>
+      <url>/2020/09/08/elastic-cloud/workplace-search-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>三步搞定網站全文檢索</title>
+      <subtitle>用 Elastic App Search 快速搭建高效搜尋引擎</subtitle>
+      <excerpt>本篇快速指南將示範如何使用 Elastic App Search，透過 Elastic Cloud Search 服務在幾分鐘內完成搜尋引擎架設。深入了解全文檢索核心概念與 App Search 優化技巧，助您輕鬆建立高效搜尋功能，大幅提升資料檢索效率與使用者體驗。</excerpt>
+      <keywords>Elastic App Search 教學 | 搜尋引擎架設指南 | 全文檢索技術 | Elastic Cloud Search 應用 | App Search 優化技巧 | 資料檢索效率 | 網站搜尋功能</keywords>
+      <date>09-06</date>
+      <url>/2020/09/06/elastic-cloud/app-search-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>擺脫抓戰犯的全面觀測實務</title>
+      <subtitle>整合日誌與 APM 實現端到端系統效能監控</subtitle>
+      <excerpt>本文深入介紹 Elastic Observability，透過 Logs、Metrics、APM 與 Uptime 實現全面系統監控。學習核心概念、ECS 統一資料結構，以及如何利用 Elastic Stack 工具快速偵測、分析並解決服務停機、錯誤及效能瓶頸，提升系統可用性與穩定性。適用於希望全面監控系統的技術人員。</excerpt>
+      <keywords>Elastic Observability 簡介 | Logs 監控 | Metrics 監控 | APM 應用效能管理 | Uptime 服務可用性 | 系統監控 | Elastic Stack | ECS 統一資料結構 | SLI SLO SLA 定義</keywords>
+      <date>09-05</date>
+      <url>/2020/09/05/elastic-cloud/observability-fundamentals-introduction/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>一鍵看穿 Nginx 伺服器效能</title>
+      <subtitle>實用 Metricbeat 與 Kibana 打造動態監測儀表板</subtitle>
+      <excerpt>這篇文章深入介紹 Metricbeat 如何與 Kibana 整合，實現 Nginx 伺服器效能與服務狀態的即時監控。學習輕量級指標收集器 Metricbeat 的安裝、配置，並利用 Kibana 儀表板視覺化監控數據，快速定位系統瓶頸，提升維運效率。適合希望優化伺服器監控的開發者與維運人員。</excerpt>
+      <keywords>Metricbeat 應用教學 | Nginx 伺服器監控 | 伺服器效能優化 | Kibana 即時監控 | Elastic Stack 指標收集 | stub_status 配置 | 系統層級監控</keywords>
+      <date>09-03</date>
+      <url>/2020/09/03/elastic-cloud/metrics-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>系統日誌又多又亂怎麼找</title>
+      <subtitle>快速實作 Elasticsearch 實時日誌監測與監控報表</subtitle>
+      <excerpt>想要快速設定Filebeat傳送Nginx Log到Kibana嗎？本文提供三步驟快速入門指南，帶您輕鬆完成Filebeat設定，將Nginx Access Log匯入Elasticsearch，並在Kibana即時監看日誌管理與報表分析。掌握Elasticsearch Logging，提升您的日誌監控效率！</excerpt>
+      <keywords>Filebeat 設定指南 | Nginx Log 傳送 | Kibana 日誌管理 | Elasticsearch Logging 入門 | 實時日誌監控 | DevOps 日誌優化 | Log 採集策略</keywords>
+      <date>09-02</date>
+      <url>/2020/09/02/elastic-cloud/logging-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>履歷診斷與優化打造吸睛履歷</title>
+      <subtitle>從 JD 符合度到 Linkedin 優化全面指南</subtitle>
+      <excerpt>本篇完整指南將教您如何進行履歷診斷與優化，透過三步驟打造吸睛履歷。深入解析 JD 符合度、經驗呈現、Linkedin 優化等求職技巧，助您掌握職場老鳥必點技能，成功踏上職涯發展新里程。</excerpt>
+      <keywords>履歷優化技巧 | 履歷診斷建議 | 職涯發展規劃 | Linkedin 優化攻略 | 求職面試準備 | 軟體工程師履歷 | JD 符合度分析 | 職涯轉型履歷</keywords>
+      <date>08-17</date>
+      <url>/2020/08/17/thinking-resume/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>程式碼品質提升與重構策略</title>
+      <subtitle>優化軟體開發效率與系統可維護性</subtitle>
+      <excerpt>本篇深入探討程式碼品質與重構方法，從重構概念、步驟、方法論到專案配置與風格規範，提供大量實戰範例。學習如何識別程式碼地雷，優化專案架構，提升軟體開發效率與可維護性，成為資深開發者的必備技能。</excerpt>
+      <keywords>程式碼重構實踐 | 程式碼品質優化 | 重構方法論 | 軟體開發效率 | 程式碼可維護性 | 前端開發最佳實踐 | SOLID 原則 | 專案架構優化 | YAGNI 原則 | 程式碼壞味道</keywords>
+      <date>07-08</date>
+      <url>/2020/07/08/thinking-refactor-and-code-quaility/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>對話式商務與社群電商策略</title>
+      <subtitle>東南亞市場洞察與賣家轉型實務</subtitle>
+      <excerpt>想進軍東南亞社群電商嗎？本篇指南分享 Shoplus 在東南亞的成功實踐。我們將解析對話式商務 (Conversational Commerce) 的核心價值，探討泰、越、菲三國市場行為差異，並分享如何運用 Chatbot 解決高人力回覆成本。前 150 字直接回答對話式商務定義，助您掌握社群電商趨勢，實現高品質的跨境數位轉型。</excerpt>
+      <keywords>Conversational Commerce | 對話式商務 定義 | 社群電商策略 | Shoplus 經驗 | 東南亞市場分析 | 聊天機器人實作 | 數位轉型教學 | iKala 案例</keywords>
+      <date>06-08</date>
+      <url>/2020/06/08/thinking-conversational-commerce/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React Class vs. Functional 元件比較</title>
+      <subtitle>生命週期、效能與 Hooks 開發體驗</subtitle>
+      <excerpt>正在猶豫該使用 Class 還是 Functional Component 嗎？本文提供深入的 React 元件教學，比較 Class Component 與 Functional Component 的異同。從 React 生命週期、React Hooks 教學到效能優化建議，助您在現代 React 開發中做出最佳選擇。</excerpt>
+      <keywords>React 元件教學 | Class Component vs Functional Component | React Hooks 教學 | React 生命週期比較 | React 效能優化建議 | useEffect 實作範例 | PureComponent 與 React.memo</keywords>
+      <date>02-02</date>
+      <url>/2020/02/02/react/react-component-class-based-vs-functional/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>JS 常見記憶體流失原因與解決</title>
+      <subtitle>循環參照與監聽器管理實務</subtitle>
+      <excerpt>本文深入探討 JavaScript 網站中常見的記憶體流失 (Memory Leak) 問題，包含循環參照、事件循環監聽與全域變數等成因。了解記憶體回收機制，並學習如何透過開發者工具進行偵測與解決，有效提升網站效能與穩定性。對於前端開發者來說，掌握這些 JavaScript Memory Leak 的偵測與解決方法至關重要。</excerpt>
+      <keywords>JavaScript Memory Leak | 記憶體流失原因 | JavaScript 記憶體管理 | 循環參照解決 | 事件監聽器移除 | 全域變數污染 | 垃圾回收機制 | Chrome DevTools 記憶體分析</keywords>
+      <date>10-01</date>
+      <url>/2019/10/01/js-memory-leak/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Mongoose 深度指南與 MongoDB 整合</title>
+      <subtitle>Nodejs 後端開發資料操作與 Schema 設計</subtitle>
+      <excerpt>深入淺出 Mongoose，理解 ODM 概念與 MongoDB 資料庫的無縫操作.從 Schema 設計到 API 整合，快速掌握 Mongoose 在後端開發中的核心應用，提升開發效率。</excerpt>
+      <keywords>Mongoose 深度解析 | Node.js 後端開發 | MongoDB ODM 教學 | Schema 設計 | API 整合實作 | Mongoose 資料操作 | 軟體開發效率 | NoSQL 資料庫設計</keywords>
+      <date>09-07</date>
+      <url>/2019/09/07/tool-mongoose-mongo/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>社群行銷策略與數據分析指南</title>
+      <subtitle>5W1H 戰略與再行銷趨勢深度分析</subtitle>
+      <excerpt>深入解析搜尋引擎與社群媒體策略，學習如何利用 Socialbakers 分析工具與 Google Sheet 收集數據。本文探討社群行銷的 5W1H 戰略、心理學應用、數位廣告再行銷，以及聊天機器人與 AI 的未來趨勢，助您掌握數位行銷致勝關鍵。</excerpt>
+      <keywords>社群媒體策略 | 搜尋引擎優化實踐 | 數位行銷策略 | Socialbakers 分析 | Google Sheet 數據收集 | 聊天機器人應用 | AI 行銷趨勢 | 再行銷廣告 | Facebook Pixel 追蹤 | 5W1H 行銷戰略</keywords>
+      <date>08-13</date>
+      <url>/2019/08/13/thinking-social-media-inside/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Python 假設檢定實作與數據分析</title>
+      <subtitle>運用 Scipy 判讀數據趨勢並實踐資料視覺化</subtitle>
+      <excerpt>想掌握數據分析的核心技術嗎？本文提供深入淺出的 Python 假設檢定教學，從 Hypothesis Testing 的基本觀念到 p-value 的實務判讀。結合 Scipy、Statsmodels 與 Seaborn，透過外遇統計資料集實戰演練資料視覺化，助您從海量數據中洞察關鍵趨勢。</excerpt>
+      <keywords>Python 假設檢定教學 | Hypothesis Testing 實作 | 統計資料視覺化 Python | scipy stats 範例 | p-value 判讀與應用 | Welch&#39;s t-test Python | 虛無假設與對立假設</keywords>
+      <date>08-01</date>
+      <url>/2019/08/01/python-hypothesis-testing/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Nginx 配置指令與效能優化教學</title>
+      <subtitle>從網站架設到 HTTPS 安全設定實戰</subtitle>
+      <excerpt>本篇教學深入解析 Nginx 配置、常用指令與高效能應用，涵蓋反向代理、HTTPS 設定及網站效能優化策略. 從基礎入門到實戰，助您快速掌握 Nginx 網站架設的關鍵技能。</excerpt>
+      <keywords>Nginx 配置教學 | Nginx 常用指令 | Nginx 網站架設 | Nginx 反向代理 | Nginx HTTPS 設定 | Nginx 效能優化 | Linux 伺服器管理 | Let&#39;s Encrypt 配置</keywords>
+      <date>07-13</date>
+      <url>/2019/07/13/tool-nginx/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Google 試算表實作簡易資料庫</title>
+      <subtitle>前端輕量級資料儲存方案</subtitle>
+      <excerpt>本文詳細介紹如何運用 Google 試算表 (Google Sheet)、Google App Script 和 Visualization API，實作一個輕量級的簡易資料庫。此方案對於不追求高效能或頻繁更新的專案，特別是前端開發中的資料展示與管理，提供了一種低成本、高效率的資料儲存解決方案，並探討其優缺點與實作細節。</excerpt>
+      <keywords>Google 試算表簡易資料庫 | Google App Script 教學 | 前端資料儲存方案 | Visualization API 應用 | JavaScript CRUD 實作 | 輕量級資料庫 | Google 表單整合</keywords>
+      <date>03-28</date>
+      <url>/2019/03/28/js-google-sheet-db/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Spring Boot 快速入門開發指南從 IoC 到 JPA 實戰</title>
+      <subtitle>建構高品質 Java RESTful API</subtitle>
+      <excerpt>邁向現代 Java 開發的第一步！本篇 Spring Boot 入門指南深入淺出 IoC (控制反轉) 與 DI (依賴注入) 核心原理，並實戰展示如何透過 Lombok 精簡程式碼、利用 Spring Data JPA 快速串接資料庫，助您從 Jersey 框架進化到高效的 Spring 生態系。</excerpt>
+      <keywords>Spring Boot 教學 | IoC 與 DI 概念 | Spring Data JPA 實作 | Lombok 使用教學 | Java REST API 開發 | AOP 斷面導向程式設計 | Spring MVC Controller</keywords>
+      <date>01-04</date>
+      <url>/2019/01/04/java/spring-boot-quick-start/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端專案資訊安全與 XSS 攻擊防範指南</title>
+      <subtitle>實踐 API 安全認證與高品質登入實務流程</subtitle>
+      <excerpt>本篇前端專案資訊安全指南，深入解析網站安全檢查關鍵。從網址安全、XSS 攻擊防範、API 溝通保護到登入流程的 Auth 與 Token 原理，提供全面的資安防護策略，助您建構安全可靠的網站服務。</excerpt>
+      <keywords>前端專案資訊安全 | 網站安全檢查 | XSS 攻擊防範 | API 安全保護 | 登入流程 Auth Token | 資安防護策略 | 網站服務安全 | Content Security Policy</keywords>
+      <date>11-15</date>
+      <url>/2018/11/15/thinking-security/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端面試全攻略實戰心得</title>
+      <subtitle>技術測驗、算法練習與溝通技巧分析，助您提升面試成功率</subtitle>
+      <excerpt>深入解析 2018 年前端面試心得，涵蓋 KKstream、Oath、MIT jobs 等快速面試經驗。分享軟體工程師在技術測驗、算法練習與職涯發展上的實用技巧與反思，助您提升面試成功率。</excerpt>
+      <keywords>前端面試心得 | 軟體工程師面試攻略 | 程式面試準備 | 職涯發展規劃 | LeetCode 刷題技巧 | JavaScript 面試 | 溝通技巧面試 | KKstream 面試 | Oath 面試經驗</keywords>
+      <date>11-12</date>
+      <url>/2018/11/12/thinking-interview/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>高效簡報與訊息投放藝術專業溝通指南</title>
+      <subtitle>設計簡報架構與引導策略實現高品質共感目標</subtitle>
+      <excerpt>深入解析簡報與訊息投放的藝術，學習如何運用故事簡報技巧，引起聽眾共鳴。本文涵蓋對象檢核、簡報架構、內容設計與技巧，助您精準傳達訊息，有效達成簡報目標，提升溝通說服力。</excerpt>
+      <keywords>簡報技巧教學 | 訊息投放策略 | 故事簡報架構 | 職場溝通藝術 | 溝通說服力 | 簡報設計 | 演講技巧 | 情緒曲線管理 | 簡報主視覺設計 | 海賊王簡報範例</keywords>
+      <date>10-08</date>
+      <url>/2018/10/08/thinking-message-delivery/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Web of Things (WoT) 技術整合指南</title>
+      <subtitle>WoT 通訊協定與前端開發趨勢</subtitle>
+      <excerpt>深入探索 Web of Things (WoT) 的核心概念與應用，解析 IoT 裝置與 Web 技術的結合。本文詳解 WoT JSON 格式、通訊協定（LPWAN、LoRa、SigFox、Wi-SUN）及智慧家庭解決方案，助您掌握物聯網前端互動的未來趨勢。</excerpt>
+      <keywords>Web of Things (WoT) 深度解析 | IoT 前端整合 | 智慧家庭解決方案 | LPWAN 通訊協定 | WoT JSON 格式 | 物聯網通訊技術 | LoRa 與 SigFox | Wi-SUN 應用</keywords>
+      <date>05-07</date>
+      <url>/2018/05/07/thinking-web-of-things/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Java Jersey 開發入門掌握 JAX-RS 規範</title>
+      <subtitle>從權限管理到 Maven 配置實戰</subtitle>
+      <excerpt>掌握 Java 開發 RESTful API 的核心技能！本教學深入解析 Jersey Framework 的六大關鍵面向，從基礎 Annotation 到進階 Filters、Interceptors、API 權限管理、錯誤處理與 Maven 設定，助您快速建構高效穩定的 Java Web Services。</excerpt>
+      <keywords>Java RESTful API 開發 | Jersey Framework 教學 | JAX-RS 實作 | API 權限管理 | Maven 配置 Java | Log4J 日誌管理 | Java Web Service | Annotation 應用</keywords>
+      <date>04-06</date>
+      <url>/2018/04/06/java/jersey-framework-guide/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Java Web API 服務開發教學</title>
+      <subtitle>三步驟實現高效 RESTful API</subtitle>
+      <excerpt>一份專為新手打造的 Java Web API 開發指南，深入解析 RESTful API 後端服務的建構流程。本文透過三步驟教學，涵蓋基礎建設、前端、資料庫串接、框架選擇、IDE 配置等核心知識，是 Java Web 應用程式開發者的必讀入門資源，助您從零開始高效搭建穩健的 Web 服務架構。</excerpt>
+      <keywords>Java Web API 教學 | RESTful API 實作 | Java 後端開發資源 | Web 服務架構設計 | Java Web 應用程式 | JDK 配置 | JNDI 概念 | POJO 與 DTO 差異</keywords>
+      <date>04-05</date>
+      <url>/2018/04/05/java/web-api-development-guide/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Landing Page 設計與轉換率優化</title>
+      <subtitle>想提升網站轉換率嗎</subtitle>
+      <excerpt>想提升網站轉換率嗎？本篇指南深度解析 Landing Page (到達頁) 的設計核心。我們將以雀巢咖啡為例，解析如何透過市場數據驅動行銷策略，並示範如何運用 Intro.js 工具打造高品質的互動導覽。前 150 字直接回答 Landing Page 定義，助您精準擊中目標受眾，優化使用者體驗並極大化行銷預算成效。</excerpt>
+      <keywords>Landing Page 設計教學 | 網站到達頁 定義 | Intro.js 教學範例 | 提高轉換率方法 | 數位行銷實戰 | 雀巢咖啡行銷案例 | UX 使用者體驗優化</keywords>
+      <date>03-25</date>
+      <url>/2018/03/25/marketing-landingpage/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>無障礙網頁設計全攻略教學</title>
+      <subtitle>想提升網站的包容性與 UX 嗎</subtitle>
+      <excerpt>想提升網站的包容性與 UX 嗎？本篇指南深入探討無障礙網頁設計 (Accessibility) 的核心要素。針對 React 開發者，我們將教學如何運用 JSX a11y 規範、實作螢幕閱讀器支援 (ARIA) 與鍵盤導航優化。前 150 字直接回答無障礙設計定義，助您善用檢測工具建構符合高品質標準的友善網站。</excerpt>
+      <keywords>無障礙網頁設計 | Web Accessibility (a11y) | React 無障礙開發 | ARIA 屬性教學 | 螢幕閱讀器支援 | 鍵盤導航優化 | JSX a11y 規範 | 網頁對比度設計</keywords>
+      <date>02-04</date>
+      <url>/2018/02/04/html-accessibility/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Leaflet 快速建立 Web GIS 地圖</title>
+      <subtitle>實作教學範例地理資訊視覺化</subtitle>
+      <excerpt>想學習如何製作地圖應用嗎？這篇 Leaflet 地圖實作教學將帶您開發 Web GIS 疫情地圖。小編將分享如何利用 Leaflet.js 結合 OpenStreetMap (OSM) 進行地理資訊視覺化，並介紹 GeoJSON 格式、PostGIS 資料庫架構，助您快速掌握地圖資訊系統開發關鍵技術。</excerpt>
+      <keywords>Leaflet 地圖實作教學 | Web GIS 範例 | 地理資訊視覺化 | OpenStreetMap 開發 | GeoJSON 地圖應用 | PostGIS 架構 | 座標系統 EPSG | 地圖資訊系統</keywords>
+      <date>01-25</date>
+      <url>/2018/01/25/js-web-gis-infografic/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 多國語言與 i18n 實作教學</title>
+      <subtitle>使用 react-intl 輕鬆打造國際化網站</subtitle>
+      <excerpt>想為你的 React 專案加入多國語言支援嗎？本篇 React 多國語言教學將帶你快速掌握 react-intl 的實作技巧。我們將從基礎配置開始，介紹如何處理字串、日期格式，並示範如何建立動態切換語言的機制，讓你的網站輕鬆走向國際化。</excerpt>
+      <keywords>React 多國語言教學 | react-intl 範例 | React i18n 實作 | 網頁國際化 | React 切換語言 | IntlProvider 配置 | 多語系專案架構</keywords>
+      <date>09-21</date>
+      <url>/2017/09/21/react/react-intl/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>前端雲端架站比較 AWS vs Vercel</title>
+      <subtitle>Serverless 與 PaaS 部署策略選擇</subtitle>
+      <excerpt>想為前端專案選擇最佳部署平台嗎？本篇指南深度比較 AWS Lambda, EC2, Azure Web App 與 Vercel 等主流雲端服務。我們將分析 Serverless 的低維運優勢、IaaS 的高度自由與 PaaS 的自動化便利。前 150 字直接回答雲端架站選型核心，助您根據專案規模與維運能力，挑選最高品質的雲端架站方案。</excerpt>
+      <keywords>雲端架站比較 | AWS Lambda 教學 | Vercel 部署優點 | Azure Web App 實務 | IaaS vs PaaS vs Serverless | 前端部署工具 | 雲端架構設計</keywords>
+      <date>06-22</date>
+      <url>/2017/06/22/cloud-platform/cloud-web-service/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>React 元件狀態管理與資料流設計指南</title>
+      <subtitle>應用 MVVM 模式與 Props 傳遞技巧優化架構</subtitle>
+      <excerpt>想徹底理解前端狀態管理嗎？本篇指南從熱力學性質出發，深度解析 React Component State 與 Props 的物理本質。我們將對比 MVVM 與 FLUX 兩大模式，並探討如何運用有限狀態機優化複雜資料流。前 150 字直接回答狀態管理的定義，助您建立高品質的 SPA 架構思維。</excerpt>
+      <keywords>Component State 定義 | React Props 應用 | SPA 狀態管理 | MVVM vs FLUX | 前端資料流優化 | 有限狀態機 JS | React 元件設計 | 狀態遷移路徑</keywords>
+      <date>05-18</date>
+      <url>/2017/05/18/thinking-component-state-and-props/</url>
+    </entry>
+    
+  
+    
+    <entry>
+      <title>Hexo 與 GitHub Pages 架站教學</title>
+      <subtitle>打造專屬前端技術分享平台，輕鬆開啟部落格之旅</subtitle>
+      <excerpt>本篇教學將引導您使用 Hexo 快速架設個人部落格，結合 GitHub Pages 和 Markdown，輕鬆打造專屬前端技術分享平台。從零開始，探索 Hexo 框架的簡便與強大，開啟您的部落格之旅。</excerpt>
+      <keywords>Hexo 部落格架設教學 | GitHub Pages 部落格 | Markdown 寫作實踐 | 前端部落格平台 | 靜態網站生成器 | 部落格入門指南 | Hexo 樣式自定義</keywords>
+      <date>01-07</date>
+      <url>/2017/01/07/thinking-hello-2017/</url>
+    </entry>
+    
+  
+  
+</search>

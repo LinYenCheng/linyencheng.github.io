@@ -1,0 +1,36 @@
+.sidebar-container #site_search {
+  margin-bottom: 24px;
+}
+
+.sidebar-container .side-catalog h5.widget-title a {
+  color: inherit !important;
+}
+
+.sidebar-post-excerpt {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 5px 0 0 !important;
+  color: #9aaab3;
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: 0.85;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.popular-posts-excerpt p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 5px 0 0 !important;
+  color: #9aaab3;
+  font-size: 11px;
+  line-height: 1.5;
+  opacity: 0.85;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.popular-posts-item:hover .sidebar-post-excerpt {
+  color: #b4e6ef;
+  opacity: 1;
+}
